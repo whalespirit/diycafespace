@@ -1,0 +1,43 @@
+{
+  "contract_version": "site-factory-time-policy-v2",
+  "content_time_policy_version": "v2",
+  "site_id": "diy-cafe-space",
+  "publish_base_date": "2026-09-03",
+  "publish_anchor_date": "2026-09-03",
+  "timezone": "America/New_York",
+  "site_timezone": "America/New_York",
+  "earliest_allowed_date": "2026-08-03",
+  "latest_allowed_datetime": "2026-09-03T23:59:59-04:00",
+  "anchor_backward_window_days": 31,
+  "schedule_direction": "from_window_start_forward",
+  "same_day_post_limit": 2,
+  "max_posts_per_day": 2,
+  "same_day_allowed_when_total_lte": 2,
+  "duplicate_timestamp_forbidden": true,
+  "same_timestamp_allowed": false,
+  "future_timestamp_forbidden": true,
+  "future_dates_allowed": false,
+  "initial_updated_equals_published": true,
+  "updated_at_default": "same_as_published_at",
+  "display_updated_only_when_later": true,
+  "updated_at_display_rule": "show_updated_only_when_later_than_published",
+  "incremental_prefer_after_latest": true,
+  "incremental_backfill_allowed": true,
+  "approved_post_schedule": {
+    "status": "window_and_order_approved_individual_timestamps_pending_skill04",
+    "article_order_source": "docs/site-blueprint/seo-geo-execution-manifest-v1.json",
+    "immutable_fields": ["publish_anchor_date", "timezone", "article_order", "schedule_window_start", "schedule_window_end"]
+  },
+  "schedule_window_start": "2026-08-03",
+  "schedule_window_end": "2026-09-03",
+  "window_days": 32,
+  "window_capacity": 64,
+  "expected_article_count": 32,
+  "capacity_status": "OK",
+  "value_sources": {
+    "publish_anchor_date": "user_input",
+    "timezone": "user_input",
+    "anchor_backward_window_days": "system_fallback",
+    "max_posts_per_day": "system_fallback"
+  }
+}

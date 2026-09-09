@@ -1,0 +1,11 @@
+{
+  "schema_version": "v1",
+  "run_id": "skill06-20260908-000001",
+  "site_id": "diy-cafe-space",
+  "safe_duplicate_no_op": true,
+  "apply_required": false,
+  "apply_executed": false,
+  "decision_reason": "All 32 package articles matched the current formal projection with zero content or body_format changes.",
+  "preview_token": "7A39E7484ADF23E06C660931AF42788F0AB78902B365C52DA481C9160BD2FFEB",
+  "created_at": "2026-09-08T09:37:13.561Z"
+}

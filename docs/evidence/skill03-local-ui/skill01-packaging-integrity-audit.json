@@ -1,0 +1,174 @@
+{
+  "schema_version": "v1",
+  "checked_at": "2026-09-08T03:59:13.852Z",
+  "status": "NON_BLOCKING_PACKAGING_METADATA_DRIFT",
+  "blocking_findings": 0,
+  "anomalies": [
+    {
+      "artifact_id": "skill01-output-manifest",
+      "expected_sha256": "882011615e0192fb4f7617c4f99daa2ddf3dc14ff33bcfdfab870bfc95252021",
+      "observed_sha256": "1d79e1343788b8621b01dfb18202944624cab0c861249eb1dfea096b40d4539a",
+      "expected_size_bytes": 26903,
+      "observed_size_bytes": 27275,
+      "path": "docs/site-blueprint/skill01-output-manifest-v1.json"
+    },
+    {
+      "artifact_id": "skill01-locked-zip",
+      "expected_sha256": "8cb5186a1183c7866bf1a8b9d88178d51a17c2032268f93ba26fc8479af268a3",
+      "observed_sha256": "08831d178f6e398dfb1139018b5561bc0d7166a7255748923e512011626a7d3e",
+      "expected_size_bytes": 1884022,
+      "observed_size_bytes": 1884199,
+      "path": "content-prep/skill01-locked-outputs-diy-cafe-space-diy-cafe-space-20260904-000001.zip"
+    }
+  ],
+  "payloads": [
+    {
+      "name": "01-site-blueprint-seo-geo-map-v1.md",
+      "sha256": "1fddfc63e55a19c065c936946d81f801c4bc5758836c527a5291017068883a52",
+      "size_bytes": 13413,
+      "zip_entry_timestamp": "2026-09-04T14:32:30.0000000+08:00",
+      "path": "docs/site-blueprint/01-site-blueprint-seo-geo-map-v1.md",
+      "expected_sha256": "1fddfc63e55a19c065c936946d81f801c4bc5758836c527a5291017068883a52",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "01-homepage-wireframe-v1.html",
+      "sha256": "5caf5c9fa3c2ef12fa7bbedd3d56589810c487f8e4053451674fdbfb7be4a284",
+      "size_bytes": 8810,
+      "zip_entry_timestamp": "2026-09-04T14:34:38.0000000+08:00",
+      "path": "prototypes/01-homepage-wireframe-v1.html",
+      "expected_sha256": "5caf5c9fa3c2ef12fa7bbedd3d56589810c487f8e4053451674fdbfb7be4a284",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "01-homepage-prototype-reference.png",
+      "sha256": "1bbfe8dee22687376c3f982ebb0828c498cea2855d2945953eb37f4e96934420",
+      "size_bytes": 1866899,
+      "zip_entry_timestamp": "2026-09-03T18:37:02.0000000+08:00",
+      "path": "prototypes/01-homepage-prototype-reference.png",
+      "expected_sha256": "1bbfe8dee22687376c3f982ebb0828c498cea2855d2945953eb37f4e96934420",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "legal-pages-draft-v1.md",
+      "sha256": "1c713fdfb6cb5efef5dedd87b448d3158023aea98d8a3b68722c88505b530270",
+      "size_bytes": 24641,
+      "zip_entry_timestamp": "2026-09-04T16:21:32.0000000+08:00",
+      "path": "docs/planning/legal-pages-draft-v1.md",
+      "expected_sha256": "1c713fdfb6cb5efef5dedd87b448d3158023aea98d8a3b68722c88505b530270",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "legal-pages-manifest-v1.json",
+      "sha256": "45467e9b82abcc3b40d07757094f8b4ac8db684ed4b51c05b450afaee2a327b3",
+      "size_bytes": 2045,
+      "zip_entry_timestamp": "2026-09-04T14:33:42.0000000+08:00",
+      "path": "docs/planning/legal-pages-manifest-v1.json",
+      "expected_sha256": "45467e9b82abcc3b40d07757094f8b4ac8db684ed4b51c05b450afaee2a327b3",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "content-time-policy-v1.json",
+      "sha256": "434f0f3e19f0e12698a9aa21aec9dce2cafbbf73bd3cbfbaab044195b24ff022",
+      "size_bytes": 1705,
+      "zip_entry_timestamp": "2026-09-04T14:32:32.0000000+08:00",
+      "path": "docs/planning/content-time-policy-v1.json",
+      "expected_sha256": "434f0f3e19f0e12698a9aa21aec9dce2cafbbf73bd3cbfbaab044195b24ff022",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "seo-geo-execution-manifest-v1.json",
+      "sha256": "e6781124c015cd93ca6e2faad7bc338ec1e796e64924f66513c86d30683d8daf",
+      "size_bytes": 8087,
+      "zip_entry_timestamp": "2026-09-04T14:35:24.0000000+08:00",
+      "path": "docs/site-blueprint/seo-geo-execution-manifest-v1.json",
+      "expected_sha256": "e6781124c015cd93ca6e2faad7bc338ec1e796e64924f66513c86d30683d8daf",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "skill01-output-manifest-v1.json",
+      "sha256": "1d79e1343788b8621b01dfb18202944624cab0c861249eb1dfea096b40d4539a",
+      "size_bytes": 27275,
+      "zip_entry_timestamp": "2026-09-04T16:28:38.0000000+08:00",
+      "path": "docs/site-blueprint/skill01-output-manifest-v1.json",
+      "expected_sha256": "882011615e0192fb4f7617c4f99daa2ddf3dc14ff33bcfdfab870bfc95252021",
+      "expected_matches": false,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "raw-content-original-manifest-v1.md",
+      "sha256": "1faf71180b9d3682ea5595f007146be51e3c0fe498c0ec3e63ec362451990553",
+      "size_bytes": 1121,
+      "zip_entry_timestamp": "2026-09-04T16:27:22.0000000+08:00",
+      "path": "imports/raw-content/raw-content-original-manifest-v1.md",
+      "expected_sha256": "1faf71180b9d3682ea5595f007146be51e3c0fe498c0ec3e63ec362451990553",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "skill01b-persistence-instructions-v1.md",
+      "sha256": "e689222d50bcdbcb5385600405cf721b9869be230255528093a48b8fd200d336",
+      "size_bytes": 714,
+      "zip_entry_timestamp": "2026-09-04T16:27:24.0000000+08:00",
+      "path": "docs/planning/skill01b-persistence-instructions-v1.md",
+      "expected_sha256": "e689222d50bcdbcb5385600405cf721b9869be230255528093a48b8fd200d336",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "skill01-cleanup-report-skill01-20260904-000001.json",
+      "sha256": "f551b7e5da6b6833d2c835cd85969567b544417790075ae7b1e3c662ca51d530",
+      "size_bytes": 580,
+      "zip_entry_timestamp": "2026-09-04T16:28:38.0000000+08:00",
+      "path": "docs/planning/skill01-cleanup-report-skill01-20260904-000001.json",
+      "expected_sha256": "f551b7e5da6b6833d2c835cd85969567b544417790075ae7b1e3c662ca51d530",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "orchestrator-handoff-01-skill01-20260904-000001.json",
+      "sha256": "83e16a5fe28d65103f0786a155681e36d995169a8d849354d4d29b78bc7a75ba",
+      "size_bytes": 1221,
+      "zip_entry_timestamp": "2026-09-04T16:28:38.0000000+08:00",
+      "path": "docs/planning/orchestrator-handoff-01-skill01-20260904-000001.json",
+      "expected_sha256": "83e16a5fe28d65103f0786a155681e36d995169a8d849354d4d29b78bc7a75ba",
+      "expected_matches": true,
+      "staging_copy_matches": true,
+      "current_copy_matches": true
+    },
+    {
+      "name": "artifact-lifecycle-registry-v1.json",
+      "sha256": "34e9263f180d320d6952a32ec97cdcc9a07a03117aebf689c0f3231c5c57839e",
+      "size_bytes": 14164,
+      "zip_entry_timestamp": "2026-09-04T16:28:38.0000000+08:00",
+      "staging_copy_matches": true,
+      "role": "Historical lifecycle snapshot; live registry is intentionally mutable"
+    }
+  ],
+  "substantive_payloads_verified": 11,
+  "packaged_staging_copies_verified": 13,
+  "original_expected_fields_preserved": true,
+  "locked_files_modified": false,
+  "scope": "Local Skill 03 visual review only; not repair or reapproval of Skill 01 package.",
+  "evidence": "All 11 non-container archive payloads match original expected hashes and current files. All 13 ZIP entries match retained staging copies. Live, staged and zipped output manifest bytes match. The archived historical registry already carries the same two stale values. The manifest includes its own SHA and the containing ZIP SHA three times, creating circular byte-hash dependencies.",
+  "causality": "The mismatch is present in the retained Skill 01 package and staging snapshot, not introduced by Task 11 registry generation. Circular packaging metadata is a supported explanation, not proof of the exact original write sequence. Both live files report filesystem LastWriteTimeUtc 2026-09-04T08:28:39Z; timestamps are not cryptographic proof. No independent attestation of the current outer ZIP digest was located; Task 1 validated the Skill 02 archive only.",
+  "schema_usage": "Existing lifecycle notes (string array) and transition_history record the observation; immutable sha256, size_bytes, and lifecycle classifications are unchanged."
+}

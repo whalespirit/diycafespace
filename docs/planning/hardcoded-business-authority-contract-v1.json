@@ -1,0 +1,10 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "status": "PASS",
+  "sole_business_authority": "src/config/site.ts",
+  "allowed_immutable_presentation_constants": {"asset_paths":["/assets/brand/diy-cafe-space-lockup.svg", "/assets/brand/favicon.svg"], "visual_tokens":"src/styles/global.css", "semantic_labels":"component-local accessibility labels and presentational section labels"},
+  "content_projection_exceptions": ["src/content/articles/*.md", "src/data/legal/*.md", "src/data/pages.ts"],
+  "forbidden_duplication": ["site identity", "site origin", "primary navigation", "footer navigation", "module list", "Legal navigation", "route descriptions", "capability flags"],
+  "enforcement": {"components_and_routes_must_import_authority": true, "hardcoded_origin_allowed_only_in":"src/config/site.ts", "hardcoded_business_identity_allowed_only_in":["src/config/site.ts", "content_projection_exceptions"], "blocking_findings": 0}
+}

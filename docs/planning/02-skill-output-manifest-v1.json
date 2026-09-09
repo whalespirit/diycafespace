@@ -1,0 +1,78 @@
+{
+  "schema_version": "v1",
+  "skill_id": "02",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill02-20260904-000001",
+  "execution_mode": "initial_visual_design",
+  "input_preflight": {
+    "skill01_blueprint_found": true,
+    "skill01_wireframe_found": true,
+    "skill01_manifest_found": true,
+    "hierarchy_found": true,
+    "legal_manifest_found": true,
+    "content_time_policy_found": true
+  },
+  "stages": [
+    {"stage_id":"upstream_preflight","required":true,"status":"PASS","evidence_paths":["docs/site-blueprint/skill01-output-manifest-v1.json"]},
+    {"stage_id":"visual_direction","required":true,"status":"PASS","evidence_paths":["docs/planning/02-stitch-ui-brief-v1.md"]},
+    {"stage_id":"stitch_prompt","required":true,"status":"PASS","evidence_paths":["docs/planning/02-stitch-final-prompt-v1.md"]},
+    {"stage_id":"candidate_audit","required":true,"status":"PASS","evidence_paths":["docs/planning/02-stitch-candidate-audit-v1.md","docs/planning/02-stitch-candidate-002-review.md"]},
+    {"stage_id":"user_final_approval","required":true,"status":"PASS","evidence_paths":["docs/planning/02-approved-visual-source-lock-v1.json"]},
+    {"stage_id":"production_source_lock","required":true,"status":"PASS","evidence_paths":["visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip"]},
+    {"stage_id":"handoff","required":true,"status":"PASS","evidence_paths":["docs/planning/orchestrator-handoff-02-skill02-20260904-000001.json"]}
+  ],
+  "outputs": [
+    {"output_id":"ui_brief","path":"docs/planning/02-stitch-ui-brief-v1.md","exists":true,"non_empty":true,"schema_valid":null,"sha256":"03E85C13EDE904C2086282D863DC74D211DA26FB51B1B62E9FC4AAC31930EC56","status":"PASS"},
+    {"output_id":"stitch_prompt","path":"docs/planning/02-stitch-final-prompt-v1.md","exists":true,"non_empty":true,"schema_valid":null,"sha256":"6A053599A1EF9CCB153B70EEB091D1824D5DD171BE62ECBF83A72F9C0166B3DD","status":"PASS"},
+    {"output_id":"candidate_audit","path":"docs/planning/02-stitch-candidate-audit-v1.md","exists":true,"non_empty":true,"schema_valid":null,"sha256":"1457F1DA63752738A4AD4C9611B39125FCFA9A772FE09EA4B9DECA2B9669EF5D","status":"PASS"},
+    {"output_id":"screenshot_manifest","path":"docs/planning/02-stitch-final-screenshot-manifest-v1.json","exists":true,"non_empty":true,"schema_valid":true,"sha256":"3E91EBB4EF9DD6ABCEE507AE8ABC8AC54771871E30591C6F7C8ACE85E59DA166","status":"PASS"},
+    {"output_id":"visual_source_lock","path":"docs/planning/02-approved-visual-source-lock-v1.json","exists":true,"non_empty":true,"schema_valid":true,"sha256":"A4F4E636128EC6031A4A300A860D59763F5A7922BED1E951B8400C0843D99EDB","status":"PASS"},
+    {"output_id":"rejected_signatures","path":"docs/planning/02-rejected-visual-source-signatures-v1.json","exists":true,"non_empty":true,"schema_valid":true,"sha256":"8881BDF2333A80C2314B431D01212D02B69E3F0B41CD7CB7878B6394BB143D08","status":"PASS"},
+    {"output_id":"approved_source_archive","path":"visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip","exists":true,"non_empty":true,"schema_valid":null,"sha256":"A1E5ECC01EBE6D6E208DAC40E79165B4C387799464019E44DF5A29EAD2996BCA","status":"PASS"},
+    {"output_id":"handoff","path":"docs/planning/orchestrator-handoff-02-skill02-20260904-000001.json","exists":true,"non_empty":true,"schema_valid":true,"sha256":"444A687D3797073F05168C05061A17B6A702B39DA4A89A38F3EA8C92E037231F","status":"PASS"}
+  ],
+  "approved_visual_source": {
+    "approved_by_user": true,
+    "source_path": "visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip",
+    "source_sha256": "A1E5ECC01EBE6D6E208DAC40E79165B4C387799464019E44DF5A29EAD2996BCA",
+    "approved_visual_identity_summary": "Modernist editorial apartment-coffee journal using cool paper gray, coffee ink, mineral blue, forest green and chartreuse.",
+    "approved_logo_type": "geometric pour-over compact-space mark and horizontal wordmark",
+    "screenshot_manifest_path": "docs/planning/02-stitch-final-screenshot-manifest-v1.json",
+    "ready_for_skill03": true,
+    "approval_evidence": {"text":"确认锁定当前 Stitch 页面、移动首页和新版 icon 为最终视觉基线，并授权生成配套横版 Logo、SVG、透明 PNG 与 favicon。","timestamp":"2026-09-04T00:00:00+08:00"},
+    "visual_identity_signature": {"palette":["#D7D8D2","#211D1A","#356A82","#234438","#C7D63B"],"content_fingerprint":"41D27E335FE8D6E5F16C21E039F444B2F1C917ABD2915894377A7A67F28ED295"},
+    "visual_authority_order": ["approved screenshots","selected Stitch HTML/CSS","approved brand assets","Skill 01 content authority"],
+    "source_content_fingerprint": {"algorithm":"SHA256","value":"41D27E335FE8D6E5F16C21E039F444B2F1C917ABD2915894377A7A67F28ED295","file_count":49}
+  },
+  "approved_production_source": {"source_type":"approved_stitch_export_html_css","archive_path":"visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip","sha256":"A1E5ECC01EBE6D6E208DAC40E79165B4C387799464019E44DF5A29EAD2996BCA","html_css_present":true,"assets_present":true,"design_doc_present":true},
+  "page_authorities": [
+    {"page_type":"homepage_desktop","selected_path":"visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/code.html","selected_sha256":"328225F8A719C5A8724F693659083930025269DC5284B10F96509046D3E25C7F","status":"PRODUCTION_AUTHORITY"},
+    {"page_type":"homepage_mobile","selected_path":"visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/code.html","selected_sha256":"03587ABA36C6564CD819ACD5B7C011B8D3D118AA0252F474B95853EF409AE937","status":"PRODUCTION_AUTHORITY"},
+    {"page_type":"all_stories","selected_path":"visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/code.html","selected_sha256":"252648206D8C1CF5ED192BB40F5E00949277568709F1340DE11BC489870DCD9D","status":"PRODUCTION_AUTHORITY"},
+    {"page_type":"recipes","selected_path":"visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/code.html","selected_sha256":"F0074760D27B600BF0A09F950CA60F1260B148246091FFD6A084BB205203D935","status":"PRODUCTION_AUTHORITY"},
+    {"page_type":"spaces","selected_path":"visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/code.html","selected_sha256":"77D0F5231C800292B0AECC6DA933DBBED3F28872D7D1757CF097E83EB5C280FC","status":"PRODUCTION_AUTHORITY"},
+    {"page_type":"equipment","selected_path":"visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/code.html","selected_sha256":"132D5DB3B1A632F8FBF05F3636D13E66000B94DD4C72668319A72BB56FE7BB6C","status":"PRODUCTION_AUTHORITY"},
+    {"page_type":"lifestyle","selected_path":"visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/code.html","selected_sha256":"269E1594912DCC3609F987C26280F19E3D54834F05B1D7C4A0FB30B1E639BF8D","status":"PRODUCTION_AUTHORITY"},
+    {"page_type":"article","selected_path":"visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/code.html","selected_sha256":"6DD6BA312BE78505E1FDC9BE406C4D5F5E8AB0FC305A53BEED17D514E68C4579","status":"PRODUCTION_AUTHORITY"},
+    {"page_type":"about_contact","selected_path":"visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/code.html","selected_sha256":"6BEEB8F9F056A901282AB8AFCE69D3F766741BE66B1DD01C172E3DFEBF8288E3","status":"PRODUCTION_AUTHORITY"},
+    {"page_type":"legal_family","selected_path":"visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/code.html","selected_sha256":"3EECBD3CB36FC5A716F418EA855CEDC6FBFC27BAD7ABD25716BB43852D9EAA83","status":"PRODUCTION_AUTHORITY"}
+  ],
+  "rejected_or_superseded_sources": [
+    {"path":"visual-sources/stitch/candidate-001/home-mobile/screen.png","sha256":"C9EEE9F0BE8F125F6775E589AE1AA8AE55B59A4EB8B44BC450426367D158C2C6","status":"SUPERSEDED"},
+    {"path":"visual-sources/stitch/candidate-001/icon/screen.png","sha256":"B368092B69F569CD14B80FE15A57B00E28AA138ED6AEA07F6EAE9C71F7830623","status":"SUPERSEDED"}
+  ],
+  "brand_asset_gate": {"status":"PASS","horizontal_svg":true,"horizontal_png_alpha":true,"favicon_svg":true,"favicon_png_alpha":true,"remote_dependency_count":0,"inkscape_pilot_status":"NOT_USED"},
+  "validation": {"required_stage_count":7,"completed_stage_count":7,"required_output_count":8,"valid_output_count":8,"missing_output_count":0,"failure_count":0,"project_hardcoding_count":0},
+  "final_status": "PASS",
+  "stage_handoff_gate": {"artifact_persisted":true,"codex_local_validation":"PASS","downstream_handoff_allowed":true},
+  "artifact_storage_report": {"created_file_count":18,"created_bytes":13190000,"retained_file_count":49,"retained_bytes":13146561,"safe_deleted_file_count":0,"safe_deleted_bytes":0,"review_required_count":0,"inventory_count":67,"cleanup_preview_count":0,"archived_count":2,"deleted_count":0,"skipped_count":0,"manual_review_count":0,"mixed_directory_finding_count":0},
+  "operating_contract": {"workflow":"gpt_stitch_gpt_codex","explicit_visual_approval":true,"manifest_auto_discovery":true},
+  "lifecycle_contract_version": "v1",
+  "lifecycle_registry_path": "docs/planning/artifact-lifecycle-registry-v1.json",
+  "cleanup_report_path": "docs/planning/skill02-cleanup-report-skill02-20260904-000001.json",
+  "artifact_entries": [
+    {"artifact_id":"skill02-approved-source-archive","run_id":"skill02-20260904-000001","skill_id":"02","relative_path":"visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip","artifact_type":"approved_visual_source_archive","lifecycle_status":"REQUIRED_HANDOFF","cleanup_policy":"keep_in_project","safe_to_delete_after":"never while this visual lock is current","current_replacement":null,"referenced_by":["docs/planning/02-approved-visual-source-lock-v1.json","docs/planning/02-skill-output-manifest-v1.json"],"size_bytes":13146561,"sha256":"A1E5ECC01EBE6D6E208DAC40E79165B4C387799464019E44DF5A29EAD2996BCA","created_at":"2026-09-04T00:00:00+08:00","last_verified_at":"2026-09-04T00:00:00+08:00","git_tracked":false,"formal_reference_count":2,"handoff_target":"03","source_artifact_ids":[],"reason":"User-approved production visual and code source","notes":["Contains approved Stitch exports and brand assets"]}
+  ],
+  "output_path_contract_version": "site-factory-output-path-contract-v1",
+  "output_path_evidence": {"output_path_contract_version":"site-factory-output-path-contract-v1","run_id":"skill02-20260904-000001","skill_id":"02","project_root":"E:\\cafe lifestyle","artifacts":[{"artifact_id":"skill02-approved-source-archive","relative_path":"visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip","absolute_path":"E:\\cafe lifestyle\\visual-sources\\stitch\\diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip","sha256":"A1E5ECC01EBE6D6E208DAC40E79165B4C387799464019E44DF5A29EAD2996BCA","required_for_mode":true,"lifecycle_status":"CURRENT"}]}
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "v1",
+  "orchestrator": "skill03",
+  "orchestrator_version": "149-v1",
+  "run_id": "skill02-20260904-000001",
+  "site_id": "diy-cafe-space",
+  "project_root": "E:\\cafe lifestyle",
+  "stage_id": "02",
+  "mode": "initial_visual_design",
+  "status": "PASS_SKILL02_VISUAL_AND_CODE_SOURCE_LOCK_READY",
+  "input_contract_refs": ["docs/site-blueprint/skill01-output-manifest-v1.json"],
+  "approval_refs": ["docs/planning/02-approved-visual-source-lock-v1.json"],
+  "output_refs": ["docs/planning/02-skill-output-manifest-v1.json", "docs/planning/02-stitch-final-screenshot-manifest-v1.json"],
+  "next_stage": "03-controlled-astro-implementation",
+  "resume_token": null
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill05-20260908-000010",
+  "stage_id": "05",
+  "required_cli": "D:\\aoemo\\site-factory-admin-zh-cn\\resources\\package-toolkit\\bin\\package-toolkit.mjs",
+  "required_cli_exists": true,
+  "fallback_engine": null,
+  "fallback_basis": "The installed shared Package Toolkit was used directly with its standard yazl+yauzl engine.",
+  "status": "SHARED_TOOLKIT_USED"
+}

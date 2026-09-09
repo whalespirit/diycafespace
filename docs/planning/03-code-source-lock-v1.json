@@ -1,0 +1,88 @@
+{
+  "schema_version": "v1",
+  "stage": "03-controlled-astro-implementation",
+  "site_id": "diy-cafe-space",
+  "created_at": "2026-09-04T00:00:00+08:00",
+  "source_authority": {
+    "archive_path": "visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip",
+    "archive_sha256": "A1E5ECC01EBE6D6E208DAC40E79165B4C387799464019E44DF5A29EAD2996BCA",
+    "archive_sha256_verified": true,
+    "non_directory_file_count": 49,
+    "expected_file_count": 49,
+    "source_content_fingerprint_sha256": "41D27E335FE8D6E5F16C21E039F444B2F1C917ABD2915894377A7A67F28ED295",
+    "audit_scope": "The project-local archive only; no Downloads fallback was used."
+  },
+  "archive_inventory": {
+    "code_html": 13,
+    "design_markdown": 12,
+    "screen_png": 13,
+    "screen_preview_jpg": 1,
+    "brand_assets": 10,
+    "total_non_directory_files": 49,
+    "code_html_breakdown": {
+      "selected_page_authorities": 10,
+      "candidate_001_superseded_variants": 2,
+      "candidate_002_brand_icon_reference": 1
+    },
+    "design_markdown_breakdown": {
+      "candidate_001_page_notes": 10,
+      "candidate_002_mobile_and_icon_notes": 2
+    },
+    "screen_png_breakdown": {
+      "candidate_001_including_superseded_mobile_and_icon": 11,
+      "candidate_002_approved_mobile_and_icon": 2
+    }
+  },
+  "authority_order": [
+    "approved screenshots",
+    "selected Stitch HTML/CSS",
+    "approved local brand assets",
+    "Skill 01 content and structure authority"
+  ],
+  "selected_page_sources": [
+    {"page_type": "homepage_desktop", "archive_entry": "approved-visual-source/candidate-001/home-desktop/code.html", "sha256": "328225F8A719C5A8724F693659083930025269DC5284B10F96509046D3E25C7F", "route": "/"},
+    {"page_type": "homepage_mobile", "archive_entry": "approved-visual-source/candidate-002/home-mobile/code.html", "sha256": "03587ABA36C6564CD819ACD5B7C011B8D3D118AA0252F474B95853EF409AE937", "route": "/"},
+    {"page_type": "all_stories", "archive_entry": "approved-visual-source/candidate-001/all-desktop/code.html", "sha256": "252648206D8C1CF5ED192BB40F5E00949277568709F1340DE11BC489870DCD9D", "route": "/all/"},
+    {"page_type": "recipes", "archive_entry": "approved-visual-source/candidate-001/recipes-desktop/code.html", "sha256": "F0074760D27B600BF0A09F950CA60F1260B148246091FFD6A084BB205203D935", "route": "/recipes/"},
+    {"page_type": "spaces", "archive_entry": "approved-visual-source/candidate-001/spaces-desktop/code.html", "sha256": "77D0F5231C800292B0AECC6DA933DBBED3F28872D7D1757CF097E83EB5C280FC", "route": "/spaces/"},
+    {"page_type": "equipment", "archive_entry": "approved-visual-source/candidate-001/equipment-desktop/code.html", "sha256": "132D5DB3B1A632F8FBF05F3636D13E66000B94DD4C72668319A72BB56FE7BB6C", "route": "/equipment/"},
+    {"page_type": "lifestyle", "archive_entry": "approved-visual-source/candidate-001/lifestyle-desktop/code.html", "sha256": "269E1594912DCC3609F987C26280F19E3D54834F05B1D7C4A0FB30B1E639BF8D", "route": "/lifestyle/"},
+    {"page_type": "article", "archive_entry": "approved-visual-source/candidate-001/article-desktop/code.html", "sha256": "6DD6BA312BE78505E1FDC9BE406C4D5F5E8AB0FC305A53BEED17D514E68C4579", "route": "/articles/[slug]/"},
+    {"page_type": "about_contact", "archive_entry": "approved-visual-source/candidate-001/about-desktop/code.html", "sha256": "6BEEB8F9F056A901282AB8AFCE69D3F766741BE66B1DD01C172E3DFEBF8288E3", "routes": ["/about/", "/contact/"]},
+    {"page_type": "legal_family", "archive_entry": "approved-visual-source/candidate-001/legal-desktop/code.html", "sha256": "3EECBD3CB36FC5A716F418EA855CEDC6FBFC27BAD7ABD25716BB43852D9EAA83", "routes": ["/privacy-policy/", "/terms/", "/user-agreement/", "/affiliate-disclosure/"]}
+  ],
+  "superseded_sources": [
+    {"archive_entry": "approved-visual-source/candidate-001/home-mobile/screen.png", "sha256": "C9EEE9F0BE8F125F6775E589AE1AA8AE55B59A4EB8B44BC450426367D158C2C6", "replacement": "approved-visual-source/candidate-002/home-mobile/screen.png", "status": "SUPERSEDED_NOT_PRODUCTION_AUTHORITY"},
+    {"archive_entry": "approved-visual-source/candidate-001/icon/screen.png", "sha256": "B368092B69F569CD14B80FE15A57B00E28AA138ED6AEA07F6EAE9C71F7830623", "replacement": "approved-visual-source/candidate-002/icon/screen.png", "status": "SUPERSEDED_NOT_PRODUCTION_AUTHORITY"}
+  ],
+  "verification": {
+    "skill02_output_paths_checked": 8,
+    "skill02_output_paths_passing": 8,
+    "selected_code_hashes_checked": 10,
+    "selected_code_hashes_passing": 10,
+    "approved_screenshot_hashes_checked": 11,
+    "approved_screenshot_hashes_passing": 11,
+    "superseded_signature_selected": false,
+    "paired_visual_dom_css_comparisons_completed": 15,
+    "paired_visual_dom_css_comparisons_passing": 15,
+    "result": "PASS"
+  },
+  "selected_export_remote_image_references": [
+    {"page_type": "homepage_desktop", "count": 10},
+    {"page_type": "homepage_mobile", "count": 10},
+    {"page_type": "all_stories", "count": 12},
+    {"page_type": "recipes", "count": 8},
+    {"page_type": "spaces", "count": 9},
+    {"page_type": "equipment", "count": 7},
+    {"page_type": "lifestyle", "count": 7},
+    {"page_type": "article", "count": 6},
+    {"page_type": "about_contact", "count": 3},
+    {"page_type": "legal_family", "count": 2}
+  ],
+  "implementation_constraints": [
+    "Use visual structure and local approved brand assets; do not promote Stitch demo copy or claims.",
+    "Replace remote Tailwind, Google fonts, Material Symbols, and Googleusercontent images with local build-time assets or code.",
+    "Do not copy the account-like avatar; implement the approved mobile drawer as accessible Astro behavior.",
+    "Render canonical Skill 01 legal text rather than Stitch legal sample text."
+  ]
+}

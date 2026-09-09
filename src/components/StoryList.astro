@@ -1,0 +1,25 @@
+---
+import type { ArticleInput } from '../lib/validate';
+
+interface Props {
+  articles: readonly ArticleInput[];
+}
+
+const { articles } = Astro.props;
+const formatDate = (value: string) => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(value));
+---
+
+<div class="story-list">
+  {articles.map((article) => (
+    <article class="story-list__item">
+      <a class="story-list__image" href={`/articles/${article.slug}/`} aria-label={`Read ${article.title}`}>
+        <img src={`/${article.featuredImage}`} alt="" width="280" height="175" loading="lazy" />
+      </a>
+      <div class="story-list__content">
+        <p class="story-list__meta">{article.module} · {formatDate(article.publishedAt)}</p>
+        <h3><a href={`/articles/${article.slug}/`}>{article.title}</a></h3>
+        <p>{article.excerpt}</p>
+      </div>
+    </article>
+  ))}
+</div>

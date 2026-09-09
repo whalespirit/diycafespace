@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "uploaded_file": "diy-cafe-space-content-package-skill05-20260908-000010.zip",
+  "extracted_file_count": 97,
+  "same_content_file_count": 0,
+  "skipped_file_count": 3,
+  "input_folder": "content-prep/admin-import/input/articles",
+  "media_manifest_found": true,
+  "structure_manifest_found": false,
+  "package_type": "initial-content-package",
+  "content_fingerprint": "9EA8037D007FC613F6572DA24BCE9E24177CE5336FB5C5C97F4890B534599683",
+  "package_sha256": "54EE2578A4909EF116C8DBA68C9E314301EF07B67EC15EA08F1CF057DF82A192",
+  "project_identity": {
+    "schema_version": "project-identity-v1",
+    "site_id": "diy-cafe-space",
+    "project_root": "E:\\cafe lifestyle",
+    "project_root_realpath": "E:\\cafe lifestyle",
+    "effective_project_contract_sha256": "F594278E45F0BB6D4EE54CCCF61B14AD5A3F66FC2B6DE423A691028C69E598A8",
+    "project_contract_version": "v1",
+    "project_identity_sha256": "0559705E15A6E71EF80E27E2BBE9F3339CBC6C1002A2FE9DD1737CF60BA02DBE",
+    "project_identity_aliases": []
+  },
+  "package_file_count": 99,
+  "image_asset_count": 64,
+  "video_asset_count": 0,
+  "message": "Uploaded and extracted 97 file(s). Run Preview Import next."
+}

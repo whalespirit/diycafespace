@@ -1,0 +1,8 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "rejected_or_superseded": [
+    {"path":"visual-sources/stitch/candidate-001/home-mobile/screen.png","sha256":"C9EEE9F0BE8F125F6775E589AE1AA8AE55B59A4EB8B44BC450426367D158C2C6","status":"SUPERSEDED","replacement":"visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/screen.png"},
+    {"path":"visual-sources/stitch/candidate-001/icon/screen.png","sha256":"B368092B69F569CD14B80FE15A57B00E28AA138ED6AEA07F6EAE9C71F7830623","status":"SUPERSEDED","replacement":"visual-sources/stitch/approved-visual-source/candidate-002/icon/screen.png"}
+  ]
+}

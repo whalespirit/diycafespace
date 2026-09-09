@@ -1,0 +1,22 @@
+{
+  "schema_version": "v1",
+  "run_id": "skill01-20260904-000001",
+  "skill_id": "01",
+  "site_id": "diy-cafe-space",
+  "inventory_count": 210,
+  "cleanup_preview": [],
+  "archived": [],
+  "deleted": [],
+  "skipped": [],
+  "manual_review": [],
+  "actions_summary": {
+    "previewed": 0,
+    "archived": 0,
+    "deleted": 0,
+    "skipped": 0,
+    "manual_review": 0
+  },
+  "exact_path_cleanup_performed": false,
+  "reason": "All created outputs and the copied raw archive are CURRENT or REQUIRED_HANDOFF; no path qualifies for removal.",
+  "status": "PASS"
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "v1",
+  "orchestrator_version": "149-v1",
+  "run_id": "skill01-20260904-000001",
+  "skill_id": "01",
+  "stage_id": "skill01_lock_and_archive",
+  "site_id": "diy-cafe-space",
+  "project_root": "E:\\cafe lifestyle",
+  "status": "PASS",
+  "next_stage": "skill02_initial_visual_and_code_source",
+  "resume_token": null,
+  "input_identity": {
+    "raw_source": "cafe lifestyle-organized-v1",
+    "raw_file_count": 210,
+    "publish_anchor_date": "2026-09-03",
+    "timezone": "America/New_York"
+  },
+  "output_identity": {
+    "archive_batch_id": "diy-cafe-space-20260904-000001",
+    "manifest_path": "docs/site-blueprint/skill01-output-manifest-v1.json",
+    "lifecycle_registry_path": "docs/planning/artifact-lifecycle-registry-v1.json"
+  },
+  "human_approval_refs": [
+    "site identity approved",
+    "hierarchy approved",
+    "SEO/GEO approved",
+    "homepage planning prototype approved",
+    "legal feature boundary approved",
+    "expanded legal drafts approved"
+  ],
+  "blockers": [],
+  "warnings": [
+    "Domain registration and production activation remain unverified.",
+    "Skill 01 prototype is planning-only and cannot authorize implementation."
+  ]
+}

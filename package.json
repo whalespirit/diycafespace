@@ -1,0 +1,22 @@
+{
+  "name": "diy-cafe-space",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "set \"ASTRO_TELEMETRY_DISABLED=1\"&& astro check",
+    "test": "vitest run",
+    "validate:data": "node scripts/validate-data.bundle.mjs"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@astrojs/sitemap": "^3.6.0",
+    "@playwright/test": "^1.63.0",
+    "astro": "^5.14.0",
+    "typescript": "^5.6.3",
+    "vitest": "^3.2.4"
+  }
+}

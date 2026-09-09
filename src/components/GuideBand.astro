@@ -1,0 +1,22 @@
+---
+import type { ArticleInput } from '../lib/validate';
+
+interface Props {
+  article: ArticleInput;
+  href: string;
+  moduleLabel: string;
+}
+
+const { article, href, moduleLabel } = Astro.props;
+---
+
+<section class="guide-band" data-home-section="small-space-guide" aria-labelledby="guide-band-title">
+  <div class="site-container guide-band__grid">
+    <img src={`/${article.featuredImage}`} alt={article.title} width="1200" height="750" loading="lazy" />
+    <div class="guide-band__content">
+      <h2 id="guide-band-title"><span>The Small-Space</span>{' '}<span>Coffee Guide</span></h2>
+      <p>{article.excerpt}</p>
+      <a href={href}>Browse {moduleLabel}<span aria-hidden="true"> →</span></a>
+    </div>
+  </div>
+</section>

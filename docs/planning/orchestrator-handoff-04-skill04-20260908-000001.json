@@ -1,0 +1,26 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill04-20260908-000001",
+  "stage_id": "04",
+  "status": "PASS_READY_FOR_SKILL_06",
+  "project_root": "E:\\cafe lifestyle",
+  "next_stage": "05-content-package",
+  "downstream_handoff_allowed": true,
+  "prepared_article_count": 32,
+  "prepared_media_count": 64,
+  "needs_review_count": 0,
+  "required_approval_phrase": "确认 Skill 04 的 32 篇 prepared content、日期、Legal 和图片审核表，允许完成 Skill 04。",
+  "output_manifest_path": "docs/planning/04-skill-output-manifest-v1.json",
+  "human_review_path": "docs/planning/human-review-summary-content-prep-skill04-20260908-000001.md",
+  "contact_sheet_path": "content-prep/prepared-content/review/skill04-image-contact-sheet.jpg",
+  "resume_condition": null,
+  "created_at": "2026-09-08T12:30:00+08:00",
+  "user_prepared_content_approval_received": true,
+  "approval_evidence": {
+    "text": "确认 Skill 04 的 32 篇 prepared content、日期、Legal 和图片审核表，允许完成 Skill 04。",
+    "received_at": "2026-09-08T06:17:51.901Z",
+    "source": "Direct user message in the Skill 04 review task"
+  },
+  "completed_at": "2026-09-08T06:17:51.901Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "approved_candidate": "candidate-001-plus-candidate-002-delta",
+  "screenshots": [
+    {"page_type":"homepage_desktop","path":"visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/screen.png","sha256":"F6342B32993BF0EEB05699B37A4E7F2BBCFF7EAAD65755FF380D6015471C4F65"},
+    {"page_type":"homepage_mobile","path":"visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/screen.png","sha256":"3FB7BEE7872C49AA1E22A6DAB18C8A42ADC6B17BE219822F6220AE933F2A0237"},
+    {"page_type":"all_stories","path":"visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png","sha256":"12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"},
+    {"page_type":"recipes_module","path":"visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/screen.png","sha256":"974077CBA8E9B7ED4050043ACF379E92D5EBE04284A3776CE91F22C079446EF5"},
+    {"page_type":"spaces_module","path":"visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/screen.png","sha256":"3D7FCE365C0D17EF704930377C37FE83AB251324773EBA92E4244C9467798B30"},
+    {"page_type":"equipment_module","path":"visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/screen.png","sha256":"5B629C97FC4A779A612A48683FAC3429F68DEC5DBB66D1DBEF0C85DC231923A2"},
+    {"page_type":"lifestyle_module","path":"visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png","sha256":"F7EAEB136E6254500C780FD4002DF3BF252296494E0B1315E7D7A0AD451264DB"},
+    {"page_type":"article","path":"visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png","sha256":"52EC71F95945A791FFC0394680B4E34032D752C7C8108F4712E1618F55AD926F"},
+    {"page_type":"about","path":"visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png","sha256":"45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"},
+    {"page_type":"legal_family","path":"visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png","sha256":"6305A6BDFE5C2A5AE92D7EAE4A903079E48622BEACAE274E105E8DE3B21B5111"},
+    {"page_type":"brand_mark","path":"visual-sources/stitch/approved-visual-source/candidate-002/icon/screen.png","sha256":"014A45520691E7258BBFD877FDC16AAD4D2281A3961167059FAF2B04DAF36231"}
+  ],
+  "implementation_notes": [
+    "Stitch prose and metrics are layout-only placeholders and are not content authority.",
+    "Contact reuses the approved About/Legal editorial layout language.",
+    "Mobile implementation adds a hamburger menu and removes the account-like avatar control."
+  ]
+}

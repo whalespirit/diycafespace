@@ -1,0 +1,16 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import ArticleLayout from '../../../../../src/layouts/ArticleLayout.astro';
+import type { ArticleInput } from '../../../../../src/lib/validate.ts';
+
+const entry = await getEntry('articles', 'malicious');
+if (!entry) throw new Error('Missing malicious rendering fixture.');
+const entries = await getCollection('articles');
+const article: ArticleInput = { slug: entry.id, ...entry.data, body: entry.body ?? '' };
+const related: ArticleInput[] = entries
+  .filter((candidate) => candidate.id === 'related-fixture')
+  .map((candidate) => ({ slug: candidate.id, ...candidate.data, body: candidate.body ?? '' }));
+const { Content } = await render(entry);
+---
+
+<ArticleLayout {article} {related}><Content /></ArticleLayout>

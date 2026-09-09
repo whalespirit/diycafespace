@@ -1,0 +1,2490 @@
+{
+  "schema_version": "v1",
+  "skill_id": "07",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill06-20260908-000001",
+  "preflight": {
+    "status": "PASS",
+    "validate_data": "PASS",
+    "json_bom_count": 0,
+    "package_schema": "PASS",
+    "allowed_roots": "PASS"
+  },
+  "package_identity": {
+    "zip_path": "content-prep/packages/diy-cafe-space-content-package-skill05-20260908-000010.zip",
+    "outer_archive_sha256": "54EE2578A4909EF116C8DBA68C9E314301EF07B67EC15EA08F1CF057DF82A192",
+    "normalized_file_manifest_sha256": "06DA21E1F6CD8FA7754A900F246175195FC90C1B44959F3E75ADD90734B11DA4",
+    "package_manifest_sha256": "E71F36262476171CF9E33A5BE2A54BC7D083C546506E1AA81220D39BEB32C31F",
+    "identity_match": true,
+    "content_fingerprint": "9EA8037D007FC613F6572DA24BCE9E24177CE5336FB5C5C97F4890B534599683"
+  },
+  "admin_binding": {
+    "admin_url": "http://127.0.0.1:4392",
+    "site_id_match": true,
+    "project_root_match": true,
+    "result": "PASS"
+  },
+  "preview": {
+    "found_article_count": 32,
+    "invalid_count": 0,
+    "needs_review_count": 0,
+    "skipped_duplicate_count": 32,
+    "will_add": 0,
+    "will_update": 0,
+    "will_delete": 0,
+    "risk_level": "low"
+  },
+  "apply_decision": {
+    "safe_duplicate_no_op": true,
+    "apply_required": false,
+    "apply_executed": false,
+    "decision_reason": "Exact duplicate projection; no write permitted or needed."
+  },
+  "validation": {
+    "schema_version": "v1",
+    "run_id": "skill06-20260908-000001",
+    "site_id": "diy-cafe-space",
+    "data_validation": "PASS",
+    "unit_tests": "PASS",
+    "astro_check": {
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0,
+      "hints": 2
+    },
+    "astro_build": {
+      "status": "PASS",
+      "pages": 44
+    },
+    "admin_article_tests": {
+      "status": "PASS",
+      "passed": 16,
+      "failed": 0,
+      "skipped_external_fixture": 1
+    },
+    "frontend_quick_qa": "PASS_CONFIRMED_BY_USER",
+    "legal_routes": [
+      "/about/",
+      "/privacy-policy/",
+      "/terms/",
+      "/user-agreement/"
+    ],
+    "footer_legal_link_count": 4,
+    "apply_executed": false,
+    "validated_at": "2026-09-08T09:37:13.561Z"
+  },
+  "outputs": [
+    {
+      "path": "docs/planning/admin-preview-evidence-skill06-20260908-000001.json",
+      "sha256": "CC26F1A6BEFAA590183485D84067B36CC13C5CBFF05BC27A6E215A5D4B99D2FC",
+      "status": "PASS"
+    },
+    {
+      "path": "docs/planning/admin-upload-evidence-skill06-20260908-000003.json",
+      "sha256": "8C1D2F256C8664CFA1FE11D9F2F05D74D1C44535EBBE9B77151543966AA97E02",
+      "status": "PASS"
+    },
+    {
+      "path": "docs/planning/admin-apply-evidence-skill06-20260908-000001.json",
+      "sha256": "E0B4D81200309659A2718950D5A46A6B7A93207E25A4170EB8BE23393A669904",
+      "status": "PASS"
+    },
+    {
+      "path": "docs/planning/admin-validation-result-skill06-20260908-000001.json",
+      "sha256": "A506C337641007B5AD10C40406B89D39FA3744312225D065237F0897A3AB6348",
+      "status": "PASS"
+    },
+    {
+      "path": "docs/planning/admin-import-qa-report-skill06-20260908-000001.md",
+      "sha256": "CBD576DE588B69AEDE499C8424CB29764C8E411EF925E09FD7F4903969A153B9",
+      "status": "PASS"
+    },
+    {
+      "path": "docs/planning/source-to-final-slug-map-skill06-20260908-000001.json",
+      "sha256": "BF2B50387631DD0A65606E4CBE493457C2D62187EE77751EA463D0414DC05DA4",
+      "status": "PASS"
+    },
+    {
+      "path": "docs/planning/skill06-cleanup-report-skill06-20260908-000001.json",
+      "sha256": "4FEE1DEC47A12AF4B83A46881B438D604FE10CB8EAE1AF363378E84429BA8AD8",
+      "status": "PASS"
+    },
+    {
+      "path": "docs/planning/orchestrator-handoff-06-skill06-20260908-000001.json",
+      "sha256": "921EDB213BFDD49A62CBB6B7AB3F0930FC8BDDA8238F782B5E8980B6B0392792",
+      "status": "PASS"
+    }
+  ],
+  "stage_handoff_gate": {
+    "artifact_persisted": true,
+    "codex_local_validation": "PASS",
+    "downstream_handoff_allowed": true
+  },
+  "artifact_storage_report": {
+    "created_file_count": 9,
+    "created_bytes": 454659,
+    "retained_file_count": 9,
+    "retained_bytes": 454659,
+    "safe_deleted_file_count": 2,
+    "safe_deleted_bytes": 0,
+    "review_required_count": 0,
+    "inventory_count": 11,
+    "cleanup_preview_count": 2,
+    "archived_count": 0,
+    "deleted_count": 2,
+    "skipped_count": 0,
+    "manual_review_count": 0,
+    "mixed_directory_finding_count": 0
+  },
+  "frontend_only_repair_gate": {
+    "evaluated": true,
+    "posts_json_unchanged": true,
+    "categories_json_unchanged": true,
+    "sections_json_unchanged": true,
+    "content_package_unchanged": true,
+    "frontend_only": false,
+    "direct_handoff_to_skill08": false
+  },
+  "final_status": "PASS_SAFE_DUPLICATE_NO_OP",
+  "operating_contract": {
+    "admin_start_by_user": true,
+    "admin_url_discovered_by_codex": true,
+    "safe_auto_apply": true,
+    "direct_local_user_review": true,
+    "key_page_screenshots_required": false
+  },
+  "artifact_entries": [
+    {
+      "artifact_id": "skill06-preview",
+      "run_id": "skill06-20260908-000001",
+      "skill_id": "06",
+      "relative_path": "docs/planning/admin-preview-evidence-skill06-20260908-000001.json",
+      "artifact_type": "admin_preview_evidence",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Only after verified downstream replacement.",
+      "current_replacement": null,
+      "referenced_by": [
+        "docs/planning/06-skill-output-manifest-skill06-20260908-000001.json"
+      ],
+      "size_bytes": 443395,
+      "sha256": "CC26F1A6BEFAA590183485D84067B36CC13C5CBFF05BC27A6E215A5D4B99D2FC",
+      "created_at": "2026-09-08T09:37:13.561Z",
+      "last_verified_at": "2026-09-08T09:37:13.561Z",
+      "git_tracked": false,
+      "formal_reference_count": 1,
+      "handoff_target": "skill07",
+      "source_artifact_ids": [
+        "skill05-package"
+      ],
+      "reason": "Skill 06 safe duplicate no-op evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill06-upload",
+      "run_id": "skill06-20260908-000001",
+      "skill_id": "06",
+      "relative_path": "docs/planning/admin-upload-evidence-skill06-20260908-000003.json",
+      "artifact_type": "admin_upload_evidence",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Only after verified downstream replacement.",
+      "current_replacement": null,
+      "referenced_by": [
+        "docs/planning/06-skill-output-manifest-skill06-20260908-000001.json"
+      ],
+      "size_bytes": 1181,
+      "sha256": "8C1D2F256C8664CFA1FE11D9F2F05D74D1C44535EBBE9B77151543966AA97E02",
+      "created_at": "2026-09-08T09:37:13.561Z",
+      "last_verified_at": "2026-09-08T09:37:13.561Z",
+      "git_tracked": false,
+      "formal_reference_count": 1,
+      "handoff_target": "skill07",
+      "source_artifact_ids": [
+        "skill05-package"
+      ],
+      "reason": "Skill 06 safe duplicate no-op evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill06-apply",
+      "run_id": "skill06-20260908-000001",
+      "skill_id": "06",
+      "relative_path": "docs/planning/admin-apply-evidence-skill06-20260908-000001.json",
+      "artifact_type": "admin_apply_evidence",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Only after verified downstream replacement.",
+      "current_replacement": null,
+      "referenced_by": [
+        "docs/planning/06-skill-output-manifest-skill06-20260908-000001.json"
+      ],
+      "size_bytes": 444,
+      "sha256": "E0B4D81200309659A2718950D5A46A6B7A93207E25A4170EB8BE23393A669904",
+      "created_at": "2026-09-08T09:37:13.561Z",
+      "last_verified_at": "2026-09-08T09:37:13.561Z",
+      "git_tracked": false,
+      "formal_reference_count": 1,
+      "handoff_target": "skill07",
+      "source_artifact_ids": [
+        "skill05-package"
+      ],
+      "reason": "Skill 06 safe duplicate no-op evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill06-validation",
+      "run_id": "skill06-20260908-000001",
+      "skill_id": "06",
+      "relative_path": "docs/planning/admin-validation-result-skill06-20260908-000001.json",
+      "artifact_type": "admin_validation_result",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Only after verified downstream replacement.",
+      "current_replacement": null,
+      "referenced_by": [
+        "docs/planning/06-skill-output-manifest-skill06-20260908-000001.json"
+      ],
+      "size_bytes": 690,
+      "sha256": "A506C337641007B5AD10C40406B89D39FA3744312225D065237F0897A3AB6348",
+      "created_at": "2026-09-08T09:37:13.561Z",
+      "last_verified_at": "2026-09-08T09:37:13.561Z",
+      "git_tracked": false,
+      "formal_reference_count": 1,
+      "handoff_target": "skill07",
+      "source_artifact_ids": [
+        "skill05-package"
+      ],
+      "reason": "Skill 06 safe duplicate no-op evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill06-report",
+      "run_id": "skill06-20260908-000001",
+      "skill_id": "06",
+      "relative_path": "docs/planning/admin-import-qa-report-skill06-20260908-000001.md",
+      "artifact_type": "admin_import_qa_report",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Only after verified downstream replacement.",
+      "current_replacement": null,
+      "referenced_by": [
+        "docs/planning/06-skill-output-manifest-skill06-20260908-000001.json"
+      ],
+      "size_bytes": 814,
+      "sha256": "CBD576DE588B69AEDE499C8424CB29764C8E411EF925E09FD7F4903969A153B9",
+      "created_at": "2026-09-08T09:37:13.561Z",
+      "last_verified_at": "2026-09-08T09:37:13.561Z",
+      "git_tracked": false,
+      "formal_reference_count": 1,
+      "handoff_target": "skill07",
+      "source_artifact_ids": [
+        "skill05-package"
+      ],
+      "reason": "Skill 06 safe duplicate no-op evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill06-mapping",
+      "run_id": "skill06-20260908-000001",
+      "skill_id": "06",
+      "relative_path": "docs/planning/source-to-final-slug-map-skill06-20260908-000001.json",
+      "artifact_type": "source_to_final_slug_map",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Only after verified downstream replacement.",
+      "current_replacement": null,
+      "referenced_by": [
+        "docs/planning/06-skill-output-manifest-skill06-20260908-000001.json"
+      ],
+      "size_bytes": 5869,
+      "sha256": "BF2B50387631DD0A65606E4CBE493457C2D62187EE77751EA463D0414DC05DA4",
+      "created_at": "2026-09-08T09:37:13.561Z",
+      "last_verified_at": "2026-09-08T09:37:13.561Z",
+      "git_tracked": false,
+      "formal_reference_count": 1,
+      "handoff_target": "skill07",
+      "source_artifact_ids": [
+        "skill05-package"
+      ],
+      "reason": "Skill 06 safe duplicate no-op evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill06-cleanup",
+      "run_id": "skill06-20260908-000001",
+      "skill_id": "06",
+      "relative_path": "docs/planning/skill06-cleanup-report-skill06-20260908-000001.json",
+      "artifact_type": "cleanup_report",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Only after verified downstream replacement.",
+      "current_replacement": null,
+      "referenced_by": [
+        "docs/planning/06-skill-output-manifest-skill06-20260908-000001.json"
+      ],
+      "size_bytes": 1390,
+      "sha256": "4FEE1DEC47A12AF4B83A46881B438D604FE10CB8EAE1AF363378E84429BA8AD8",
+      "created_at": "2026-09-08T09:37:13.561Z",
+      "last_verified_at": "2026-09-08T09:37:13.561Z",
+      "git_tracked": false,
+      "formal_reference_count": 1,
+      "handoff_target": "skill07",
+      "source_artifact_ids": [
+        "skill05-package"
+      ],
+      "reason": "Skill 06 safe duplicate no-op evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill06-handoff",
+      "run_id": "skill06-20260908-000001",
+      "skill_id": "06",
+      "relative_path": "docs/planning/orchestrator-handoff-06-skill06-20260908-000001.json",
+      "artifact_type": "orchestrator_handoff",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Only after verified downstream replacement.",
+      "current_replacement": null,
+      "referenced_by": [
+        "docs/planning/06-skill-output-manifest-skill06-20260908-000001.json"
+      ],
+      "size_bytes": 876,
+      "sha256": "921EDB213BFDD49A62CBB6B7AB3F0930FC8BDDA8238F782B5E8980B6B0392792",
+      "created_at": "2026-09-08T09:37:13.561Z",
+      "last_verified_at": "2026-09-08T09:37:13.561Z",
+      "git_tracked": false,
+      "formal_reference_count": 1,
+      "handoff_target": "skill07",
+      "source_artifact_ids": [
+        "skill05-package"
+      ],
+      "reason": "Skill 06 safe duplicate no-op evidence.",
+      "notes": []
+    }
+  ],
+  "cleanup_report_path": "docs/planning/skill06-cleanup-report-skill06-20260908-000001.json",
+  "lifecycle_registry_path": "docs/planning/artifact-lifecycle-registry-v1.json",
+  "lifecycle_contract_version": "v1",
+  "output_path_contract_version": "site-factory-output-path-contract-v1",
+  "output_path_evidence": {
+    "output_path_contract_version": "site-factory-output-path-contract-v1",
+    "run_id": "skill06-20260908-000001",
+    "skill_id": "06",
+    "project_root": "E:\\cafe lifestyle",
+    "artifacts": [
+      {
+        "artifact_id": "skill06-preview",
+        "relative_path": "docs/planning/admin-preview-evidence-skill06-20260908-000001.json",
+        "absolute_path": "E:\\cafe lifestyle\\docs\\planning\\admin-preview-evidence-skill06-20260908-000001.json",
+        "sha256": "CC26F1A6BEFAA590183485D84067B36CC13C5CBFF05BC27A6E215A5D4B99D2FC",
+        "required_for_mode": true,
+        "lifecycle_status": "CURRENT"
+      },
+      {
+        "artifact_id": "skill06-upload",
+        "relative_path": "docs/planning/admin-upload-evidence-skill06-20260908-000003.json",
+        "absolute_path": "E:\\cafe lifestyle\\docs\\planning\\admin-upload-evidence-skill06-20260908-000003.json",
+        "sha256": "8C1D2F256C8664CFA1FE11D9F2F05D74D1C44535EBBE9B77151543966AA97E02",
+        "required_for_mode": true,
+        "lifecycle_status": "CURRENT"
+      },
+      {
+        "artifact_id": "skill06-apply",
+        "relative_path": "docs/planning/admin-apply-evidence-skill06-20260908-000001.json",
+        "absolute_path": "E:\\cafe lifestyle\\docs\\planning\\admin-apply-evidence-skill06-20260908-000001.json",
+        "sha256": "E0B4D81200309659A2718950D5A46A6B7A93207E25A4170EB8BE23393A669904",
+        "required_for_mode": true,
+        "lifecycle_status": "CURRENT"
+      },
+      {
+        "artifact_id": "skill06-validation",
+        "relative_path": "docs/planning/admin-validation-result-skill06-20260908-000001.json",
+        "absolute_path": "E:\\cafe lifestyle\\docs\\planning\\admin-validation-result-skill06-20260908-000001.json",
+        "sha256": "A506C337641007B5AD10C40406B89D39FA3744312225D065237F0897A3AB6348",
+        "required_for_mode": true,
+        "lifecycle_status": "CURRENT"
+      },
+      {
+        "artifact_id": "skill06-report",
+        "relative_path": "docs/planning/admin-import-qa-report-skill06-20260908-000001.md",
+        "absolute_path": "E:\\cafe lifestyle\\docs\\planning\\admin-import-qa-report-skill06-20260908-000001.md",
+        "sha256": "CBD576DE588B69AEDE499C8424CB29764C8E411EF925E09FD7F4903969A153B9",
+        "required_for_mode": true,
+        "lifecycle_status": "CURRENT"
+      },
+      {
+        "artifact_id": "skill06-mapping",
+        "relative_path": "docs/planning/source-to-final-slug-map-skill06-20260908-000001.json",
+        "absolute_path": "E:\\cafe lifestyle\\docs\\planning\\source-to-final-slug-map-skill06-20260908-000001.json",
+        "sha256": "BF2B50387631DD0A65606E4CBE493457C2D62187EE77751EA463D0414DC05DA4",
+        "required_for_mode": true,
+        "lifecycle_status": "CURRENT"
+      },
+      {
+        "artifact_id": "skill06-cleanup",
+        "relative_path": "docs/planning/skill06-cleanup-report-skill06-20260908-000001.json",
+        "absolute_path": "E:\\cafe lifestyle\\docs\\planning\\skill06-cleanup-report-skill06-20260908-000001.json",
+        "sha256": "4FEE1DEC47A12AF4B83A46881B438D604FE10CB8EAE1AF363378E84429BA8AD8",
+        "required_for_mode": true,
+        "lifecycle_status": "CURRENT"
+      },
+      {
+        "artifact_id": "skill06-handoff",
+        "relative_path": "docs/planning/orchestrator-handoff-06-skill06-20260908-000001.json",
+        "absolute_path": "E:\\cafe lifestyle\\docs\\planning\\orchestrator-handoff-06-skill06-20260908-000001.json",
+        "sha256": "921EDB213BFDD49A62CBB6B7AB3F0930FC8BDDA8238F782B5E8980B6B0392792",
+        "required_for_mode": true,
+        "lifecycle_status": "CURRENT"
+      }
+    ]
+  },
+  "identity_resolution": {
+    "status": "PASS",
+    "mapping_path": "docs/planning/source-to-final-slug-map-skill06-20260908-000001.json",
+    "mapping_sha256": "BF2B50387631DD0A65606E4CBE493457C2D62187EE77751EA463D0414DC05DA4",
+    "source_count": 32,
+    "final_count": 32,
+    "mechanical_suffix_count": 0
+  },
+  "preview_apply_parity": {
+    "preview_payload_sha256": "BFE5F771652ED6F7577726D2A93A08E5BE5A7BABD7369387DD1B2E779A356FE5",
+    "staging_payload_sha256": "BFE5F771652ED6F7577726D2A93A08E5BE5A7BABD7369387DD1B2E779A356FE5",
+    "status": "NOT_APPLIED"
+  },
+  "media_projection": {
+    "featured_image_projected": 32,
+    "closing_image_projected": 32,
+    "missing_media_assignment": 0,
+    "undeclared_media_reference_count": 0
+  },
+  "validator_media_path_validation": {
+    "validator_contract_version": "site-factory-validator-media-path-contract-v1",
+    "media_root": "/assets/images/",
+    "validated_reference_count": 64,
+    "missing_file_count": 0,
+    "invalid_path_count": 0,
+    "unsupported_extension_count": 0,
+    "undeclared_media_reference_count": 0,
+    "status": "PASS",
+    "report_path": "docs/planning/admin-preview-evidence-skill06-20260908-000001.json"
+  },
+  "project_identity_evidence": {
+    "site_id": "diy-cafe-space",
+    "project_identity_sha256": "0559705E15A6E71EF80E27E2BBE9F3339CBC6C1002A2FE9DD1737CF60BA02DBE",
+    "project_contract_version": "v1",
+    "identity_status": "PASS",
+    "package_target_identity_match": true,
+    "preview_apply_identity_match": true,
+    "release_identity_match": false
+  },
+  "editorial_content_quality": {
+    "schema_version": "editorial-content-quality-report-v1",
+    "validator_version": "v1",
+    "source": "content-prep/prepared-content/prepared-posts.json",
+    "articles": [
+      {
+        "slug": "brown-sugar-cold-foam-iced-latte",
+        "hits": []
+      },
+      {
+        "slug": "cafe-drinks-under-2-dollars",
+        "hits": []
+      },
+      {
+        "slug": "cold-foam-matcha-latte",
+        "hits": []
+      },
+      {
+        "slug": "easy-matcha-latte-without-expensive-equipment",
+        "hits": []
+      },
+      {
+        "slug": "salted-caramel-cold-foam-coffee",
+        "hits": []
+      },
+      {
+        "slug": "stable-cold-foam-at-home",
+        "hits": []
+      },
+      {
+        "slug": "starbucks-vanilla-sweet-cream-cold-foam-at-home",
+        "hits": []
+      },
+      {
+        "slug": "strawberry-matcha-cloud-drink",
+        "hits": []
+      },
+      {
+        "slug": "strawberry-matcha-iced-coffee",
+        "hits": []
+      },
+      {
+        "slug": "strawberry-matcha-latte-at-home",
+        "hits": []
+      },
+      {
+        "slug": "coffee-bar-cart-ideas",
+        "hits": []
+      },
+      {
+        "slug": "coffee-bar-ideas-small-apartments",
+        "hits": []
+      },
+      {
+        "slug": "coffee-station-under-200",
+        "hits": []
+      },
+      {
+        "slug": "hidden-coffee-station-ideas",
+        "hits": []
+      },
+      {
+        "slug": "how-to-style-an-espresso-setup",
+        "hits": []
+      },
+      {
+        "slug": "ikea-coffee-bar-ideas",
+        "hits": []
+      },
+      {
+        "slug": "minimalist-coffee-corner-setup",
+        "hits": []
+      },
+      {
+        "slug": "small-coffee-bar-storage-ideas",
+        "hits": []
+      },
+      {
+        "slug": "tiny-coffee-bar-ideas-for-renters",
+        "hits": []
+      },
+      {
+        "slug": "best-coffee-setup-for-apartment-living",
+        "hits": []
+      },
+      {
+        "slug": "best-espresso-machine-for-beginners",
+        "hits": []
+      },
+      {
+        "slug": "best-milk-frother-under-50",
+        "hits": []
+      },
+      {
+        "slug": "budget-espresso-accessories-that-matter",
+        "hits": []
+      },
+      {
+        "slug": "compact-espresso-setup-for-beginners",
+        "hits": []
+      },
+      {
+        "slug": "espresso-setup-checklist-small-kitchens",
+        "hits": []
+      },
+      {
+        "slug": "we-tested-10-coffee-grinders",
+        "hits": []
+      },
+      {
+        "slug": "coffee-journal",
+        "hits": []
+      },
+      {
+        "slug": "coffee-table-styling",
+        "hits": []
+      },
+      {
+        "slug": "hosting-coffee-friends",
+        "hits": []
+      },
+      {
+        "slug": "morning-coffee-ritual",
+        "hits": []
+      },
+      {
+        "slug": "strawberry-matcha-breakfast-cafe-tray",
+        "hits": []
+      },
+      {
+        "slug": "weekend-cafe-ideas",
+        "hits": []
+      }
+    ],
+    "summary": {
+      "article_count": 32,
+      "affected_article_count": 0,
+      "editorial_meta_text_hit_count": 0,
+      "prompt_residue_hit_count": 0,
+      "html_escape_hit_count": 0,
+      "object_render_hit_count": 0,
+      "placeholder_hit_count": 0,
+      "total_hit_count": 0
+    },
+    "quality_status": "PASS"
+  },
+  "semantic_quality_report_path": "content-prep/prepared-content/reports/editorial-semantic-quality-report-v1.json",
+  "composite_content_quality_status": "COMPOSITE_CONTENT_QUALITY_PASS",
+  "business_authority_validation": {
+    "contract_version": "dynamic-business-authority-r7.1.6",
+    "structure_display_contract_path": "docs/planning/structure-display-contract-v1.json",
+    "hardcoded_business_authority_contract_path": "docs/planning/hardcoded-business-authority-contract-v1.json",
+    "report_path": "docs/planning/business-authority-validation-skill03-20260904-000001.json",
+    "runtime_blocking_finding_count": 0,
+    "non_runtime_review_finding_count": 0,
+    "structure_parity_status": "PASS",
+    "final_status": "PASS",
+    "blocking_status": null
+  },
+  "image_optimization": {
+    "schema_version": "image-optimization-report-v1",
+    "site_id": "diy-cafe-space",
+    "run_id": "skill04-20260908-000001",
+    "contract_version": "site-factory-image-optimization-v1",
+    "policy": {
+      "trigger_bytes": 512000,
+      "max_long_edge_px": 2560,
+      "soft_target_bytes": 1572864,
+      "hard_max_bytes": 2097152,
+      "default_quality": 82,
+      "quality_floor": 70,
+      "no_upscale": true
+    },
+    "items": [
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/brown-sugar-cold-foam-iced-latte/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/brown-sugar-cold-foam-iced-latte/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2154387,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "2AC08DA57E859A3E37ACC0F6D4E70E495C5BBD70C71AC2A543D2708725165535"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 99762,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "97ABB8F13CE1943175486DA3C776C8E48749957536AC13A9CDAB84636EC13CC7"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2054625,
+        "savings_percent": 95.37,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/brown-sugar-cold-foam-iced-latte/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/brown-sugar-cold-foam-iced-latte/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1836668,
+          "width": 1536,
+          "height": 864,
+          "sha256": "27B284E2C5DB8746147DD98BA2412D94EDC5375E1D3669596ED031D7044CBDC5"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 94780,
+          "width": 1536,
+          "height": 864,
+          "sha256": "F5D9DC7F391E6CE6DD40E8BE0AA0FE83B680BCF9B436FA83360E374968D894E1"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1741888,
+        "savings_percent": 94.84,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/cafe-drinks-under-2-dollars/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/cafe-drinks-under-2-dollars/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1950020,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "AD37D583812313911B665411ECDA3318AEC6936CD23C832250A6B76BDF44CD7A"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 83126,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "F94CDD4584BF8805F3BE10921D24741026D4772F9673E0B27358C5D147D4A969"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1866894,
+        "savings_percent": 95.74,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/cafe-drinks-under-2-dollars/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/cafe-drinks-under-2-dollars/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1992822,
+          "width": 1672,
+          "height": 941,
+          "sha256": "251D7D0C04CBF09AADB203E25C0E00ECA9AED1E828FD7EDFB78A43066E24333F"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 110580,
+          "width": 1672,
+          "height": 941,
+          "sha256": "37120EC480BDFAFF40596E8590BC69559F68B9EEDFB3F18C4F426929AA41B580"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1882242,
+        "savings_percent": 94.45,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/cold-foam-matcha-latte/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/cold-foam-matcha-latte/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2181346,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "EDA25B17E2357B320A7756CB7BB2537D607A2ACD28D7550148B973E7A40F80B5"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 116688,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "158BC72AEBBD38B4EA27A663168B6BB5360C2E6F00ACC5075E9224772923E4E3"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2064658,
+        "savings_percent": 94.65,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/cold-foam-matcha-latte/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/cold-foam-matcha-latte/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2153463,
+          "width": 1672,
+          "height": 941,
+          "sha256": "81F1E71457A2A0BDB96FDF13C5A1EFD8C1CA44A1F0BB869383CE535D30F01634"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 120326,
+          "width": 1672,
+          "height": 941,
+          "sha256": "8ECF6E81A0EDF6D10F1E3EC7FCEF9A405CE8AEA915EC57EC1DCC75C42CDAA16D"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2033137,
+        "savings_percent": 94.41,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/easy-matcha-latte/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/easy-matcha-latte-without-expensive-equipment/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2016917,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "5A83779BF6A0BBF81DE1EF369127300655CF8EC54311240EB11C82AC4CB93898"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 67882,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "550DD53106554A4FB8712E31BA2FFA7D78B71D33E2C7F77E1CCE8A532CE9A7C6"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1949035,
+        "savings_percent": 96.63,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/easy-matcha-latte/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/easy-matcha-latte-without-expensive-equipment/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2052766,
+          "width": 1672,
+          "height": 941,
+          "sha256": "52FDA26A865CEE004DD6E61E47E9DDA777AC709562C396569CF1E36B8D4E4CA0"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 108744,
+          "width": 1672,
+          "height": 941,
+          "sha256": "FA6A7A7AEF4BC08D673A68FC689BD53E31E9CEF2FA5876B82969D4809B58FDF0"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1944022,
+        "savings_percent": 94.7,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/salted-caramel-cold-foam-coffee/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/salted-caramel-cold-foam-coffee/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2070715,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "08F81E1EDB37387910B160FEECA66289C745E24917C55F50AEEB7D4906D9DB20"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 77910,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "01C947D887421932CA6EB5B5C00908FCC28F899D305E82BE218591507E6D9D02"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1992805,
+        "savings_percent": 96.24,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/salted-caramel-cold-foam-coffee/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/salted-caramel-cold-foam-coffee/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2114548,
+          "width": 1672,
+          "height": 941,
+          "sha256": "79FEA1065775D6BF0BD1BEAE132A1E352FC6A918C025BA2A7F5D2C759541D0C6"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 121482,
+          "width": 1672,
+          "height": 941,
+          "sha256": "1C6055A8BFD315556945E7AED46014A9F3F2CD6C48CB16CF00A47C562C549ED5"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1993066,
+        "savings_percent": 94.25,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/stable-cold-foam-at-home/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/stable-cold-foam-at-home/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2125899,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "BA81AB2B1BA643C9E3C242A743BF78D19A34B13196BEB2B3D5F70D3EF8188A76"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 109592,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "EEEFD440B36CDE8CA49D21D8495A3ABF3140FC9456C5456CFE0CC3AF19BE2812"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2016307,
+        "savings_percent": 94.84,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/stable-cold-foam-at-home/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/stable-cold-foam-at-home/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1933286,
+          "width": 1672,
+          "height": 941,
+          "sha256": "842F2032BCF89C25BA85F26979F2CFA2DAA70E7B7D4C3D6FE79C72B3B1FB2522"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 87296,
+          "width": 1672,
+          "height": 941,
+          "sha256": "6E19C05F5EA98697E6361A17B1A551FA674FC35EBAD1CAFE606D5738C0619814"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1845990,
+        "savings_percent": 95.48,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/starbucks-vanilla-sweet-cream-cold-foam-at-home/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/starbucks-vanilla-sweet-cream-cold-foam-at-home/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1930183,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "DC70DA768F25FE7D4A5FF6F3144E06D44FA169F43BDA5C06CCE292E825A92D88"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 66674,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "8DF771A3418653F96EC706D1F80C97685D417D406E223E6656EAE6586D82FAE4"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1863509,
+        "savings_percent": 96.55,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/starbucks-vanilla-sweet-cream-cold-foam-at-home/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/starbucks-vanilla-sweet-cream-cold-foam-at-home/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1630772,
+          "width": 1536,
+          "height": 864,
+          "sha256": "2983413F8D33E13FAB9F70F6744A4173E5D74BD56EEB868AD2B3BE993AA5E793"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 70272,
+          "width": 1536,
+          "height": 864,
+          "sha256": "40C83F84091CC513A2B40B3863D4393C783AD6F139AE688DBD23D41E013337DE"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1560500,
+        "savings_percent": 95.69,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/strawberry-matcha-cloud-drink/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/strawberry-matcha-cloud-drink/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1982526,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "8AA2C9D7185B78D3731B1F8902EA773AAA73F7C3D59C015CA5D134A4312F2D95"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 66374,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "E51FA7C8E36FBA3DCCD7F79560DC1649FA5634C8CDE49A5B3190239230471C13"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1916152,
+        "savings_percent": 96.65,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/strawberry-matcha-cloud-drink/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/strawberry-matcha-cloud-drink/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1992434,
+          "width": 1672,
+          "height": 941,
+          "sha256": "F4C0CA6E044042D7BB724274323E45C2D913AC4F72DE201D965E84EC43D9913C"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 111706,
+          "width": 1672,
+          "height": 941,
+          "sha256": "6BC7BF1C40C98B2C9F307B48A179B88BCCC70665AA17BCDAA0679E14239CE89A"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1880728,
+        "savings_percent": 94.39,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/strawberry-matcha-iced-coffee/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/strawberry-matcha-iced-coffee/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2276200,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "2B9D91858298AE4536D3D11F8B1C77445F06F8714FE4324C83E8E2E022060EDD"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 90888,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "2329AAD43F8112F79C3C07FBD165C43CB0692A74F08157B6B0E6C20E9D6232D8"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2185312,
+        "savings_percent": 96.01,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/strawberry-matcha-iced-coffee/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/strawberry-matcha-iced-coffee/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1886273,
+          "width": 1672,
+          "height": 941,
+          "sha256": "B08B0A1B524D0B2D5AED4D4FDAAD4ED9C7DFF984531DD46C04AB30A85EA7CF9A"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 97460,
+          "width": 1672,
+          "height": 941,
+          "sha256": "10A68066458A03716ECFBBA47E0FA01F3ED50664416739FEB037C3DE56E447A7"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1788813,
+        "savings_percent": 94.83,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/strawberry-matcha-latte-at-home/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/strawberry-matcha-latte-at-home/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2088916,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "FEA57B87A3F7322B086F92C69A8A64E92C10A46321777B107810EDDBA21F512C"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 90632,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "5CC4320A394639878EC37D8E4FDFA400A0A258928F6C02E61F6B0ABB4A83B947"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1998284,
+        "savings_percent": 95.66,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Recipes/strawberry-matcha-latte-at-home/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/strawberry-matcha-latte-at-home/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1787199,
+          "width": 1536,
+          "height": 864,
+          "sha256": "4E2B18929202AA27F7B3DE97B6482CD79EC04E81C91B0AB30BA4D5A27F584B7D"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 90034,
+          "width": 1536,
+          "height": 864,
+          "sha256": "2394699C3824C57866A440B50B3B1AF4E5FFF0ED0F080DA6D84D6AC587713227"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1697165,
+        "savings_percent": 94.96,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/coffee-bar-cart-ideas/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-bar-cart-ideas/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2163941,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "EACCAE9B065680C26AF535FE052D4BB01E5E8BEE5DFBB495A15DE9038D47BBFA"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 116954,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "4D5547E03C79C477FB8A678010FF0DFB3062030F837EA15E300A8F6A56EFF50F"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2046987,
+        "savings_percent": 94.6,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/coffee-bar-cart-ideas/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-bar-cart-ideas/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2152323,
+          "width": 1672,
+          "height": 941,
+          "sha256": "C92A7F6990FF04AA6EA20D8228F4AEE7DA708B6763DDF331C1791EC7B9FD9884"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 135566,
+          "width": 1672,
+          "height": 941,
+          "sha256": "E41C1B4C3AE84834BAA50F86EE1D20FF0360C8458F53244D46F7825E784FD99A"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2016757,
+        "savings_percent": 93.7,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/coffee-bar-ideas-small-apartments/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-bar-ideas-small-apartments/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2026063,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "58C84BD47CED85FCB15230791E94D0797EE2412D1B04BB4215ACB5849FBF815C"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 100374,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "890DCDDD8EB35A36B66B1279D631AD9C4ABC7CC317E06AFAA5DBA37C182C2372"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1925689,
+        "savings_percent": 95.05,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/coffee-bar-ideas-small-apartments/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-bar-ideas-small-apartments/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2029719,
+          "width": 1672,
+          "height": 941,
+          "sha256": "571FA770AB8663485AB5DBA8BB4F42C1FCAAD77CBFF6A2B2136B49A7B8D346AD"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 117634,
+          "width": 1672,
+          "height": 941,
+          "sha256": "0D3CB0494667B43394C3EE99F00AFE0477C573AAF7BB76B798CC73EEDDA5F85F"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1912085,
+        "savings_percent": 94.2,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/coffee-station-under-200/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-station-under-200/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2276290,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "D50C6291D790E985B70AC6B2C0DCBCB978B3AD744921DAEB84ADA65AFF72EC23"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 129962,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "83BAC30E910A3EAD8AC04C4920408093BCB064BBADA32D6F1FC8AF168DE00F69"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2146328,
+        "savings_percent": 94.29,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/coffee-station-under-200/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-station-under-200/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2179416,
+          "width": 1672,
+          "height": 941,
+          "sha256": "EFC68A3A7749ADD5CAF44715508F11C7F5472B175A30E34811619F7D7A3B7B39"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 122030,
+          "width": 1672,
+          "height": 941,
+          "sha256": "E7D7EA58CCBB341B6B25E4637B13C098F8FA0D0B8C8A1CA97F963172856A34CC"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2057386,
+        "savings_percent": 94.4,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/hidden-coffee-station-ideas/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/hidden-coffee-station-ideas/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1861266,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "EA0D38DD3C41097050E0CC3DD769292E83CBB31E6B39D0CC521ACE7D241F2C54"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 76556,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "B83268D32E27293439BA93D973D614CEB2B2CB0714CCFC5EB5F66E6C90B0655F"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1784710,
+        "savings_percent": 95.89,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/hidden-coffee-station-ideas/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/hidden-coffee-station-ideas/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1798383,
+          "width": 1672,
+          "height": 941,
+          "sha256": "90FACB5E47E80CC7ED41E2BEF3C53190B7F8A77ABEC7D5D18F9F19C02989385F"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 74610,
+          "width": 1672,
+          "height": 941,
+          "sha256": "FC1369244B060C0C8E60518912FFB85C76D0C3C6CBD619D224122436D9B730E8"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1723773,
+        "savings_percent": 95.85,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/how-to-style-an-espresso-setup/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/how-to-style-an-espresso-setup/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2190604,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "4BA12F76DD9C578FAA6A4BE52DE7B9BA3221EC6A58FC5E93E1D368B56011E05D"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 140898,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "B060467CF81446BBB7B29C3C429197161D039DD092EC8CBB4C309621EF9BA74A"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2049706,
+        "savings_percent": 93.57,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/how-to-style-an-espresso-setup/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/how-to-style-an-espresso-setup/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1908129,
+          "width": 1672,
+          "height": 941,
+          "sha256": "E4D3319EB0A8677EDA12D37C0C499E7D38544246C20542083D63C45F7BC19886"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 109494,
+          "width": 1672,
+          "height": 941,
+          "sha256": "289C10BCF60B0DA2955ED9C0E0970A06999D94F5AA137712B21A60ABB4802C24"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1798635,
+        "savings_percent": 94.26,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/ikea-coffee-bar-ideas/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/ikea-coffee-bar-ideas/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1878284,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "4D68D5F381F7F0A991AF8451B2EB9CAF30055A77F9E143BE2EDBC0B68DC1A54F"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 90952,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "185EABD6C21E581582B376054787E0BDC6172E87D4F8357AB22C8177DE1FFB64"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1787332,
+        "savings_percent": 95.16,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/ikea-coffee-bar-ideas/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/ikea-coffee-bar-ideas/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2138474,
+          "width": 1672,
+          "height": 941,
+          "sha256": "23ECE6F536D60B6AEEDF4E5460200AB30F034FF1F939E0E9AF262DEFE61809AF"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 138034,
+          "width": 1672,
+          "height": 941,
+          "sha256": "C0B718134F961D343BB30E76BD3A0E7C9E69F8CCE4E6AECFA294A9F702C2101D"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2000440,
+        "savings_percent": 93.55,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/minimalist-coffee-corner-setup/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/minimalist-coffee-corner-setup/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1938449,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "1D044FAA7CEBA84CFB449B2397FE8730B7C636C50A147371DEEA054F6B546E73"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 82680,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "6C7490DFDC2C0E0B0B48418A0861E041D80C2B6173A316D23E190CA09A98FB1A"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1855769,
+        "savings_percent": 95.73,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/minimalist-coffee-corner-setup/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/minimalist-coffee-corner-setup/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1846602,
+          "width": 1672,
+          "height": 941,
+          "sha256": "B3BC078A7D0FF609EE80EB90B2676B7B7448226E9D2A34D8D3A4F761B556951F"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 88026,
+          "width": 1672,
+          "height": 941,
+          "sha256": "123791EE72C2994FC31E1EFEA6D3F3E97A441E35E05FAAD6EDE62A370367C860"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1758576,
+        "savings_percent": 95.23,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/small-coffee-bar-storage-ideas/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/small-coffee-bar-storage-ideas/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2282065,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "ABF8C3D8EABE5A01A37415A91C02DC17E77A125A63FC6D46B0FA38CCC9D1C639"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 132296,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "B0765B720BAF6C8876773A3DA8DE3DF1EAFA729D92CC3E5574D75984E66BA2D4"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2149769,
+        "savings_percent": 94.2,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/small-coffee-bar-storage-ideas/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/small-coffee-bar-storage-ideas/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2048061,
+          "width": 1672,
+          "height": 941,
+          "sha256": "3FA3A44926C782322E6AFB9F7248C9CFC23BC2AD538FC459D79986E0426407EA"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 117750,
+          "width": 1672,
+          "height": 941,
+          "sha256": "801DE31750DAC4174744F9736136EA1B570F33CA92C4885EC02A323809FDE626"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1930311,
+        "savings_percent": 94.25,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/tiny-coffee-bar-ideas-for-renters/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/tiny-coffee-bar-ideas-for-renters/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2277953,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "6AE2ED4A9C5149DEFE643926A0A7E2D3B73989D278C4B8B45DEBD27FFFA2BF05"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 139526,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "3DF2048D7ADFD245700EB3B298F55CA9D16AE5C4C1FC49011AB723F48CD1B739"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2138427,
+        "savings_percent": 93.87,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Spaces/tiny-coffee-bar-ideas-for-renters/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/tiny-coffee-bar-ideas-for-renters/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1908297,
+          "width": 1672,
+          "height": 941,
+          "sha256": "E610D78172D8478A66A8652461E63E4A5695F1B61414C3D821EEBBB7B1B18FC4"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 86658,
+          "width": 1672,
+          "height": 941,
+          "sha256": "F62A57D2E606FA664E726827CFA8987FA24E0AFB7A262C5E2B474CA06E829085"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1821639,
+        "savings_percent": 95.46,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/apartment-coffee-setup-guide/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/best-coffee-setup-for-apartment-living/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1875464,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "AF0F5E858AC8892C0F19F3F4FB2D458D28EA196D61FCB6D5EF3FC1965592FAF6"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 80510,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "1A28170D26B8FA2841FFC8CFE7C23C467025A2673AA2FE72B0BC0F0C75002853"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1794954,
+        "savings_percent": 95.71,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/apartment-coffee-setup-guide/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/best-coffee-setup-for-apartment-living/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1928017,
+          "width": 1672,
+          "height": 941,
+          "sha256": "5AAAA78E50654AD88876F6776843EE96175780013A7DE392278C16337DEF7EF9"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 104556,
+          "width": 1672,
+          "height": 941,
+          "sha256": "7E523B054275A14ED120698DA104ACABF176C675132F1BB6F9E787B32CF4FDB9"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1823461,
+        "savings_percent": 94.58,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/best-espresso-machine-for-beginners/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/best-espresso-machine-for-beginners/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1933020,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "5910897FED903042BE25783EBD26A4F470FBB71BA36F1A9E8E195159B00F8225"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 76594,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "9645C0D972B6178348FA5F55E0689E72796C734E3F49626AF70E8A86831B6AC4"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1856426,
+        "savings_percent": 96.04,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/best-espresso-machine-for-beginners/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/best-espresso-machine-for-beginners/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1924319,
+          "width": 1672,
+          "height": 941,
+          "sha256": "7F0D589FA8FD0A0842C4DCE8BE48D2405F5DD7AFEBF5E546C2D57A3A4BE02671"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 97938,
+          "width": 1672,
+          "height": 941,
+          "sha256": "C4D7C4C7539E32E86DB6CE2CD79F8CF2129FA5D151AD3F313FE72B61E2114B2B"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1826381,
+        "savings_percent": 94.91,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/best-milk-frother-under-50/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/best-milk-frother-under-50/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2021394,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "347082BD99DB6C7491127B70AB1F37AE5BA1CF9C05752373751F3DE48BC8B96B"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 73070,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "83C9AA92142B141C454C7DAC48066064EC1EC7F69C380FEDAB7FE5B06A847096"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1948324,
+        "savings_percent": 96.39,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/best-milk-frother-under-50/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/best-milk-frother-under-50/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1939687,
+          "width": 1672,
+          "height": 941,
+          "sha256": "E22E56CDAE2430AF4C25F851F1953FB8294F1A41A25E820E3EEB7034E0EA867F"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 94030,
+          "width": 1672,
+          "height": 941,
+          "sha256": "25987E007B9E849E99FD144F6CBC85892999FFEE5F2B8ADE8AB318D38A131FA9"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1845657,
+        "savings_percent": 95.15,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/budget-espresso-accessories-that-matter/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/budget-espresso-accessories-that-matter/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1850809,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "2C5C93DDA3D76585077E3175F4AED124055744B988D57BFD4DA21216F2D4DA2E"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 69024,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "9727737D819E941E64A42BF280EB3A08C8336B1D854F22F75B3DDFAA88F7FC26"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1781785,
+        "savings_percent": 96.27,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/budget-espresso-accessories-that-matter/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/budget-espresso-accessories-that-matter/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2027742,
+          "width": 1672,
+          "height": 941,
+          "sha256": "7B237FCA964C21C038CC63AA6B8242BAAC5FBE468BA4EE39909BBDD49671618A"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 107824,
+          "width": 1672,
+          "height": 941,
+          "sha256": "E983FEA74A14A4E19F21AC5B975C96E51B7B5A622FE40FAB70C8F158E417FB11"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1919918,
+        "savings_percent": 94.68,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/compact-espresso-setup-for-beginners/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/compact-espresso-setup-for-beginners/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2055266,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "E24AC81EFA96C3AC4E4CF4D0285180685E6F60519B4252A657C5D8B77D85D646"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 91292,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "E8984FAC08C7C05045E33BF27404DE3CAEED0EDBEBEAC9ECA71C8250092713AD"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1963974,
+        "savings_percent": 95.56,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/compact-espresso-setup-for-beginners/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/compact-espresso-setup-for-beginners/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2018651,
+          "width": 1672,
+          "height": 941,
+          "sha256": "E90D74C32EBC263C6B3F81BC6D64513A9D2B2822279045A683CCD45B14146B42"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 103960,
+          "width": 1672,
+          "height": 941,
+          "sha256": "E9B71406E13AE379973298A8F248FB5536E87A2E77F370193014D1EFB4EDE956"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1914691,
+        "savings_percent": 94.85,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/espresso-setup-checklist-small-kitchens/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/espresso-setup-checklist-small-kitchens/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2108559,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "3FE950713163DEBC1EF6B6990DE332953871D991538AFDC47EBFE4BE1801EDC7"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 109240,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "83FF554FF6D13C5234AE3B81AC6DA47E5F89F161EB801D5FF0C789D832332382"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1999319,
+        "savings_percent": 94.82,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/espresso-setup-checklist-small-kitchens/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/espresso-setup-checklist-small-kitchens/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1913815,
+          "width": 1672,
+          "height": 941,
+          "sha256": "169F5AC85F11E694CB0DC155EBC9E36A08FC0AA58FA2466A0D4E4ECF860E4136"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 95702,
+          "width": 1672,
+          "height": 941,
+          "sha256": "1FECB3343DC1EC3CF328EAF0325049AC03CF577C8E5A165F8A526662A918E045"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1818113,
+        "savings_percent": 95,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/10-coffee-grinders-compared-small-apartments/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/we-tested-10-coffee-grinders/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1900931,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "1FF93D7852FFB1C091922D2988291FC0E19E60553C84C6CF69C259BBD4D4D950"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 71820,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "185B5233285F2C9A41522366FDC2EC945AD42150E75C32B54387D0BF9815A2FB"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1829111,
+        "savings_percent": 96.22,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Equipment/10-coffee-grinders-compared-small-apartments/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/we-tested-10-coffee-grinders/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1914250,
+          "width": 1672,
+          "height": 941,
+          "sha256": "F0A2577ECF6B7E18313ED5F5FFE5BC2186B7B5738C79579F909B3DEC2772852D"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 90458,
+          "width": 1672,
+          "height": 941,
+          "sha256": "07B958E0EBB4FCC91C665F9B28106BBEEEA8712391E208C733BDEE250A4DD384"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1823792,
+        "savings_percent": 95.27,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/coffee-journal/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-journal/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1854966,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "B92B8EFB88DB6A753813E1B1526C056D91265A8BEBB7D1E3686D530D18204E7F"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 78306,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "B1AA131AAD8A43030F22B63E598255E95354CF8EA2F6E9173CBA267193F34289"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1776660,
+        "savings_percent": 95.78,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/coffee-journal/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-journal/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2067731,
+          "width": 1672,
+          "height": 941,
+          "sha256": "5C9443E63CD691193AB985F9EC1F6BE9237C808EEC428E83C48D7DCBB4C55523"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 117774,
+          "width": 1672,
+          "height": 941,
+          "sha256": "EC6429442E8C01238CEFE773C3938931FD99A5F3DE4502FCAA56EEE39ECEC591"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1949957,
+        "savings_percent": 94.3,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/coffee-table-styling/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-table-styling/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2428818,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "765EB528D6044882EF6A1DF62B75E90F7B2DBB7734C2FA6E88D141E1E7AC16C9"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 145290,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "33545C6042B8953DE42ECDC265DC2946B501AD996B7AFA35116115D8A4745DF2"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2283528,
+        "savings_percent": 94.02,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/coffee-table-styling/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/coffee-table-styling/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2070101,
+          "width": 1672,
+          "height": 941,
+          "sha256": "0CD9D1C22DDCD844C72F5D92AA0FC1679D2E8F3E30DE1CF600ACBE8787D0231C"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 120522,
+          "width": 1672,
+          "height": 941,
+          "sha256": "7528EB275F60864071DB6D9B727AA83CA77437BFCF9A38123BC1D8D46F7EB121"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1949579,
+        "savings_percent": 94.18,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/hosting-coffee-friends/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/hosting-coffee-friends/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1948883,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "2057147D279747D03707288C7FE3E5F8032C59F8A07A2F7835C85E0EF3991B29"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 90980,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "EF5C1577CA77BE5E3879BD16750596DFB4E608FD5AA8556F4F8E7424B35ADA69"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1857903,
+        "savings_percent": 95.33,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/hosting-coffee-friends/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/hosting-coffee-friends/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1913574,
+          "width": 1672,
+          "height": 941,
+          "sha256": "5D8E7D55F6D2AEBD9B1404FD64577430C9FB352D3A2BA70DA1ECE8E7E35D0BE3"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 88214,
+          "width": 1672,
+          "height": 941,
+          "sha256": "A6A6D8795EDE3E061D146FCC4A3DF29A0E8FC3F6A6F68E1C7DF53A02EF2D5726"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1825360,
+        "savings_percent": 95.39,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/morning-coffee-ritual/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/morning-coffee-ritual/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1965856,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "59D19966945B68E396A22D0E3B77D20305814BDD939D2805061D0BEC50B97D89"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 80548,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "A351F7E04C28584AAB344C5FA2887FFD6D5E7D82A399E9949DE83AE8F55B740B"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1885308,
+        "savings_percent": 95.9,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/morning-coffee-ritual/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/morning-coffee-ritual/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 2235530,
+          "width": 1672,
+          "height": 941,
+          "sha256": "622B5B69061A515B62D858AAF20EE5C5136C2554D8E36C565C11341C238C431C"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 144548,
+          "width": 1672,
+          "height": 941,
+          "sha256": "658C45D1215D43A85D361AC05B0668686C8292655CD9B726E79AD051EDAF99E9"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 2090982,
+        "savings_percent": 93.53,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/strawberry-matcha-breakfast-cafe-tray/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/strawberry-matcha-breakfast-cafe-tray/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 2082709,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "CABEF8CC25E0FF331A89683044DDE3E15AF7697DB75EF66FC23AD26E5C8020C6"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 88872,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "9F9241B043E9A7386294443E2415653494CBC8C2542FED02B3B60B479C95D0E9"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1993837,
+        "savings_percent": 95.73,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/strawberry-matcha-breakfast-cafe-tray/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/strawberry-matcha-breakfast-cafe-tray/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1904765,
+          "width": 1672,
+          "height": 941,
+          "sha256": "05F32C1F0818603AEC8BC2AA342A1DC77A7F7AA054F714A4104C00B7773BF423"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 88668,
+          "width": 1672,
+          "height": 941,
+          "sha256": "69B0087D523D2E26F57AFB86DFBB009B07540DC70D9C78D13F044AA225BEDA5C"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1816097,
+        "savings_percent": 95.34,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/weekend-cafe-ideas/images/hero.png",
+        "output_path": "content-prep/prepared-content/assets/images/weekend-cafe-ideas/featured.webp",
+        "media_role": "featured",
+        "source": {
+          "format": "png",
+          "size_bytes": 1970187,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "94B3B752BAA371C37C21CB3722F414B2BDB57CE9785471FEAE601C4D23A6DAE3"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 89562,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "7CDA2D835B1E44DFF0F68F3A8D72C855A9F8803173CDBB4A3AAC56CDBEA91CB6"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1880625,
+        "savings_percent": 95.45,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      },
+      {
+        "source_path": "imports/raw-content/current/diy-cafe-space-rewritten-20260908-000001/Lifestyle/weekend-cafe-ideas/images/process.png",
+        "output_path": "content-prep/prepared-content/assets/images/weekend-cafe-ideas/closing.webp",
+        "media_role": "closing",
+        "source": {
+          "format": "png",
+          "size_bytes": 1905620,
+          "width": 1536,
+          "height": 864,
+          "sha256": "179246785BECD048DE6B85942BC4FDC78141A4B5BCC9B8B1794D17A7A147187A"
+        },
+        "output": {
+          "format": "webp",
+          "size_bytes": 115232,
+          "width": 1536,
+          "height": 864,
+          "sha256": "D4292393EFAD64FEC24C030B22A83F306D1A1EC15C718A77A3139C0255F163D8"
+        },
+        "action": "CONVERTED",
+        "reason": "Prepared-copy WebP optimization; source archive remains unchanged.",
+        "quality": 82,
+        "bytes_saved": 1790388,
+        "savings_percent": 93.95,
+        "reference_update_count": 1,
+        "decode_valid": true,
+        "manifest_valid": true,
+        "status": "PASS"
+      }
+    ],
+    "summary": {
+      "candidate_count": 64,
+      "optimized_count": 64,
+      "unchanged_count": 0,
+      "skipped_count": 0,
+      "blocked_count": 0,
+      "total_bytes_before": 128822323,
+      "total_bytes_after": 6396742,
+      "total_bytes_saved": 122425581,
+      "savings_percent": 95.03,
+      "oversized_remaining_count": 0,
+      "broken_image_count": 0,
+      "raw_source_mutation_count": 0
+    },
+    "final_status": "PASS"
+  },
+  "execution_mode": "initial_admin_import",
+  "orchestration": {
+    "orchestrator_version": "149-v1",
+    "orchestrator": "skill04",
+    "mode": "initial_admin_import",
+    "status": "PASS",
+    "stage_id": "06",
+    "next_stage": "07",
+    "resume_token": "skill06-20260908-000001:safe-duplicate-no-op",
+    "input_identity": {
+      "package_run": "skill05-20260908-000010",
+      "zip_sha256": "54EE2578A4909EF116C8DBA68C9E314301EF07B67EC15EA08F1CF057DF82A192"
+    },
+    "output_identity": {
+      "preview_payload_sha256": "BFE5F771652ED6F7577726D2A93A08E5BE5A7BABD7369387DD1B2E779A356FE5"
+    },
+    "human_approval_refs": [
+      "User confirmed local visual correctness and requested continuation."
+    ],
+    "skip_decisions": [
+      {
+        "action": "apply",
+        "decision": "safe_duplicate_no_op"
+      }
+    ]
+  }
+}

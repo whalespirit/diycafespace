@@ -1,0 +1,23 @@
+---
+import type { SiteModule } from '../config/site';
+
+interface Props {
+  modules: readonly SiteModule[];
+  variant?: 'home' | 'compact';
+}
+
+const { modules, variant = 'home' } = Astro.props;
+---
+
+<section class:list={['module-index', { 'module-index--compact': variant === 'compact' }]} data-home-section={variant === 'home' ? 'module-index' : undefined} aria-label="Modules">
+  <div class:list={{ 'site-container': variant === 'home' }}>
+    <div class="module-index__grid">
+      {modules.map((module, index) => (
+        <a href={module.href}>
+          <span>{String(index + 1).padStart(2, '0')}</span>
+          <h3>{module.label}</h3>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

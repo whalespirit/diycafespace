@@ -1,0 +1,48 @@
+{
+  "schema_version": "v1",
+  "contract_version": "v1",
+  "run_id": "skill05-20260908-000001",
+  "skill_id": "05",
+  "site_id": "diy-cafe-space",
+  "generated_at": "2026-09-08T06:57:39.626Z",
+  "inventory_count": 13,
+  "state_counts": {
+    "CURRENT": 4,
+    "REQUIRED_HANDOFF": 9,
+    "TEMPORARY": 0,
+    "SUPERSEDED": 0,
+    "ARCHIVE_OPTIONAL": 0,
+    "DELETE_SAFE": 0
+  },
+  "cleanup_preview": [],
+  "archived_entries": [],
+  "deleted_entries": [
+    {
+      "relative_path": "content-prep/package-extract-test/skill05-20260908-000001",
+      "reason": "Run-scoped extraction parity fixture removed after successful verification.",
+      "size_bytes": 6728490
+    },
+    {
+      "relative_path": "content-prep/package-build/skill05-20260908-000001",
+      "reason": "Rebuildable package staging removed after ZIP reopen and hash verification.",
+      "size_bytes": 6728490
+    }
+  ],
+  "skipped_entries": [],
+  "manual_review_entries": [],
+  "mixed_directory_findings": [],
+  "reference_check_result": "PASS",
+  "git_protection_result": "NOT_APPLICABLE",
+  "registry_update": {
+    "path": "docs/planning/artifact-lifecycle-registry-v1.json",
+    "status": "PASS"
+  },
+  "handoff": {
+    "status": "PASS",
+    "paths": [
+      "content-prep/packages/diy-cafe-space-content-package-skill05-20260908-000001.zip",
+      "docs/planning/orchestrator-handoff-05-skill05-20260908-000001.json"
+    ]
+  },
+  "final_cleanup_status": "PASS"
+}

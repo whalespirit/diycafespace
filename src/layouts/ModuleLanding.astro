@@ -1,0 +1,62 @@
+---
+import type { SiteModule } from '../config/site';
+import type { ArticleInput } from '../lib/validate';
+import BaseLayout from './BaseLayout.astro';
+import StoryGrid from '../components/StoryGrid.astro';
+import { modules, siteConfig } from '../config/site';
+
+interface Props {
+  module: SiteModule;
+  articles: readonly ArticleInput[];
+}
+
+const { module, articles } = Astro.props;
+const index = modules.findIndex((item) => item.slug === module.slug) + 1;
+const secondaryModules = modules.filter((item) => item.slug !== module.slug);
+---
+
+<BaseLayout title={`${module.label} | ${siteConfig.name}`} activePath={module.href}>
+  <section class:list={['module-landing', `module-landing--${module.slug}`]} data-landing-variant={module.slug} aria-labelledby={`${module.slug}-title`}>
+    <div class="site-container">
+      <header class="module-landing__masthead">
+        <p class="module-landing__index" aria-hidden="true">{String(index).padStart(2, '0')}</p>
+        <div>
+          <p class="module-landing__eyebrow">{module.label}</p>
+          <h1 id={`${module.slug}-title`}>{module.label}</h1>
+        </div>
+      </header>
+
+      {module.slug === 'recipes' && <section class="module-landing__recipe-flow" data-landing-marker="recipe-feature" aria-label="Featured recipe">
+        <div class="module-landing__recipe-register" data-landing-marker="recipe-register">
+          <StoryGrid articles={articles} variant="recipes" />
+        </div>
+      </section>}
+
+      {module.slug === 'spaces' && <section class="module-landing__spatial-flow" data-landing-marker="spatial-feature" aria-label="Featured space">
+        <StoryGrid articles={articles} variant="spaces" />
+      </section>}
+
+      {module.slug === 'spaces' && <div class="module-landing__spatial-stories" data-landing-marker="spatial-stories">
+        <nav class="module-landing__spatial-rail" data-landing-marker="spatial-rail" aria-label="Spaces story index">
+          {articles.map((article, articleIndex) => <a href={`/articles/${article.slug}/`}><span>{String(articleIndex + 1).padStart(2, '0')}</span>{article.title}</a>)}
+        </nav>
+      </div>}
+
+      {module.slug === 'equipment' && <section class="module-landing__comparison-flow" data-landing-marker="comparison-feature" aria-label="Featured equipment story">
+        <StoryGrid articles={articles} variant="equipment" />
+      </section>}
+
+      {module.slug === 'equipment' && <section class="module-landing__comparison-register" data-landing-marker="comparison-register" aria-label="Equipment comparison register">
+        {articles.map((article, articleIndex) => <a href={`/articles/${article.slug}/`}><span>{String(articleIndex + 1).padStart(2, '0')}</span>{article.title}</a>)}
+      </section>}
+
+      {module.slug === 'lifestyle' && <section class="module-landing__lifestyle-register" data-lifestyle-register data-landing-marker="dossier-register" aria-label="Lifestyle article register">
+        <StoryGrid articles={articles} variant="lifestyle" />
+      </section>}
+
+      {module.slug === 'lifestyle' && <nav class="module-landing__reading-band" data-landing-marker="reading-band" aria-label="More story sections">
+        {secondaryModules.map((item) => <a href={item.href}>{item.label}<span aria-hidden="true"> →</span></a>)}
+      </nav>}
+    </div>
+  </section>
+</BaseLayout>

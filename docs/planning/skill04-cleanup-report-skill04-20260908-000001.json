@@ -1,0 +1,33 @@
+{
+  "schema_version": "artifact-cleanup-report-v1",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill04-20260908-000001",
+  "skill_id": "04",
+  "sequence": [
+    "Inventory",
+    "Reference Check",
+    "Classification",
+    "Cleanup Preview",
+    "Exact-path Cleanup",
+    "Cleanup Report",
+    "Registry Update",
+    "Handoff"
+  ],
+  "previewed": [],
+  "archived": [],
+  "deleted": [],
+  "skipped": [],
+  "manual_review": [],
+  "summary": {
+    "inventory_count": 10,
+    "cleanup_preview_count": 0,
+    "archived_count": 0,
+    "deleted_count": 0,
+    "skipped_count": 0,
+    "manual_review_count": 0,
+    "mixed_directory_finding_count": 0,
+    "git_tracked_deletion_count": 0
+  },
+  "final_status": "PASS_NO_CLEANUP_REQUIRED",
+  "created_at": "2026-09-08T12:30:00+08:00"
+}

@@ -1,0 +1,53 @@
+---
+import { getCollection } from 'astro:content';
+import SiteFooter from '../components/SiteFooter.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SeoHead from '../components/SeoHead.astro';
+import { getRouteDescription, siteConfig } from '../config/site';
+import { getPublishedArticles } from '../lib/content';
+import type { ArticleInput } from '../lib/validate';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  ogType?: 'website' | 'article';
+  activePath?: string;
+  article?: {
+    title: string;
+    description: string;
+    publishedAt: string;
+    updatedAt?: string;
+    featuredImage: string;
+    module: string;
+  };
+}
+
+const { title = siteConfig.name, description = getRouteDescription(Astro.url.pathname), ogType = 'website', activePath = Astro.url.pathname, article } = Astro.props;
+const articleEntries = await getCollection('articles');
+const publishedArticles = getPublishedArticles(articleEntries.map((entry): ArticleInput => ({
+  slug: entry.id,
+  ...entry.data,
+  body: entry.body ?? '',
+})));
+const searchItems = publishedArticles.map(({ slug, title: articleTitle, excerpt, module, tags }) => ({
+  slug,
+  title: articleTitle,
+  excerpt,
+  module,
+  tags,
+}));
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <SeoHead title={title} description={description} canonicalPath={Astro.url.pathname} ogType={ogType} article={article} />
+  </head>
+  <body>
+    <a class="visually-hidden" href="#main-content">Skip to main content</a>
+    <SiteHeader searchItems={searchItems} activePath={activePath} />
+    <main class="site-main" id="main-content"><slot /></main>
+    <SiteFooter />
+  </body>
+</html>

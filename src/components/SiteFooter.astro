@@ -1,0 +1,17 @@
+---
+import { footerNavigation, siteConfig } from '../config/site';
+---
+
+<footer class="site-footer">
+  <div class="site-container site-footer__inner">
+    <div>
+      <p class="site-footer__brand">{siteConfig.name}</p>
+      <p class="site-footer__context">{siteConfig.description}</p>
+    </div>
+    <nav aria-label="Footer navigation">
+      <ul class="footer-links">
+        {footerNavigation.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+      </ul>
+    </nav>
+  </div>
+</footer>

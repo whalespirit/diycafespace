@@ -1,0 +1,19 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "status": "PASS",
+  "authority_source": "src/config/site.ts",
+  "traces": [
+    {"surface":"Header brand and desktop navigation","implementation":["src/components/SiteHeader.astro"],"authority_exports":["siteConfig.name","primaryNavigation"]},
+    {"surface":"Mobile navigation","implementation":["src/components/SiteHeader.astro"],"authority_exports":["siteConfig.name","primaryNavigation"]},
+    {"surface":"Footer brand and links","implementation":["src/components/SiteFooter.astro"],"authority_exports":["siteConfig.name","siteConfig.description","footerNavigation"]},
+    {"surface":"Home","implementation":["src/pages/index.astro"],"authority_exports":["siteConfig","modules","primaryNavigation","displayLimits"]},
+    {"surface":"All and modules","implementation":["src/pages/all.astro","src/pages/recipes.astro","src/pages/spaces.astro","src/pages/equipment.astro","src/pages/lifestyle.astro","src/layouts/ModuleLanding.astro"],"authority_exports":["modules","siteConfig","routeDescriptions"]},
+    {"surface":"Article","implementation":["src/pages/articles/[slug].astro","src/layouts/ArticleLayout.astro"],"authority_exports":["modules"],"content_authority":"src/content/articles/*.md"},
+    {"surface":"About and Contact","implementation":["src/pages/about.astro","src/pages/contact.astro","src/layouts/BaseLayout.astro"],"authority_exports":["getRouteDescription"],"content_authority":"src/data/pages.ts"},
+    {"surface":"Legal","implementation":["src/layouts/LegalLayout.astro","src/pages/privacy-policy.astro","src/pages/terms.astro","src/pages/user-agreement.astro","src/pages/affiliate-disclosure.astro"],"authority_exports":["legalNavigation","siteConfig.name","getRouteDescription"],"content_authority":"src/data/legal/*.md"},
+    {"surface":"Canonical metadata and structured data","implementation":["src/components/SeoHead.astro","src/layouts/BaseLayout.astro"],"authority_exports":["siteConfig.name","siteConfig.origin","siteConfig.description","getRouteDescription"]},
+    {"surface":"Robots and sitemap origin","implementation":["src/pages/robots.txt.ts","astro.config.mjs"],"authority_exports":["siteConfig.origin"]}
+  ],
+  "display_sources": {"visual_system":"docs/planning/02-approved-visual-source-lock-v1.json", "controlled_port":"docs/planning/03-code-source-lock-v1.json", "content_structure":"docs/planning/astro-data-contract-v1.md"}
+}

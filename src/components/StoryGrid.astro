@@ -1,0 +1,32 @@
+---
+import StoryCard from './StoryCard.astro';
+import type { ArticleInput } from '../lib/validate';
+
+interface Props {
+  articles: readonly ArticleInput[];
+  variant: 'archive' | 'recipes' | 'spaces' | 'equipment' | 'lifestyle';
+}
+
+const { articles, variant } = Astro.props;
+const leadArticles = variant === 'lifestyle' ? [] : variant === 'archive' ? articles.slice(0, 2) : articles.slice(0, 1);
+const remainingArticles = articles.slice(leadArticles.length);
+---
+
+<div class:list={['story-grid', `story-grid--${variant}`]} data-story-grid>
+  {leadArticles.length > 0 && (
+    <div class="story-grid__leads" data-all-leads={variant === 'archive' ? '' : undefined}>
+      {leadArticles.map((article) => (
+        <div class="story-grid__item" data-story-slug={article.slug} data-story-module={article.module}>
+          <StoryCard article={article} variant="featured" />
+        </div>
+      ))}
+    </div>
+  )}
+  <div class="story-grid__register" data-all-register={variant === 'archive' ? '' : undefined}>
+    {remainingArticles.map((article) => (
+      <div class="story-grid__item" data-story-slug={article.slug} data-story-module={article.module}>
+        <StoryCard article={article} />
+      </div>
+    ))}
+  </div>
+</div>

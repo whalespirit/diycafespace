@@ -1,0 +1,24 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import { modules } from '../config/site';
+import type { ArticleInput } from '../lib/validate';
+interface Props { article: ArticleInput; related: readonly ArticleInput[]; }
+const { article, related } = Astro.props;
+const module = modules.find(({ slug }) => slug === article.module);
+const published = new Date(article.publishedAt);
+const updated = article.updatedAt ? new Date(article.updatedAt) : undefined;
+const date = (value: Date) => new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }).format(value);
+---
+<BaseLayout title={article.seoTitle} description={article.seoDescription} ogType="article" article={{ title: article.title, description: article.seoDescription, publishedAt: article.publishedAt, updatedAt: article.updatedAt, featuredImage: article.featuredImage, module: module?.label ?? article.module }}>
+  <article class="article-detail article-detail--folio" data-article-detail>
+    <div class="site-container article-detail__container">
+      <nav class="article-detail__breadcrumbs" aria-label="Breadcrumb"><a href="/all/">All</a><span>/</span><a href={module?.href}>{module?.label}</a><span>/</span><span>{article.title}</span></nav>
+      <header class="article-detail__header"><p class="article-detail__module">{module?.label ?? article.module}</p><h1>{article.title}</h1><p class="article-detail__excerpt">{article.excerpt}</p><p class="article-detail__metadata" data-article-metadata><span>Published {date(published)}</span>{updated && updated > published && <span>Updated {date(updated)}</span>}</p></header>
+      <figure class="article-detail__figure" data-article-featured-image><img src={`/${article.featuredImage}`} alt={article.title} width="1200" height="750" /></figure>
+      <div class="article-detail__reading-grid"><aside class="article-detail__rail" aria-label="Article details"><p>Field notes</p><p>{module?.label}</p><a href={module?.href}>Browse {module?.label}</a></aside><div class="article-detail__body" data-article-body><slot /></div></div>
+      <figure class="article-detail__figure article-detail__figure--closing" data-article-closing-image><img src={`/${article.closingImage}`} alt="" width="1200" height="750" /></figure>
+      {article.faq.length > 0 && <section class="article-detail__faq" data-article-faq><h2>Frequently asked questions</h2>{article.faq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</section>}
+      {related.length > 0 && <section class="article-detail__related" data-article-related><header><p>Continue reading</p><h2>Related stories</h2></header><div class="article-detail__related-grid">{related.map((item) => <article><a href={`/articles/${item.slug}/`}><img src={`/${item.featuredImage}`} alt="" width="1200" height="750" /></a><p>{item.module}</p><h3><a href={`/articles/${item.slug}/`}>{item.title}</a></h3></article>)}</div></section>}
+    </div>
+  </article>
+</BaseLayout>

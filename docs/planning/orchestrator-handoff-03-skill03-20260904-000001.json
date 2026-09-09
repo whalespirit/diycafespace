@@ -1,0 +1,22 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill03-20260904-000001",
+  "stage_id": "03",
+  "status": "PASS_SKILL03_LOCAL_UI_APPROVED",
+  "project_root": "E:\\cafe lifestyle",
+  "next_stage": "04-content-integration-and-release-preparation",
+  "downstream_handoff_allowed": true,
+  "ready_for_skill04": true,
+  "user_visual_approval_received": true,
+  "required_approval_phrase": "确认本地页面视觉正确，允许完成 Skill 03。",
+  "approval_evidence": {
+    "text": "确认本地页面视觉正确，允许完成 Skill 03。",
+    "received_at": "2026-09-08T03:59:13.852Z",
+    "source": "Direct user message in the local implementation task"
+  },
+  "output_manifest_path": "docs/planning/03-skill-output-manifest-v1.json",
+  "human_review_path": "docs/planning/human-review-summary-local-ui-skill03-20260904-000001.md",
+  "resume_condition": null,
+  "created_at": "2026-09-08T03:59:13.852Z"
+}

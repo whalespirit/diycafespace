@@ -1,0 +1,72 @@
+{
+  "siteId": "diy-cafe-space",
+  "name": "DIY Cafe Space",
+  "origin": "https://diycafespace.com",
+  "email": "",
+  "timezone": "America/New_York",
+  "tagline": "Better coffee for the space you have.",
+  "navigation": [
+    {
+      "key": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "key": "all",
+      "label": "All",
+      "href": "/all/"
+    },
+    {
+      "key": "recipes",
+      "label": "Recipes",
+      "href": "/recipes/"
+    },
+    {
+      "key": "spaces",
+      "label": "Spaces",
+      "href": "/spaces/"
+    },
+    {
+      "key": "equipment",
+      "label": "Equipment",
+      "href": "/equipment/"
+    },
+    {
+      "key": "lifestyle",
+      "label": "Lifestyle",
+      "href": "/lifestyle/"
+    },
+    {
+      "key": "about",
+      "label": "About",
+      "href": "/about/"
+    }
+  ],
+  "legal": [
+    {
+      "key": "about",
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "key": "privacy-policy",
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
+    },
+    {
+      "key": "terms",
+      "label": "Terms",
+      "href": "/terms/"
+    },
+    {
+      "key": "user-agreement",
+      "label": "User Agreement",
+      "href": "/user-agreement/"
+    },
+    {
+      "key": "affiliate-disclosure",
+      "label": "Affiliate Disclosure",
+      "href": "/affiliate-disclosure/"
+    }
+  ]
+}

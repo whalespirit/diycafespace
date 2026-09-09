@@ -1,0 +1,124 @@
+{
+  "schema_version": "legacy-transition-history-v1",
+  "site_id": "diy-cafe-space",
+  "migrated_at": "2026-09-08T06:57:39.626Z",
+  "source_registry": "docs/planning/artifact-lifecycle-registry-v1.json",
+  "transition_history": [
+    {
+      "at": "2026-09-07T10:04:45.139Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Added current local UI evidence; retained every prior locked authority classification; handoff disabled."
+    },
+    {
+      "at": "2026-09-07T10:12:50.223Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Skill 01 circular packaging integrity anomaly recorded without changing expected locks.",
+      "anomalies": [
+        {
+          "artifact_id": "skill01-output-manifest",
+          "expected_sha256": "882011615e0192fb4f7617c4f99daa2ddf3dc14ff33bcfdfab870bfc95252021",
+          "observed_sha256": "1d79e1343788b8621b01dfb18202944624cab0c861249eb1dfea096b40d4539a",
+          "expected_size_bytes": 26903,
+          "observed_size_bytes": 27275,
+          "path": "docs/site-blueprint/skill01-output-manifest-v1.json"
+        },
+        {
+          "artifact_id": "skill01-locked-zip",
+          "expected_sha256": "8cb5186a1183c7866bf1a8b9d88178d51a17c2032268f93ba26fc8479af268a3",
+          "observed_sha256": "08831d178f6e398dfb1139018b5561bc0d7166a7255748923e512011626a7d3e",
+          "expected_size_bytes": 1884022,
+          "observed_size_bytes": 1884199,
+          "path": "content-prep/skill01-locked-outputs-diy-cafe-space-diy-cafe-space-20260904-000001.zip"
+        }
+      ],
+      "evidence": "docs/evidence/skill03-local-ui/skill01-packaging-integrity-audit.json",
+      "resolution": "Non-blocking local visual-review metadata drift; all 11 substantive payloads match original locks; exact historical write sequence unknown."
+    },
+    {
+      "at": "2026-09-07T10:12:50.223Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Added current local UI evidence; retained every prior locked authority classification; handoff disabled."
+    },
+    {
+      "at": "2026-09-07T10:14:02.070Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Added current local UI evidence; retained every prior locked authority classification; handoff disabled."
+    },
+    {
+      "at": "2026-09-07T10:47:54.441Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Task 11 review round 1 refreshed all 34 local screenshots and the Task 7 All mobile test side effect; original authority locks and disabled handoff preserved."
+    },
+    {
+      "at": "2026-09-07T10:47:54.441Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Added current local UI evidence; retained every prior locked authority classification; handoff disabled."
+    },
+    {
+      "at": "2026-09-07T11:17:30.327Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Task 11 review round 2 removes All intermediate-width media overhang; revalidated All capture and Task 7 supplement bytes; preserved other screenshot records, locked authority and disabled handoff."
+    },
+    {
+      "at": "2026-09-07T11:17:30.327Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Task 11 review round 1 refreshed all 34 local screenshots and the Task 7 All mobile test side effect; original authority locks and disabled handoff preserved."
+    },
+    {
+      "at": "2026-09-07T11:17:30.327Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Added current local UI evidence; retained every prior locked authority classification; handoff disabled."
+    },
+    {
+      "at": "2026-09-07T11:18:09.405Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Task 11 review round 2 removes All intermediate-width media overhang; revalidated All capture and Task 7 supplement bytes; preserved other screenshot records, locked authority and disabled handoff."
+    },
+    {
+      "at": "2026-09-07T11:18:09.405Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Added current local UI evidence; retained every prior locked authority classification; handoff disabled."
+    },
+    {
+      "at": "2026-09-08T03:57:22.181Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Task 11 review round 2 removes All intermediate-width media overhang; revalidated All capture and Task 7 supplement bytes; preserved other screenshot records, locked authority and disabled handoff."
+    },
+    {
+      "at": "2026-09-08T03:57:22.181Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "User approved the current local UI with the required phrase; Skill 03 completed and Skill 04 handoff enabled.",
+      "approval_evidence": {
+        "text": "确认本地页面视觉正确，允许完成 Skill 03。",
+        "received_at": "2026-09-08T03:57:22.181Z",
+        "source": "Direct user message in the local implementation task"
+      }
+    },
+    {
+      "at": "2026-09-08T03:59:13.852Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "Task 11 review round 2 removes All intermediate-width media overhang; revalidated All capture and Task 7 supplement bytes; preserved other screenshot records, locked authority and disabled handoff."
+    },
+    {
+      "at": "2026-09-08T03:59:13.852Z",
+      "run_id": "skill03-20260904-000001",
+      "event": "User approved the current local UI with the required phrase; Skill 03 completed and Skill 04 handoff enabled.",
+      "approval_evidence": {
+        "text": "确认本地页面视觉正确，允许完成 Skill 03。",
+        "received_at": "2026-09-08T03:59:13.852Z",
+        "source": "Direct user message in the local implementation task"
+      }
+    },
+    {
+      "at": "2026-09-08T06:52:30.279Z",
+      "run_id": "skill05-20260908-000001",
+      "event": "Created and independently verified the initial content Admin ZIP; removed exact run-scoped rebuild and extraction fixtures; Admin access and upload remained out of scope."
+    },
+    {
+      "at": "2026-09-08T06:56:29.518Z",
+      "run_id": "skill05-20260908-000001",
+      "event": "Created and independently verified the initial content Admin ZIP; removed exact run-scoped rebuild and extraction fixtures; Admin access and upload remained out of scope."
+    }
+  ],
+  "note": "Lossless archive created while migrating the lifecycle registry to the shared v1 transitions schema."
+}

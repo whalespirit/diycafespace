@@ -1,0 +1,22 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "approved_candidate_id": "candidate-001-plus-candidate-002-delta",
+  "approved_by_user": true,
+  "approval_timestamp": "2026-09-04T00:00:00+08:00",
+  "approval_evidence": "确认锁定当前 Stitch 页面、移动首页和新版 icon 为最终视觉基线，并授权生成配套横版 Logo、SVG、透明 PNG 与 favicon。",
+  "source_archive": "visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip",
+  "source_archive_sha256": "A1E5ECC01EBE6D6E208DAC40E79165B4C387799464019E44DF5A29EAD2996BCA",
+  "normalized_file_count": 49,
+  "normalized_content_fingerprint_sha256": "41D27E335FE8D6E5F16C21E039F444B2F1C917ABD2915894377A7A67F28ED295",
+  "visual_identity": {
+    "summary": "Modernist editorial apartment-coffee journal with asymmetric grids, sharp corners, coffee ink, cool paper gray, mineral blue, forest green and restrained chartreuse.",
+    "palette": ["#D7D8D2", "#211D1A", "#356A82", "#234438", "#C7D63B"],
+    "logo_type": "geometric pour-over and compact-space datum mark with horizontal wordmark",
+    "hero_asset": "assets/images/site/home-hero-v1.png",
+    "hero_sha256": "0F0AEFB74DA86EA3E4900BFEE2DFA0087682B3F68E6A60D6ED69647CCF2AC802",
+    "authority_order": ["approved screenshots", "selected Stitch HTML/CSS", "approved brand assets", "Skill 01 content and structure authority"]
+  },
+  "content_authority": "Skill 01 and later approved content packages; Stitch demo text is excluded",
+  "ready_for_skill03": true
+}

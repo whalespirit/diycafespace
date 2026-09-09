@@ -1,0 +1,10 @@
+{
+  "schema_version": "v1",
+  "run_id": "skill02-20260904-000001",
+  "skill_id": "02",
+  "status": "PASS",
+  "deleted_paths": [],
+  "retained_inputs": ["visual-sources/stitch/candidate-001", "visual-sources/stitch/candidate-002"],
+  "current_authority": "visual-sources/stitch/approved-visual-source",
+  "notes": ["No unique input was deleted.", "Superseded mobile and icon candidates remain archived for traceability."]
+}

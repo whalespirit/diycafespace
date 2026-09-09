@@ -1,0 +1,33 @@
+{
+  "schema_version": "v1",
+  "run_id": "skill06-20260908-000001",
+  "site_id": "diy-cafe-space",
+  "data_validation": "PASS",
+  "unit_tests": "PASS",
+  "astro_check": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "hints": 2
+  },
+  "astro_build": {
+    "status": "PASS",
+    "pages": 44
+  },
+  "admin_article_tests": {
+    "status": "PASS",
+    "passed": 16,
+    "failed": 0,
+    "skipped_external_fixture": 1
+  },
+  "frontend_quick_qa": "PASS_CONFIRMED_BY_USER",
+  "legal_routes": [
+    "/about/",
+    "/privacy-policy/",
+    "/terms/",
+    "/user-agreement/"
+  ],
+  "footer_legal_link_count": 4,
+  "apply_executed": false,
+  "validated_at": "2026-09-08T09:37:13.561Z"
+}

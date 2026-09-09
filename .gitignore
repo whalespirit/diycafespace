@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.astro/
+coverage/
+
+# Local package-manager and development state
+/.pnpm-store/
+/.site-factory/
+/.superpowers/
+/.tmp/
+/test-results/
+
+# Site Factory source packages, imports, backups, and generated work areas
+/.sitefactory-reference/
+/.sitefactory-finalize-skill01.ps1
+/article/
+/assets/
+/backups/
+/cafe lifestyle/
+/cafe lifestyle-organized-v1/
+/content-prep/
+/imports/
+/prototypes/
+/visual-sources/
+
+# Accidental Windows device-name artifact
+/NUL

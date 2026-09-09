@@ -1,0 +1,122 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "validation_scope": "Task 10 functional QA, refreshed after Task 11 visual corrections",
+  "executed_on": "2026-09-07",
+  "status": "PASS",
+  "blocking_findings": 0,
+  "reproducible_preview": {
+    "build_command": "$env:ASTRO_TELEMETRY_DISABLED='1'; npm run build",
+    "preview_command": "$env:ASTRO_TELEMETRY_DISABLED='1'; npm run preview -- --host 127.0.0.1 --port 4322",
+    "playwright_config": "tests/e2e/task10-preview.config.ts",
+    "matrix_command": "npx playwright test --config '.\\tests\\e2e\\task10-preview.config.ts' --reporter=list --grep \"audits every declared route across desktop and required mobile widths without broken local navigation, media, overflow, clipping, or hidden focus\"",
+    "interaction_command": "npx playwright test --config '.\\tests\\e2e\\task10-preview.config.ts' --reporter=list --grep \"renders the exact shared navigation and footer links without account or subscription controls|opens a local search dialog, filters published article metadata, and closes with Escape|traps keyboard focus and announces local-search updates while its background is inert|supports keyboard mobile-drawer navigation and returns focus after Escape\""
+  },
+  "validators": {
+    "business_authority": {
+      "command": "node --input-type=module -e \"import { validateAuthorityContracts } from './scripts/validate-authority-contracts.mjs'; const result = await validateAuthorityContracts(process.cwd()); console.log(JSON.stringify({ blocking_findings: result.blocking_findings, findings: result.findings }, null, 2)); process.exitCode = result.blocking_findings === 0 ? 0 : 1;\"",
+      "blocking_findings": 0,
+      "findings": []
+    },
+    "runtime_input": {
+      "command": "node '.\\scripts\\audit-runtime-inputs.mjs' --root 'E:\\cafe lifestyle' --manifest 'E:\\cafe lifestyle\\docs\\planning\\runtime-input-manifest-v1.json'",
+      "blocking_findings": 0,
+      "source_reads": 50,
+      "rendered_resource_audit": {
+        "html_files": 20,
+        "resource_references": 102
+      },
+      "missing_files": 0,
+      "case_mismatches": 0,
+      "absolute_local_paths": 0,
+      "forbidden_location_references": 0,
+      "unresolved_dynamic_paths": 0,
+      "remote_runtime_assets": 0,
+      "rejected_source_signatures": 0
+    }
+  },
+  "route_and_asset_counts": {
+    "declared_and_built_html_routes": 20,
+    "browser_route_viewport_checks": 100,
+    "discovered_internal_link_targets": 20,
+    "declared_public_assets": 27,
+    "integrity_references": 2,
+    "rejected_source_signatures_checked": 2,
+    "functional_screenshots": 8
+  },
+  "command_evidence": [
+    {
+      "command": "npm run validate:data",
+      "exit_code": 0,
+      "result": "Data validation PASS"
+    },
+    {
+      "command": "npm test",
+      "exit_code": 0,
+      "result": "Fresh unit-suite count is recorded in task-10-report.md"
+    },
+    {
+      "command": "npm run check",
+      "exit_code": 0,
+      "result": "0 errors, 0 warnings, 0 hints"
+    },
+    {
+      "command": "$env:ASTRO_TELEMETRY_DISABLED='1'; npm run build",
+      "exit_code": 0,
+      "result": "20 static pages built"
+    }
+  ],
+  "integrity_hashes_sha256": {
+    "docs/planning/effective-project-contract-v1.json": "0BB472867A869E936AABAC5D2F0A817815D5F676977CEA2761D92A95E3AA8253",
+    "docs/planning/structure-display-contract-v1.json": "0C370DC75883C22150690365244E96B90BF2AA252C97E8B6AB378DB17799DD37",
+    "docs/planning/hardcoded-business-authority-contract-v1.json": "BA33A235DE06ECBC4B7ADB5735A804C3A0B49286FF12E0ADFA33B5B65386CCD6",
+    "docs/planning/runtime-input-manifest-v1.json": "5C61DADDEA854710DF1DEE280CA628D82F2A046126D73A746C0B58C44609A5CD",
+    "tests/e2e/site.spec.ts": "53220F9CE90191C1D029C6D291CB647E037C7A55AC818B20CB858E00287C0E59",
+    "tests/e2e/task10-preview.config.ts": "EFAE7EB3EA9674C8C30F4A2CD80814CFD7DAFA6BF162945283A8652129520237"
+  },
+  "temp_cleanup": {
+    "source_fix": "scripts/audit-runtime-inputs.mjs validates and removes each task9-runtime-render-* root in finally; Task 9 unit build and fixture roots use guarded afterEach cleanup.",
+    "red_green_tests": [
+      "removes its fresh rendered output after a successful production runtime audit",
+      "removes its fresh rendered output when the isolated production build fails"
+    ],
+    "cleaned_root_count": 368,
+    "cleaned_paths_sha256": "C81B7B06014351572C92CDFAC20E272CBBCB019935C857894D7B6C4D4756090A",
+    "first_cleaned_path": "C:\\Users\\aoemo\\AppData\\Local\\Temp\\diy-cafe-space-task9-1788764640044",
+    "last_cleaned_path": "C:\\Users\\aoemo\\AppData\\Local\\Temp\\task9-runtime-render-zorMLk",
+    "accepted_exact_name_patterns": [
+      "diy-cafe-space-task9-*",
+      "task9-runtime-render-*",
+      "task9-runtime-input-*"
+    ],
+    "remaining_matching_roots": 0
+  },
+  "runtime_input_fixture_cleanup": {
+    "validated_deleted_count": 695,
+    "aggregate_bytes": 246651,
+    "inventory_sha256": "97912B9DDFCF77716D6748117DC15667744977FB155ECB6214C71331045F92C8",
+    "first_deleted_path": "C:\\Users\\aoemo\\AppData\\Local\\Temp\\task9-runtime-input-07UJus",
+    "last_deleted_path": "C:\\Users\\aoemo\\AppData\\Local\\Temp\\task9-runtime-input-zXMz5J",
+    "ambiguous_paths": [],
+    "remaining_prefix_count": 0,
+    "validation": "Each root resolved to an immediate child of the exact Temp directory, matched task9-runtime-input-[A-Za-z0-9]+, had no reparse points, and contained manifest.json schema v1 plus imports/leak.txt, src/main.ts, and both known public asset markers."
+  },
+  "generated_test_artifact_cleanup": {
+    "removed_path": "E:\\cafe lifestyle\\test-results\\.last-run.json",
+    "bytes": 45,
+    "validated_contents": {
+      "status": "passed",
+      "failedTests": []
+    },
+    "remaining_test_result_entries": 0
+  },
+  "non_claims": [
+    "Task 11 retains final visual-fidelity decisions and user visual approval.",
+    "This record does not authorize deployment, commit, push, or canonical content changes."
+  ],
+  "task11_refresh": {
+    "at": "2026-09-08T03:59:13.852Z",
+    "evidence": "docs/evidence/skill03-local-ui/final-validation.json",
+    "note": "About approved photo restored; runtime resource references increased from 101 to 102. Task 10 report retains historical results."
+  }
+}

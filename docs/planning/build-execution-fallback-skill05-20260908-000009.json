@@ -1,0 +1,15 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill05-20260908-000009",
+  "stage_id": "05",
+  "required_cli": "D:\\repos\\sites-factory\\tools\\package-toolkit\\bin\\package-toolkit.mjs",
+  "required_cli_exists": false,
+  "yazl_available": false,
+  "yauzl_available": false,
+  "seven_zip_available": false,
+  "fallback_engine": "dotnet-system-io-compression",
+  "fallback_basis": "The canonical toolkit and its authorized 7-Zip fallback are not installed. The main Skill 05 ZIP creation section explicitly permits .NET ZipFile.CreateFromDirectory. The same frozen inventory, SHA256 manifest, reopen verification and extraction parity gates remain mandatory.",
+  "project_dependency_installed": false,
+  "status": "RECORDED_CONTROLLED_FALLBACK"
+}

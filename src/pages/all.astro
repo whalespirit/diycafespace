@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StoryGrid from '../components/StoryGrid.astro';
+import ModuleIndex from '../components/ModuleIndex.astro';
+import { modules, siteConfig } from '../config/site';
+import { getPublishedArticles } from '../lib/content';
+import type { ArticleInput } from '../lib/validate';
+
+const entries = await getCollection('articles');
+const articles = getPublishedArticles(entries.map((entry): ArticleInput => ({ slug: entry.id, ...entry.data, body: entry.body ?? '' })));
+---
+
+<BaseLayout title={`All Stories | ${siteConfig.name}`} activePath="/all/">
+  <section class="archive-landing" aria-labelledby="all-stories-title">
+    <div class="site-container">
+      <header class="archive-landing__masthead">
+        <div>
+          <p class="archive-landing__eyebrow">Archive</p>
+          <h1 id="all-stories-title">All Stories</h1>
+        </div>
+        <div data-all-index><ModuleIndex modules={modules} variant="compact" /></div>
+      </header>
+    </div>
+    <div class="site-container"><StoryGrid articles={articles} variant="archive" /></div>
+  </section>
+</BaseLayout>

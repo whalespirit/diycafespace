@@ -1,0 +1,41 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "status": "PASS",
+  "implementation_authority": {
+    "site_identity_origin_navigation_modules_route_descriptions_capabilities": "src/config/site.ts",
+    "route_and_visual_structure": "docs/superpowers/specs/2026-09-04-diy-cafe-space-astro-design.md",
+    "content_and_dates": ["docs/planning/astro-data-contract-v1.md", "docs/planning/content-time-policy-v1.json", "docs/planning/source-to-final-slug-map-skill03-20260904-000001.json"],
+    "seo_geo": "docs/site-blueprint/seo-geo-execution-manifest-v1.json",
+    "legal": ["docs/planning/legal-pages-draft-v1.md", "docs/planning/legal-pages-manifest-v1.json"],
+    "visual_source": ["docs/planning/02-approved-visual-source-lock-v1.json", "docs/planning/03-code-source-lock-v1.json"],
+    "lifecycle": "docs/planning/artifact-lifecycle-registry-v1.json"
+  },
+  "origin": "https://diycafespace.com",
+  "route_hierarchy": {
+    "editorial": ["/", "/all/", "/recipes/", "/spaces/", "/equipment/", "/lifestyle/", "/articles/[slug]/"],
+    "trust_and_utility": ["/about/", "/contact/", "/privacy-policy/", "/terms/", "/user-agreement/", "/affiliate-disclosure/"],
+    "generated": ["/robots.txt", "/sitemap-index.xml", "/sitemap-0.xml"]
+  },
+  "content_sources": {
+    "articles": "src/content/articles/*.md",
+    "legal_rendering": "src/data/legal/*.md",
+    "about_and_contact": "src/data/pages.ts",
+    "article_dates": "docs/planning/content-time-policy-v1.json",
+    "article_media": "public/assets/articles/**"
+  },
+  "visual_sources": {
+    "brand": "public/assets/brand/**",
+    "local_site_media": "public/assets/site/**",
+    "remote_runtime_assets": "forbidden",
+    "superseded_visual_signatures": "docs/planning/02-rejected-visual-source-signatures-v1.json"
+  },
+  "excluded_features": ["external CMS", "database", "accounts", "newsletter provider", "comments", "checkout", "payments", "submissions", "remote runtime API", "external analytics service"],
+  "maintenance_rules": [
+    "Change identity, origin, navigation, module labels, footer links, or capabilities only in src/config/site.ts.",
+    "Add or remove a route only with matching SeoHead output, sitemap inclusion, robots compatibility, and runtime-manifest review.",
+    "Add article content through the validated collection and preserve the approved date policy, local media requirement, and source-to-final map.",
+    "Keep Legal source text and approved visual-source locks outside ordinary component edits.",
+    "Re-run the runtime-input audit, authority-contract validator, data validation, unit tests, Astro check, production build, and built-output SEO inspection after authority changes."
+  ]
+}

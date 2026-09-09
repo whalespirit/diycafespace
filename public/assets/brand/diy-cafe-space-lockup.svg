@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 128" role="img" aria-labelledby="title">
+  <title id="title">DIY Cafe Space</title>
+  <g transform="translate(0 0)">
+    <g fill="none" stroke="#D7D8D2" stroke-width="2">
+      <path d="M16 32V16h16M112 32V16H96M16 96v16h16M112 96v16H96"/>
+    </g>
+    <path d="M36 96h56M36 42h56" fill="none" stroke="#D7D8D2" stroke-width="3.5"/>
+    <path d="m42 42 10 32h24l10-32Z" fill="none" stroke="#D7D8D2" stroke-width="3.5"/>
+    <circle cx="64" cy="85" r="3" fill="#D7D8D2"/>
+    <path d="M88 24h14v14H88z" fill="#D8B95A"/>
+  </g>
+  <text x="148" y="75" fill="#D7D8D2" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="1.5">DIY CAFE SPACE</text>
+</svg>

@@ -1,0 +1,11 @@
+---
+import { getCollection } from 'astro:content';
+import { modules } from '../config/site';
+import ModuleLanding from '../layouts/ModuleLanding.astro';
+import { getArticlesByModule } from '../lib/content';
+import type { ArticleInput } from '../lib/validate';
+const module = modules.find((item) => item.slug === 'recipes');
+if (!module) throw new Error('Recipes module is not configured.');
+const entries = (await getCollection('articles')).map((entry): ArticleInput => ({ slug: entry.id, ...entry.data, body: entry.body ?? '' }));
+---
+<ModuleLanding module={module} articles={getArticlesByModule(entries, module.slug)} />

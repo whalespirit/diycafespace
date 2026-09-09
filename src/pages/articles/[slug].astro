@@ -1,0 +1,13 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { getRelatedArticles } from '../../lib/content';
+import type { ArticleInput } from '../../lib/validate';
+export async function getStaticPaths() { const entries = await getCollection('articles'); return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } })); }
+const { entry } = Astro.props;
+const entries = await getCollection('articles');
+const article = { slug: entry.id, ...entry.data, body: entry.body ?? '' } as ArticleInput;
+const articles = entries.map((entry): ArticleInput => ({ slug: entry.id, ...entry.data, body: entry.body ?? '' }));
+const { Content } = await render(entry);
+---
+<ArticleLayout article={article} related={getRelatedArticles(article, articles)}><Content /></ArticleLayout>

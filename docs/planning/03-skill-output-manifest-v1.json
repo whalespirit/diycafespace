@@ -1,0 +1,1833 @@
+{
+  "schema_version": "v1",
+  "skill_id": "03",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill03-20260904-000001",
+  "status": "PASS_SKILL03_LOCAL_UI_APPROVED",
+  "final_status": "PASS_SKILL03_LOCAL_UI_APPROVED",
+  "created_at": "2026-09-08T03:59:13.852Z",
+  "outputs": [
+    {
+      "path": "docs/planning/03-code-source-lock-v1.json",
+      "sha256": "8b7bf6a75acfd1b62224331ccc43a012c3e5e9b8ef2cef66a73f844997bdd443",
+      "size_bytes": 5765,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/ui-code-audit-decision-v1.md",
+      "sha256": "9ebce46e99f72a54398353cd99be6b278c2da070fa8d344ea7682226dbd80fbd",
+      "size_bytes": 12891,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/controlled-astro-port-report-v1.md",
+      "sha256": "7c7d0b3c3b8fb8006fa6422b97e99777d7e38c5ae188d8c78a578ab4ed179d48",
+      "size_bytes": 4110,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/source-to-final-slug-map-skill03-20260904-000001.json",
+      "sha256": "b3e3a32ebb17d6d08aa6a99cafcb55533029a7d77287ace2c41cd274ea0732a5",
+      "size_bytes": 16475,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/astro-data-contract-v1.md",
+      "sha256": "e5bb2461a91dec89a428048cece5fa10b6db610638cae58c492fada1a90937ca",
+      "size_bytes": 2858,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/effective-project-contract-v1.json",
+      "sha256": "0bb472867a869e936aabac5d2f0a817815d5f676977cea2761d92a95e3aa8253",
+      "size_bytes": 2689,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/effective-project-contract-v1.md",
+      "sha256": "0d369c02468c3f9a04a1a354297eba2b886c1fe964c6d1dbd0612a7797edfe11",
+      "size_bytes": 1373,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/structure-display-contract-v1.json",
+      "sha256": "0c370dc75883c22150690365244e96b90bf2aa252c97e8b6ab378db17799dd37",
+      "size_bytes": 2429,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/hardcoded-business-authority-contract-v1.json",
+      "sha256": "ba33a235de06ecbc4b7adb5735a804c3a0b49286ff12e0adfa33b5b65386ccd6",
+      "size_bytes": 947,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/runtime-input-manifest-v1.json",
+      "sha256": "5c61daddea854710df1dee280ca628d82f2a046126d73a746c0b58c44609a5cd",
+      "size_bytes": 5779,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/skill03-output-completeness-check-v1.md",
+      "sha256": "29939dafab4e92bed12af53af18ad1c77cc2651a6e34f3880f73a853a81975d8",
+      "size_bytes": 3960,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/business-authority-validation-skill03-20260904-000001.json",
+      "sha256": "07ad6be038e5dfca2ac114ad8301e61f171544125a1174caa245b775296a6c34",
+      "size_bytes": 6292,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/skill03-local-screenshot-manifest-v1.json",
+      "sha256": "7de3d34aedfa4fd55cec6d88eda566ff4676653f8ba2a5953075741028ad164a",
+      "size_bytes": 69370,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/skill03-fidelity-ledger-v1.md",
+      "sha256": "d8852fd389bf74f51cb7e5c82bd2e0f64f017e136c218a1ce8beba5f5c97b83f",
+      "size_bytes": 17520,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/human-review-summary-local-ui-skill03-20260904-000001.md",
+      "sha256": "b15735b2601c2ead33a86a1e5f5b58558bfe35825d7cec893791824a6af8e8d7",
+      "size_bytes": 5780,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/orchestrator-handoff-03-skill03-20260904-000001.json",
+      "sha256": "80cd1c69648f4d2d657141791e5354e9a63c0900811fb3310396095a49de9d46",
+      "size_bytes": 934,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/skill03-cleanup-report-skill03-20260904-000001.json",
+      "sha256": "c7e5def555cf0f16892b764255df623b51e9b2036fa00e80fcf5339debc96226",
+      "size_bytes": 2704,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": ".superpowers/sdd/2026-09-04-diy-cafe-space-astro-implementation/task-11-report.md",
+      "sha256": "03a7e709d79d1c0d8ad3247df7a55b0cddf5ee8210a7fb542915ff0d60f17768",
+      "size_bytes": 27429,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/planning/artifact-lifecycle-registry-v1.json",
+      "sha256": "ba6ed3c08faa13f6ad3c1bde6993ceceebf532025f4d368428ae1bb9cf4e4c74",
+      "size_bytes": 83786,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    }
+  ],
+  "implementation": [
+    {
+      "path": "astro.config.mjs",
+      "sha256": "17cbcefdff53018e628f6179c50be2c9573b83fbfbf462a1cca5d98bd8ec0ee8",
+      "size_bytes": 382,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/config/site.ts",
+      "sha256": "ed73d2782c4526e527868b4d034b94d468fac420fffd62bb17a992edf5e742b5",
+      "size_bytes": 3230,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/content.config.ts",
+      "sha256": "9eb9fd9f90eaacfff0815ab8f848c59e717888ad0bd5d82f08299d2b8c4b1770",
+      "size_bytes": 775,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/layouts/BaseLayout.astro",
+      "sha256": "d19146447f124423498293615c15d070b2587b43d700714d03a1648365180eeb",
+      "size_bytes": 1684,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/layouts/ArticleLayout.astro",
+      "sha256": "974defc4eb0d952b1c6b1d895ad66fb3fc72cd44954e4752b1b875d33d33443d",
+      "size_bytes": 3008,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/layouts/LegalLayout.astro",
+      "sha256": "89ebdf4f8756f85a69c104730f0c810f69dd21f97c3b4539128e0f66605e3142",
+      "size_bytes": 2234,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/layouts/ModuleLanding.astro",
+      "sha256": "2736bd6d00ee16660e4bf970d26bb0b8395c497424c62adb9aafd44da7ef4f02",
+      "size_bytes": 3607,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/GuideBand.astro",
+      "sha256": "f26f01c21d9d4939bb8a8eecdd758b70c40fc9fa5abf53744aa9f98776536a82",
+      "size_bytes": 735,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/Hero.astro",
+      "sha256": "9d2fd08e0c00a1681ffec9f48d9d4a95d38b0c1c94618f0448ec6962bee708a9",
+      "size_bytes": 753,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/ModuleIndex.astro",
+      "sha256": "6a9ea856d2310eba8a0b88d8aa3427a690e48df4d6ad1edaf62585cd34b21c7f",
+      "size_bytes": 697,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/RankedList.astro",
+      "sha256": "2d448fec137ab25ab6642acff15d937bcb0778da6c1f00971f7ce6896302add7",
+      "size_bytes": 429,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/SearchDialog.astro",
+      "sha256": "ddd689a73a851a22487ad4b135cbee20a12d5195431e478247e9396a0bed3425",
+      "size_bytes": 5338,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/SectionHeading.astro",
+      "sha256": "b5089e647954c470934672a593f236f9bd72646fc88e71c01ca57ce204972828",
+      "size_bytes": 434,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/SeoHead.astro",
+      "sha256": "4fabdf0c04cd483c8683d5a7910813bd67398856e71839749373c84816b63d05",
+      "size_bytes": 1827,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/SiteFooter.astro",
+      "sha256": "cade4960d062040d537a106494c1692caff347dea1bf464cfd51b90db6f52343",
+      "size_bytes": 500,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/SiteHeader.astro",
+      "sha256": "7a6d6ad42ac59664909c5e626159623015112607f2cf5e4fe79cfa0da360ef72",
+      "size_bytes": 3515,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/StoryCard.astro",
+      "sha256": "67b46f6b71cf10cc5e2138578e34ff37cc54d48ed92ce2ab401898c61b21eb8c",
+      "size_bytes": 913,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/StoryGrid.astro",
+      "sha256": "2545a12422cb864aee3a01fce1b76f55dcab77f13e40ac206a4775f8e83f555b",
+      "size_bytes": 1146,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/components/StoryList.astro",
+      "sha256": "c8baff0a90bf08242ffc953565a6b2081179b776e44d7b3fdbbcc40e0c4d8ada",
+      "size_bytes": 900,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/index.astro",
+      "sha256": "b654aab3851bd3a5712616313e7b1474966396ca1598671e10bbec3ac6b96f4b",
+      "size_bytes": 3062,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/all.astro",
+      "sha256": "9a7fda34f22c3549858b006f1d250149aa249e1e94d7d5fb480128c246293f5e",
+      "size_bytes": 1170,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/recipes.astro",
+      "sha256": "78325ee31f7673ffa985fef135f5dee421e0aff1726b0915b4576816bd00f1ff",
+      "size_bytes": 619,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/spaces.astro",
+      "sha256": "57dbe38d83ec2266b5a00e8576d944211e05b741b003242f44f3ce414c5f3def",
+      "size_bytes": 617,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/equipment.astro",
+      "sha256": "637fddad715e3c9917b6fdfc4dc85216949c6c38b83e2e4bd312d926148c1ae7",
+      "size_bytes": 623,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/lifestyle.astro",
+      "sha256": "fcd47b72552ffe6a12264c4e64bc6de900554b5152496b383de9f2bd4a1540d7",
+      "size_bytes": 623,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/articles/[slug].astro",
+      "sha256": "0e29904d947bc68dfe2016493882b3c7506a0eea45924cb550e1033843f04c3b",
+      "size_bytes": 844,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/about.astro",
+      "sha256": "c1cd6cdbaba324c0b807ea2c731313b9a68e0c3540275b6044010f3f5c3c6af5",
+      "size_bytes": 993,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/contact.astro",
+      "sha256": "861b1089162be6cdc166e2c043044ebd7d0ed66ed44436bb7c624f88bde7ec6c",
+      "size_bytes": 673,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/privacy-policy.astro",
+      "sha256": "1f96b5033d7bcc391e20c62dcda7d77019038eae7fe76319f04bba809f9fe6fd",
+      "size_bytes": 160,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/terms.astro",
+      "sha256": "3ff38a2d0d20d6fd581a31a219f70e409b1762aeac6048c3ac1a94b70f4542a4",
+      "size_bytes": 151,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/user-agreement.astro",
+      "sha256": "062f7ded57573e31e9d11cbbe9a7dbb3a73567a0f974e1a2f893010b4271e141",
+      "size_bytes": 160,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/affiliate-disclosure.astro",
+      "sha256": "5332ea91876ff1c3172f83868d218a70c2c0dce153588d794338106b6fd6ef52",
+      "size_bytes": 166,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/pages/robots.txt.ts",
+      "sha256": "175a5c56578192d4e0f73c31d9ddc560029351d09c5ad26426e18cfdeac40032",
+      "size_bytes": 305,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/lib/content.ts",
+      "sha256": "b23c045f11da40e3a4266f93853be06bf1cb253a6874f3058b393ab7cd9ae86d",
+      "size_bytes": 1006,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/lib/legal-inline.ts",
+      "sha256": "0757e805b010090936ba1fb95cea23cb60e345fabe4abaca418a2aaad9c7548d",
+      "size_bytes": 976,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/lib/markdown.ts",
+      "sha256": "1c2c1ca3e94b9884e024e32b6cd0e0d72196b232d05577e1d5ebb238ef96a3b0",
+      "size_bytes": 452,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/lib/validate.ts",
+      "sha256": "f7010a248f00c9ffaef699b490fec345c2571214e83bd5582f2999b358cdb180",
+      "size_bytes": 8275,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/styles/global.css",
+      "sha256": "9ebaba0d2ec623f38a3ab4c025e9fde24b472b86e19b00cd55f14be02a405778",
+      "size_bytes": 38792,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/content/articles/brown-sugar-cold-foam-iced-latte.md",
+      "sha256": "6eee6bb114ccb18e35a543a01a4a1302ae48f4b4eeec7402ffa0acd6080fbb60",
+      "size_bytes": 5087,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/content/articles/coffee-journal.md",
+      "sha256": "a732a00f805ed7fd3704771f5b555b3f4e3cb38bcb68f8abe0f2490da1fcfeff",
+      "size_bytes": 6219,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/content/articles/compact-espresso-setup-for-beginners.md",
+      "sha256": "2b0fca5fcb21a8cad6947614a87cb7a9b0b270552d54b3dece534844281425fd",
+      "size_bytes": 6095,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/content/articles/easy-matcha-latte-without-expensive-equipment.md",
+      "sha256": "e2970c37d5629d5bdb4f5440f32b94348311acf3f0d21206834b16e2f1f568b7",
+      "size_bytes": 5362,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/content/articles/espresso-setup-checklist-small-kitchens.md",
+      "sha256": "2078b9af3ae7b00f9d87698cfcef79dbb56670a614fa7043c328653bdffde534",
+      "size_bytes": 5688,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/content/articles/minimalist-coffee-corner-setup.md",
+      "sha256": "6934c01a1faa342a53f1220c49f2ccc5febb12f849311778f749551404f22a1c",
+      "size_bytes": 5420,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/content/articles/morning-coffee-ritual.md",
+      "sha256": "50327ec23975d67ca800f623e278158f18ec87c4048b12bb18deb2bcbf8c3af3",
+      "size_bytes": 6074,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/content/articles/small-coffee-bar-storage-ideas.md",
+      "sha256": "fc23d86b228e08018364e6abb9a7a8e735e2f4a0441f86a187f1cd794b194654",
+      "size_bytes": 5444,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/data/pages.ts",
+      "sha256": "77f3262178a4eb85b62bbea98f991d7b91dcfa1999c8b5d643a3437143f04ecb",
+      "size_bytes": 2015,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/data/legal/affiliate-disclosure.md",
+      "sha256": "00a2a8c4244cdb39cd70106700a83612ece1167ab8cb0d206e7ff9427aabf74f",
+      "size_bytes": 1160,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/data/legal/privacy-policy.md",
+      "sha256": "acc8fe7795361863b6194c775ab5d35f5fc4a0a13dcdc4589844a21130aec6b9",
+      "size_bytes": 6922,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/data/legal/terms.md",
+      "sha256": "37aea8feb6919ddb718b7b466a72e8fd35ced0caef8ed2d1252a5d9d262b78bb",
+      "size_bytes": 5692,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "src/data/legal/user-agreement.md",
+      "sha256": "91060aa27d0e5427090e8dae91adc85534a50a2da63d1c05f433d6bdc717aa33",
+      "size_bytes": 4705,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/brown-sugar-cold-foam-iced-latte/hero.png",
+      "sha256": "2ac08da57e859a3e37acc0f6d4e70e495c5bbd70c71ac2a543d2708725165535",
+      "size_bytes": 2154387,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/brown-sugar-cold-foam-iced-latte/process.png",
+      "sha256": "27b284e2c5db8746147dd98ba2412d94edc5375e1d3669596ed031d7044cbdc5",
+      "size_bytes": 1836668,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/coffee-journal/hero.png",
+      "sha256": "b92b8efb88db6a753813e1b1526c056d91265a8bebb7d1e3686d530d18204e7f",
+      "size_bytes": 1854966,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/coffee-journal/process.png",
+      "sha256": "5c9443e63cd691193ab985f9ec1f6be9237c808eec428e83c48d7dcbb4c55523",
+      "size_bytes": 2067731,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/compact-espresso-setup-for-beginners/hero.png",
+      "sha256": "e24ac81efa96c3ac4e4cf4d0285180685e6f60519b4252a657c5d8b77d85d646",
+      "size_bytes": 2055266,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/compact-espresso-setup-for-beginners/process.png",
+      "sha256": "e90d74c32ebc263c6b3f81bc6d64513a9d2b2822279045a683ccd45b14146b42",
+      "size_bytes": 2018651,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/easy-matcha-latte-without-expensive-equipment/hero.png",
+      "sha256": "5a83779bf6a0bbf81de1ef369127300655cf8ec54311240eb11c82ac4cb93898",
+      "size_bytes": 2016917,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/easy-matcha-latte-without-expensive-equipment/process.png",
+      "sha256": "52fda26a865cee004dd6e61e47e9dda777ac709562c396569cf1e36b8d4e4ca0",
+      "size_bytes": 2052766,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/espresso-setup-checklist-small-kitchens/hero.png",
+      "sha256": "3fe950713163debc1ef6b6990de332953871d991538afdc47ebfe4be1801edc7",
+      "size_bytes": 2108559,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/espresso-setup-checklist-small-kitchens/process.png",
+      "sha256": "169f5ac85f11e694cb0dc155ebc9e36a08fc0aa58fa2466a0d4e4ecf860e4136",
+      "size_bytes": 1913815,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/minimalist-coffee-corner-setup/hero.png",
+      "sha256": "1d044faa7ceba84cfb449b2397fe8730b7c636c50a147371deea054f6b546e73",
+      "size_bytes": 1938449,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/minimalist-coffee-corner-setup/process.png",
+      "sha256": "b3bc078a7d0ff609ee80eb90b2676b7b7448226e9d2a34d8d3a4f761b556951f",
+      "size_bytes": 1846602,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/morning-coffee-ritual/hero.png",
+      "sha256": "59d19966945b68e396a22d0e3b77d20305814bdd939d2805061d0bec50b97d89",
+      "size_bytes": 1965856,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/morning-coffee-ritual/process.png",
+      "sha256": "622b5b69061a515b62d858aaf20ee5c5136c2554d8e36c565c11341c238c431c",
+      "size_bytes": 2235530,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/small-coffee-bar-storage-ideas/hero.png",
+      "sha256": "abf8c3d8eabe5a01a37415a91c02dc17e77a125a63fc6d46b0fa38ccc9d1c639",
+      "size_bytes": 2282065,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/articles/small-coffee-bar-storage-ideas/process.png",
+      "sha256": "3fa3a44926c782322e6afb9f7248c9cfc23bc2ad538fc459d79986e0426407ea",
+      "size_bytes": 2048061,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/apple-touch-icon-180.png",
+      "sha256": "9fefff9806016b59ba1f40a845402220391adfc7310813b2574b612d64149d22",
+      "size_bytes": 1545,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/brand-preview.png",
+      "sha256": "e9e43f84580b925d06dd62596d3089fa1293eb98848a778f647fc6b915c516bc",
+      "size_bytes": 19046,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/brand-preview.svg",
+      "sha256": "686e0987daef46f759b4afdd6bef7775fc86aa9e8fdd93f4f569b57aad33e74d",
+      "size_bytes": 1470,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/diy-cafe-space-lockup-1120.png",
+      "sha256": "2d0bddb959427396870ae9628a3459fa3cf843f97111cec34ed5fd3a1117781a",
+      "size_bytes": 11872,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/diy-cafe-space-lockup.svg",
+      "sha256": "ae17fabf57b84cae048a4611e5b1284fec2d14bd4e53286b1cc0865266625433",
+      "size_bytes": 806,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/diy-cafe-space-mark-512.png",
+      "sha256": "c7f081bbcdb7a69e57b7d22b58e1ac39f3bfd2f9a18412adc00294245541f544",
+      "size_bytes": 5906,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/diy-cafe-space-mark.svg",
+      "sha256": "2114c51750ae9acdc0414a36a92b2e3ef10c8930bc050fb0a2f6c8447807b619",
+      "size_bytes": 562,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/favicon-32.png",
+      "sha256": "c1d35daa15a46e1f39bc51e8eacdb01ebd6b9b33db0608b58a0b9b3f61895097",
+      "size_bytes": 393,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/favicon-48.png",
+      "sha256": "85b4c6722fe3160c92b157da483840d280e3580daa3bbcaa66e66c5a45cbd505",
+      "size_bytes": 558,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/brand/favicon.svg",
+      "sha256": "105094116123d7942d2d1f19b8b3e72ee941eb69a16346fac4c9359933bb794d",
+      "size_bytes": 549,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "public/assets/site/home-hero-v1.png",
+      "sha256": "0f0aefb74da86ea3e4900bfee2dfa0087682b3f68e6a60d6ed69647ccf2ac802",
+      "size_bytes": 2125409,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "package.json",
+      "sha256": "4bd12f226535cce267edf746f95590f997cf17c2a653ffd5e325f2b951a77eea",
+      "size_bytes": 546,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "dd66a041c045757306f3102c8ce4921bd1871da44e0af0e90058397bfb467983",
+      "size_bytes": 254782,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "b5b0a5b04a14cddd7713c5e1c82e86c79c17c2f86b170e26e9b170b3d5e01cd9",
+      "size_bytes": 109,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "vitest.config.ts",
+      "sha256": "b64fd199b1299bf4404eab1f7246e385973f8a7ea41f281455c191d15c3e4524",
+      "size_bytes": 166,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "f4429d379be3f72f7f3b9a92d8f48342fb82c883eff4a2c914e24c88122f5828",
+      "size_bytes": 528,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "tests/e2e/site.spec.ts",
+      "sha256": "53220f9ce90191c1d029c6d291cb647e037c7a55ac818b20cb858e00287c0e59",
+      "size_bytes": 40024,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "tests/e2e/task10-preview.config.ts",
+      "sha256": "efae7eb3ea9674c8c30f4a2cd80814cfd7dafa6bf162945283a8652129520237",
+      "size_bytes": 292,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "tests/e2e/task11-fidelity.spec.ts",
+      "sha256": "1804bc21ef9079f75ac0e5b53c24e7f09b7a15c6718c6b443da18f9172d7eab5",
+      "size_bytes": 13620,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "scripts/capture-skill03-evidence.mjs",
+      "sha256": "5d717a95f99513926099b3580b6835dfc829487798fcc0d6ccb246ae36ce8fd3",
+      "size_bytes": 5230,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    },
+    {
+      "path": "scripts/finalize-skill03-evidence.mjs",
+      "sha256": "ebc23318be85843b74fe926bc560d4b212a4cde26bd5bb3c727f867a5a7d7542",
+      "size_bytes": 26978,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "implementation"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "docs/evidence/skill03-local-ui/home-desktop-viewport.png",
+      "sha256": "93a0eaa725a7a94f0d0c50053d6dbab2e642b3b3d1a002a5f690b5b1b522fd6e",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/",
+      "authority_source": {
+        "page_type": "homepage_desktop",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/screen.png",
+        "sha256": "F6342B32993BF0EEB05699B37A4E7F2BBCFF7EAAD65755FF380D6015471C4F65"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-08T03:41:31.186Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/home-desktop-full.png",
+      "sha256": "c0f75534f86e2049804f492b497b90eebd798080d0b134c0a86ca9c8293bf749",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/",
+      "authority_source": {
+        "page_type": "homepage_desktop",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/screen.png",
+        "sha256": "F6342B32993BF0EEB05699B37A4E7F2BBCFF7EAAD65755FF380D6015471C4F65"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-08T03:41:32.106Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/home-mobile-390-viewport.png",
+      "sha256": "74ad5026c2a825c1d46dfd6da6929860a8e02a19b3f13ca0a6b5fd2a171a244c",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/",
+      "authority_source": {
+        "page_type": "homepage_mobile",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/screen.png",
+        "sha256": "3FB7BEE7872C49AA1E22A6DAB18C8A42ADC6B17BE219822F6220AE933F2A0237"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-08T03:41:33.154Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/home-mobile-390-full.png",
+      "sha256": "95c3a176787ce1e3e941d98acd874a95cef0021771dc4e68cab0e21b96519a13",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/",
+      "authority_source": {
+        "page_type": "homepage_mobile",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/screen.png",
+        "sha256": "3FB7BEE7872C49AA1E22A6DAB18C8A42ADC6B17BE219822F6220AE933F2A0237"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-08T03:41:33.482Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/all-desktop-viewport.png",
+      "sha256": "dd1e467a1af9eba388b8b965df3b0151d9baf2e3338dda8f6f6fbc979a38dc5f",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/all/",
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T11:15:33.279Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/all-desktop-full.png",
+      "sha256": "adf70f3e55a13967678f4a1d33819e8879331fe904835e7d2f6eae372226706e",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/all/",
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T11:15:33.935Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/recipes-desktop-viewport.png",
+      "sha256": "d60b63b5266b90e310af47fee29ba1d1a24165afeae9f9f358acfd3bcb89c0be",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/recipes/",
+      "authority_source": {
+        "page_type": "recipes_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/screen.png",
+        "sha256": "974077CBA8E9B7ED4050043ACF379E92D5EBE04284A3776CE91F22C079446EF5"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:48.350Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/recipes-desktop-full.png",
+      "sha256": "d6e7ee155860758cbf6a04cd67476aac02bacdf239227f07a5b532723ff2a7ef",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/recipes/",
+      "authority_source": {
+        "page_type": "recipes_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/screen.png",
+        "sha256": "974077CBA8E9B7ED4050043ACF379E92D5EBE04284A3776CE91F22C079446EF5"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:48.633Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/spaces-desktop-viewport.png",
+      "sha256": "b32e3dc123dead2488b2e236a5bd143b505cb7667f830410196d26803faaa125",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/spaces/",
+      "authority_source": {
+        "page_type": "spaces_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/screen.png",
+        "sha256": "3D7FCE365C0D17EF704930377C37FE83AB251324773EBA92E4244C9467798B30"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:49.584Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/spaces-desktop-full.png",
+      "sha256": "09ae5fe317937beafa138cc8beca2e9b3c14d61ac8ac55da6d875edd3184a839",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/spaces/",
+      "authority_source": {
+        "page_type": "spaces_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/screen.png",
+        "sha256": "3D7FCE365C0D17EF704930377C37FE83AB251324773EBA92E4244C9467798B30"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:49.873Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/equipment-desktop-viewport.png",
+      "sha256": "ff8145d917805084dd59c00b2a9b0fc8718425137985e191f2e582aca9f71def",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/equipment/",
+      "authority_source": {
+        "page_type": "equipment_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/screen.png",
+        "sha256": "5B629C97FC4A779A612A48683FAC3429F68DEC5DBB66D1DBEF0C85DC231923A2"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:50.732Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/equipment-desktop-full.png",
+      "sha256": "13a21350cf9ce409d33e8b702183c1498b955c8d14b84d3ba9d4094b799ac3f4",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/equipment/",
+      "authority_source": {
+        "page_type": "equipment_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/screen.png",
+        "sha256": "5B629C97FC4A779A612A48683FAC3429F68DEC5DBB66D1DBEF0C85DC231923A2"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:50.986Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/lifestyle-desktop-viewport.png",
+      "sha256": "8359b64bdb95e45022921556660ff95c8e04661cac67e2be0bbeb6b7175368a3",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/lifestyle/",
+      "authority_source": {
+        "page_type": "lifestyle_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+        "sha256": "F7EAEB136E6254500C780FD4002DF3BF252296494E0B1315E7D7A0AD451264DB"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:51.956Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/lifestyle-desktop-full.png",
+      "sha256": "323e723ce295b8ee469e9b7d89f1c49af9a672b20bc5d4569b79114ee0151982",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/lifestyle/",
+      "authority_source": {
+        "page_type": "lifestyle_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+        "sha256": "F7EAEB136E6254500C780FD4002DF3BF252296494E0B1315E7D7A0AD451264DB"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:52.241Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/article-desktop-viewport.png",
+      "sha256": "f83efc105f265d2a73acf5583d05226ad7466b51d9748c8e5fa0d64b670ac4ea",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/articles/easy-matcha-latte-without-expensive-equipment/",
+      "authority_source": {
+        "page_type": "article",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+        "sha256": "52EC71F95945A791FFC0394680B4E34032D752C7C8108F4712E1618F55AD926F"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:53.211Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/article-desktop-full.png",
+      "sha256": "251e6139bc0d69eb43ab417dfbd546889901795842357a1698d4eda9837b9a09",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/articles/easy-matcha-latte-without-expensive-equipment/",
+      "authority_source": {
+        "page_type": "article",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+        "sha256": "52EC71F95945A791FFC0394680B4E34032D752C7C8108F4712E1618F55AD926F"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:53.878Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/about-desktop-viewport.png",
+      "sha256": "78fa7f0347ba7dfb9c0014a29d428af46f92b81947d6e733365d3fdb21e209b9",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/about/",
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:54.849Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/about-desktop-full.png",
+      "sha256": "a86324934a0855f2715e73551eacba4d334e16b9120a4317d2bb172ccf60476f",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/about/",
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:55.256Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/contact-desktop-viewport.png",
+      "sha256": "9cf0681c5c57cc244166af9cfc162e7a259db507617a166240f1deb9176437d4",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/contact/",
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:55.968Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/contact-desktop-full.png",
+      "sha256": "d8676e69c9af651060fc0f22384d676c577129adb00646a3e8bcdb017b27e94d",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/contact/",
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:56.062Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/legal-desktop-viewport.png",
+      "sha256": "7bcc3b9511b506f756a1b4174a7357386a9bada998f350e519ba5cc25e3fa49d",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/privacy-policy/",
+      "authority_source": {
+        "page_type": "legal_family",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+        "sha256": "6305A6BDFE5C2A5AE92D7EAE4A903079E48622BEACAE274E105E8DE3B21B5111"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:56.790Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/legal-desktop-full.png",
+      "sha256": "95a1cfc75947e4c3d8c0be038ab0a65ad6ffb8aa75ff75bafd258fb10dea07a5",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "route": "/privacy-policy/",
+      "authority_source": {
+        "page_type": "legal_family",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+        "sha256": "6305A6BDFE5C2A5AE92D7EAE4A903079E48622BEACAE274E105E8DE3B21B5111"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:57.133Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/all-mobile-390-viewport.png",
+      "sha256": "d53f778f20cbca37259b72027ade2db95d44647df009b4435e3f575aeb12f7b8",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/all/",
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T11:15:34.892Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/all-mobile-390-full.png",
+      "sha256": "18a239af012a310fa5264e16326d6b5c17c0f4bba02480cf39ebda69fc15a16b",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/all/",
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T11:15:35.317Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/lifestyle-mobile-390-viewport.png",
+      "sha256": "4c8f8e35b7bd514857610944898e40b1e77ba9061d426cc2d5f2af91e157c433",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/lifestyle/",
+      "authority_source": {
+        "page_type": "lifestyle_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+        "sha256": "F7EAEB136E6254500C780FD4002DF3BF252296494E0B1315E7D7A0AD451264DB"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:59.204Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/lifestyle-mobile-390-full.png",
+      "sha256": "cafa653c8050a5853d8067327e701ace7682867b8684ccde9df62999e906a8d4",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/lifestyle/",
+      "authority_source": {
+        "page_type": "lifestyle_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+        "sha256": "F7EAEB136E6254500C780FD4002DF3BF252296494E0B1315E7D7A0AD451264DB"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:43:59.335Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/article-mobile-390-viewport.png",
+      "sha256": "f9f37c0bcc8fbe82a24b398a85025fb323cf6e1781de03b99ddb775cb6b7eb60",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/articles/easy-matcha-latte-without-expensive-equipment/",
+      "authority_source": {
+        "page_type": "article",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+        "sha256": "52EC71F95945A791FFC0394680B4E34032D752C7C8108F4712E1618F55AD926F"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:44:00.102Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/article-mobile-390-full.png",
+      "sha256": "f8154686837cc1e7aaeba932cfa37419a9036ed94af88ec2eab013458c9b5258",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/articles/easy-matcha-latte-without-expensive-equipment/",
+      "authority_source": {
+        "page_type": "article",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+        "sha256": "52EC71F95945A791FFC0394680B4E34032D752C7C8108F4712E1618F55AD926F"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:44:00.294Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/about-mobile-390-viewport.png",
+      "sha256": "62722e5a845cce3202c0676cee16cde3ac445b82bb2510c344e635b4f618ca97",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/about/",
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:44:00.993Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/about-mobile-390-full.png",
+      "sha256": "f0de4c5e606e50ccca75b9c2c6a3530894acec7fd2a8d2eed8c1f013e4e6e346",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/about/",
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:44:01.113Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/contact-mobile-390-viewport.png",
+      "sha256": "ea30a23f30d73b275755e1a4d798f3a08078b911900db521eaf78da25be1e8ad",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/contact/",
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:44:01.785Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/contact-mobile-390-full.png",
+      "sha256": "3395d56e135a44c2ab0cbe02d3aa90c6f940bf2a50d09a39281742023720b36b",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/contact/",
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:44:01.861Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/legal-mobile-390-viewport.png",
+      "sha256": "37c8ea193e998ac64c94bdcd2f61c9f2011d8b9f405f888500555903627e7013",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/privacy-policy/",
+      "authority_source": {
+        "page_type": "legal_family",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+        "sha256": "6305A6BDFE5C2A5AE92D7EAE4A903079E48622BEACAE274E105E8DE3B21B5111"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:44:02.536Z"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/legal-mobile-390-full.png",
+      "sha256": "95ddba7b4e91d48dbdc5ce3b35700e9af1258e50455c68ca010cbb4f2558db83",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "route": "/privacy-policy/",
+      "authority_source": {
+        "page_type": "legal_family",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+        "sha256": "6305A6BDFE5C2A5AE92D7EAE4A903079E48622BEACAE274E105E8DE3B21B5111"
+      },
+      "lifecycle_status": "CURRENT",
+      "captured_at": "2026-09-07T10:44:02.708Z"
+    }
+  ],
+  "sources": [
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/screen.png",
+      "sha256": "f6342b32993bf0eeb05699b37a4e7f2bbcff7eaad65755ff380d6015471c4f65",
+      "size_bytes": 194467,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "homepage_desktop",
+      "bitmap_dimensions": {
+        "width": 113,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/screen.png",
+      "sha256": "3fb7bee7872c49aa1e22a6dab18c8a42adc6b17be219822f6220ae933f2a0237",
+      "size_bytes": 4841824,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "homepage_mobile",
+      "bitmap_dimensions": {
+        "width": 858,
+        "height": 13956
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+      "sha256": "12ed2f6607d9d3eef8300389d8081773bf7421e77c911688c72566dc9ec6013d",
+      "size_bytes": 704287,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "all_stories",
+      "bitmap_dimensions": {
+        "width": 590,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/screen.png",
+      "sha256": "974077cba8e9b7ed4050043acf379e92d5ebe04284a3776ce91f22c079446ef5",
+      "size_bytes": 615125,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "recipes_module",
+      "bitmap_dimensions": {
+        "width": 619,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/screen.png",
+      "sha256": "3d7fce365c0d17ef704930377c37fe83ab251324773eba92e4244c9467798b30",
+      "size_bytes": 537958,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "spaces_module",
+      "bitmap_dimensions": {
+        "width": 559,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/screen.png",
+      "sha256": "5b629c97fc4a779a612a48683fac3429f68dec5dbb66d1dbef0c85dc231923a2",
+      "size_bytes": 483075,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "equipment_module",
+      "bitmap_dimensions": {
+        "width": 547,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+      "sha256": "f7eaeb136e6254500c780fd4002df3bf252296494e0b1315e7d7a0ad451264db",
+      "size_bytes": 545317,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "lifestyle_module",
+      "bitmap_dimensions": {
+        "width": 610,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+      "sha256": "52ec71f95945a791ffc0394680b4e34032d752c7c8108f4712e1618f55ad926f",
+      "size_bytes": 520116,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "article",
+      "bitmap_dimensions": {
+        "width": 520,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+      "sha256": "45517d42ac1cbfc8cce255cf3340b24b7af17b49d06cd1b421a2ea6c55845b60",
+      "size_bytes": 443363,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "about",
+      "bitmap_dimensions": {
+        "width": 510,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+      "sha256": "6305a6bdfe5c2a5ae92d7eae4a903079e48622beacae274e105e8de3b21b5111",
+      "size_bytes": 3402164,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "legal_family",
+      "bitmap_dimensions": {
+        "width": 2816,
+        "height": 11061
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-002/icon/screen.png",
+      "sha256": "014a45520691e7258bbfd877fdc16aad4d2281a3961167059faf2b04daf36231",
+      "size_bytes": 6239,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "brand_mark",
+      "bitmap_dimensions": {
+        "width": 316,
+        "height": 336
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/code.html",
+      "sha256": "328225f8a719c5a8724f693659083930025269dc5284b10f96509046d3e25c7f",
+      "size_bytes": 31812,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/code.html",
+      "sha256": "03587aba36c6564cd819acd5b7c011b8d3d118aa0252f474b95853ef409ae937",
+      "size_bytes": 33165,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/code.html",
+      "sha256": "252648206d8c1cf5ed192bb40f5e00949277568709f1340de11bc489870dcd9d",
+      "size_bytes": 44943,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/code.html",
+      "sha256": "f0074760d27b600bf0a09f950ca60f1260b148246091ffd6a084bb205203d935",
+      "size_bytes": 44129,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/code.html",
+      "sha256": "77d0f5231c800292b0aecc6da933dbbed3f28872d7d1757cf097e83eb5c280fc",
+      "size_bytes": 43272,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/code.html",
+      "sha256": "132d5db3b1a632f8fbf05f3636d13e66000b94dd4c72668319a72bb56fe7bb6c",
+      "size_bytes": 50952,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/code.html",
+      "sha256": "269e1594912dcc3609f987c26280f19e3d54834f05b1d7c4a0fb30b1e639bf8d",
+      "size_bytes": 34237,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/code.html",
+      "sha256": "6dd6ba312be78505e1fdc9be406c4d5f5e8ab0fc305a53beed17d514e68c4579",
+      "size_bytes": 31429,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/code.html",
+      "sha256": "6beeb8f9f056a901282ab8afce69d3f766741be66b1dd01c172e3dfebf8288e3",
+      "size_bytes": 37375,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/code.html",
+      "sha256": "3eecbd3cb36fc5a716f418ea855cedc6fbfc27bad7abd25716bb43852d9eaa83",
+      "size_bytes": 40456,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "assets/brand/apple-touch-icon-180.png",
+      "sha256": "9fefff9806016b59ba1f40a845402220391adfc7310813b2574b612d64149d22",
+      "size_bytes": 1545,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/brand-preview.png",
+      "sha256": "e9e43f84580b925d06dd62596d3089fa1293eb98848a778f647fc6b915c516bc",
+      "size_bytes": 19046,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/brand-preview.svg",
+      "sha256": "686e0987daef46f759b4afdd6bef7775fc86aa9e8fdd93f4f569b57aad33e74d",
+      "size_bytes": 1470,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/diy-cafe-space-lockup-1120.png",
+      "sha256": "2d0bddb959427396870ae9628a3459fa3cf843f97111cec34ed5fd3a1117781a",
+      "size_bytes": 11872,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/diy-cafe-space-lockup.svg",
+      "sha256": "a6325ec385c6c16fa9b4f7f088e7d0844c05f863be79519ff54812cf75bb9f59",
+      "size_bytes": 820,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/diy-cafe-space-mark-512.png",
+      "sha256": "c7f081bbcdb7a69e57b7d22b58e1ac39f3bfd2f9a18412adc00294245541f544",
+      "size_bytes": 5906,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/diy-cafe-space-mark.svg",
+      "sha256": "2114c51750ae9acdc0414a36a92b2e3ef10c8930bc050fb0a2f6c8447807b619",
+      "size_bytes": 562,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/favicon-32.png",
+      "sha256": "c1d35daa15a46e1f39bc51e8eacdb01ebd6b9b33db0608b58a0b9b3f61895097",
+      "size_bytes": 393,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/favicon-48.png",
+      "sha256": "85b4c6722fe3160c92b157da483840d280e3580daa3bbcaa66e66c5a45cbd505",
+      "size_bytes": 558,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/favicon.svg",
+      "sha256": "105094116123d7942d2d1f19b8b3e72ee941eb69a16346fac4c9359933bb794d",
+      "size_bytes": 549,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip",
+      "sha256": "a1e5ecc01ebe6d6e208dac40e79165b4c387799464019e44df5a29ead2996bca",
+      "size_bytes": 13146561,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_archive"
+    }
+  ],
+  "validation_evidence": {
+    "path": "docs/evidence/skill03-local-ui/final-validation.json",
+    "sha256": "ee4ea594c4cc94394d685a725d1f1f3da6834c379dfa69affd3daa7675bacdbe",
+    "size_bytes": 17197,
+    "status": "PASS",
+    "lifecycle_status": "CURRENT",
+    "artifact_type": "required_evidence"
+  },
+  "self_integrity_policy": "This manifest does not hash itself. Its complete byte SHA-256 is recorded in detached manifest-integrity.json. Control references do not create circular hashes.",
+  "stage_handoff_gate": {
+    "artifact_persisted": true,
+    "codex_local_validation": "PASS",
+    "user_visual_approval_received": true,
+    "approval_evidence": {
+      "text": "确认本地页面视觉正确，允许完成 Skill 03。",
+      "received_at": "2026-09-08T03:59:13.852Z",
+      "source": "Direct user message in the local implementation task"
+    },
+    "downstream_handoff_allowed": true
+  },
+  "required_approval_phrase": "确认本地页面视觉正确，允许完成 Skill 03。",
+  "cleanup_report_path": "docs/planning/skill03-cleanup-report-skill03-20260904-000001.json",
+  "lifecycle_registry_path": "docs/planning/artifact-lifecycle-registry-v1.json",
+  "integrity_findings": {
+    "classification": "NON_BLOCKING_PACKAGING_METADATA_DRIFT",
+    "blocking_findings": 0,
+    "original_expected_locks_preserved": true,
+    "evidence": {
+      "path": "docs/evidence/skill03-local-ui/skill01-packaging-integrity-audit.json",
+      "sha256": "06ae8fb3d9b7980255ed091c462f4bc43a790f834a01afa9189456bb980102e9",
+      "size_bytes": 8762,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    }
+  },
+  "additional_evidence": [
+    {
+      "path": ".superpowers/sdd/2026-09-04-diy-cafe-space-astro-implementation/task-7-screenshots/all-mobile-390.png",
+      "sha256": "ce372e4740f0d1b3fdf261709b17120aed014a88f971a9266ff5d7824559c183",
+      "size_bytes": 955266,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "test_side_effect_screenshot",
+      "route": "/all/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "full_page": true,
+      "captured_at": "2026-09-08T03:58:51.790Z",
+      "timestamp_policy": "Filesystem mtime of latest passing Playwright capture; not the historical Task 7 run date.",
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "reason": "Existing site.spec.ts readiness test refreshes this historical-path screenshot. It is current round-2 supplemental evidence, not the original Task 7 pixels."
+    }
+  ]
+}

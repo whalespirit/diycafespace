@@ -1,0 +1,83 @@
+---
+import { primaryNavigation, siteConfig } from '../config/site';
+import SearchDialog, { type SearchItem } from './SearchDialog.astro';
+
+interface Props {
+  searchItems: readonly SearchItem[];
+  activePath: string;
+}
+
+const { searchItems, activePath } = Astro.props;
+---
+
+<header class="site-header">
+  <div class="site-container site-header__inner">
+    <a class="site-brand" href="/" aria-label={`${siteConfig.name} home`}>
+      <img src="/assets/brand/diy-cafe-space-lockup.svg" alt={siteConfig.name} width="1120" height="232" />
+    </a>
+    <nav class="desktop-navigation" aria-label="Primary navigation">
+      <ul>
+        {primaryNavigation.map((item) => <li><a href={item.href} aria-current={item.href === activePath ? 'page' : undefined}>{item.label}</a></li>)}
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <SearchDialog items={searchItems} />
+      <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="mobile-drawer" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu" hidden data-mobile-drawer>
+  <div class="mobile-drawer__panel" data-menu-panel>
+    <div class="mobile-drawer__top">
+      <span>{siteConfig.name}</span>
+      <button class="icon-button" type="button" data-menu-close><span aria-hidden="true">×</span><span class="visually-hidden">Close menu</span></button>
+    </div>
+    <nav class="mobile-navigation" aria-label="Mobile navigation">
+      <ul>
+        {primaryNavigation.map((item) => <li><a href={item.href} aria-current={item.href === activePath ? 'page' : undefined}>{item.label}</a></li>)}
+      </ul>
+    </nav>
+  </div>
+</section>
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('[data-menu-toggle]');
+  const drawer = document.querySelector<HTMLElement>('[data-mobile-drawer]');
+  const panel = drawer?.querySelector<HTMLElement>('[data-menu-panel]');
+  const closeButton = drawer?.querySelector<HTMLButtonElement>('[data-menu-close]');
+  const drawerLinks = drawer?.querySelectorAll<HTMLAnchorElement>('a');
+
+  const close = () => {
+    if (!drawer || drawer.hidden) return;
+    drawer.hidden = true;
+    toggle?.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('menu-open');
+    toggle?.focus();
+  };
+  const open = () => {
+    if (!drawer) return;
+    drawer.hidden = false;
+    toggle?.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('menu-open');
+    drawerLinks?.[0]?.focus();
+  };
+  toggle?.addEventListener('click', () => drawer?.hidden ? open() : close());
+  closeButton?.addEventListener('click', close);
+  drawer?.addEventListener('click', (event) => {
+    if (event.target === drawer) close();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (!drawer || drawer.hidden) return;
+    if (event.key === 'Escape') close();
+    if (event.key !== 'Tab' || !panel) return;
+    const focusable = [...panel.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')];
+    const first = focusable[0];
+    const last = focusable.at(-1);
+    if (!first || !last) return;
+    if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+    if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+  });
+</script>

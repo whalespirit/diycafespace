@@ -1,0 +1,20 @@
+---
+import type { ArticleInput } from '../lib/validate';
+
+interface Props {
+  articles: readonly ArticleInput[];
+}
+
+const { articles } = Astro.props;
+---
+
+<ol class="ranked-list">
+  {articles.map((article, index) => (
+    <li>
+      <a href={`/articles/${article.slug}/`}>
+        <span class="ranked-list__number">{String(index + 1).padStart(2, '0')}</span>
+        <span>{article.title}</span>
+      </a>
+    </li>
+  ))}
+</ol>

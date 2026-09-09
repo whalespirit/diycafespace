@@ -1,0 +1,47 @@
+{
+  "schema_version": "v1",
+  "contract_version": "v1",
+  "run_id": "skill06-20260908-000001",
+  "skill_id": "06",
+  "site_id": "diy-cafe-space",
+  "generated_at": "2026-09-08T09:37:13.561Z",
+  "inventory_count": 10,
+  "state_counts": {
+    "CURRENT": 5,
+    "REQUIRED_HANDOFF": 3,
+    "TEMPORARY": 0,
+    "SUPERSEDED": 0,
+    "ARCHIVE_OPTIONAL": 0,
+    "DELETE_SAFE": 2
+  },
+  "cleanup_preview": [],
+  "archived_entries": [],
+  "deleted_entries": [
+    {
+      "relative_path": "docs/planning/admin-upload-evidence-skill06-20260908-000001.json",
+      "reason": "Failed pre-standard-toolkit upload attempt; replaced by successful immutable upload evidence.",
+      "size_bytes": 0
+    },
+    {
+      "relative_path": "docs/planning/admin-upload-evidence-skill06-20260908-000002.json",
+      "reason": "Failed pre-standard-toolkit upload attempt; replaced by successful immutable upload evidence.",
+      "size_bytes": 0
+    }
+  ],
+  "skipped_entries": [],
+  "manual_review_entries": [],
+  "mixed_directory_findings": [],
+  "reference_check_result": "PASS",
+  "git_protection_result": "NOT_APPLICABLE",
+  "registry_update": {
+    "path": "docs/planning/artifact-lifecycle-registry-v1.json",
+    "status": "PASS"
+  },
+  "handoff": {
+    "status": "PASS",
+    "paths": [
+      "docs/planning/orchestrator-handoff-06-skill06-20260908-000001.json"
+    ]
+  },
+  "final_cleanup_status": "PASS"
+}

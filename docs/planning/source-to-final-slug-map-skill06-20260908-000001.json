@@ -1,0 +1,167 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill05-20260908-000010",
+  "mappings": [
+    {
+      "source_article_slug": "best-coffee-setup-for-apartment-living",
+      "final_slug": "best-coffee-setup-for-apartment-living",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "best-espresso-machine-for-beginners",
+      "final_slug": "best-espresso-machine-for-beginners",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "best-milk-frother-under-50",
+      "final_slug": "best-milk-frother-under-50",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "budget-espresso-accessories-that-matter",
+      "final_slug": "budget-espresso-accessories-that-matter",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "compact-espresso-setup-for-beginners",
+      "final_slug": "compact-espresso-setup-for-beginners",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "espresso-setup-checklist-small-kitchens",
+      "final_slug": "espresso-setup-checklist-small-kitchens",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "we-tested-10-coffee-grinders",
+      "final_slug": "we-tested-10-coffee-grinders",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "coffee-journal",
+      "final_slug": "coffee-journal",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "coffee-table-styling",
+      "final_slug": "coffee-table-styling",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "hosting-coffee-friends",
+      "final_slug": "hosting-coffee-friends",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "morning-coffee-ritual",
+      "final_slug": "morning-coffee-ritual",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "strawberry-matcha-breakfast-cafe-tray",
+      "final_slug": "strawberry-matcha-breakfast-cafe-tray",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "weekend-cafe-ideas",
+      "final_slug": "weekend-cafe-ideas",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "brown-sugar-cold-foam-iced-latte",
+      "final_slug": "brown-sugar-cold-foam-iced-latte",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "cafe-drinks-under-2-dollars",
+      "final_slug": "cafe-drinks-under-2-dollars",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "cold-foam-matcha-latte",
+      "final_slug": "cold-foam-matcha-latte",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "easy-matcha-latte-without-expensive-equipment",
+      "final_slug": "easy-matcha-latte-without-expensive-equipment",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "salted-caramel-cold-foam-coffee",
+      "final_slug": "salted-caramel-cold-foam-coffee",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "stable-cold-foam-at-home",
+      "final_slug": "stable-cold-foam-at-home",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "starbucks-vanilla-sweet-cream-cold-foam-at-home",
+      "final_slug": "starbucks-vanilla-sweet-cream-cold-foam-at-home",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "strawberry-matcha-cloud-drink",
+      "final_slug": "strawberry-matcha-cloud-drink",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "strawberry-matcha-iced-coffee",
+      "final_slug": "strawberry-matcha-iced-coffee",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "strawberry-matcha-latte-at-home",
+      "final_slug": "strawberry-matcha-latte-at-home",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "coffee-bar-cart-ideas",
+      "final_slug": "coffee-bar-cart-ideas",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "coffee-bar-ideas-small-apartments",
+      "final_slug": "coffee-bar-ideas-small-apartments",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "coffee-station-under-200",
+      "final_slug": "coffee-station-under-200",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "hidden-coffee-station-ideas",
+      "final_slug": "hidden-coffee-station-ideas",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "how-to-style-an-espresso-setup",
+      "final_slug": "how-to-style-an-espresso-setup",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "ikea-coffee-bar-ideas",
+      "final_slug": "ikea-coffee-bar-ideas",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "minimalist-coffee-corner-setup",
+      "final_slug": "minimalist-coffee-corner-setup",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "small-coffee-bar-storage-ideas",
+      "final_slug": "small-coffee-bar-storage-ideas",
+      "resolution_reason": "same_source_unchanged"
+    },
+    {
+      "source_article_slug": "tiny-coffee-bar-ideas-for-renters",
+      "final_slug": "tiny-coffee-bar-ideas-for-renters",
+      "resolution_reason": "same_source_unchanged"
+    }
+  ]
+}

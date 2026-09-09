@@ -1,0 +1,35 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "archive_batch_id": "diy-cafe-space-20260904-000001",
+  "legal_source_mode": "standard_template_pack",
+  "source_pack": "legal-trust-source-templates-v2026-07-09",
+  "feature_assessment": {
+    "has_accounts": false,
+    "has_user_generated_content": false,
+    "has_comments": false,
+    "has_contact_form": true,
+    "has_email_subscription": false,
+    "has_payments": false,
+    "has_downloads": false,
+    "has_ads": false,
+    "has_affiliate_links": true,
+    "has_analytics": true,
+    "has_cookies_or_tracking": true,
+    "has_professional_advice_topic": true
+  },
+  "required_pages": [
+    {"page_key":"about","route":"/about/","title":"About DIY Cafe Space","footer_label":"About","source":"about-template.md","content_status":"adapted_complete","placeholder_count":0,"ready_for_frontend_rendering":true},
+    {"page_key":"privacy_policy","route":"/privacy-policy/","title":"Privacy Policy","footer_label":"Privacy Policy","source":"privacy-policy-template.md","content_status":"adapted_complete","placeholder_count":0,"ready_for_frontend_rendering":true},
+    {"page_key":"terms","route":"/terms/","title":"Terms of Use","footer_label":"Terms","source":"terms-of-use-template.md","content_status":"adapted_complete","placeholder_count":0,"ready_for_frontend_rendering":true},
+    {"page_key":"user_agreement","route":"/user-agreement/","title":"User Agreement","footer_label":"User Agreement","source":"user-agreement-template.md","content_status":"adapted_complete","placeholder_count":0,"ready_for_frontend_rendering":true}
+  ],
+  "additional_pages": [
+    {"page_key":"affiliate_disclosure","route":"/affiliate-disclosure/","title":"Affiliate Disclosure","footer_label":"Affiliate Disclosure","content_status":"adapted_complete","placeholder_count":0,"ready_for_frontend_rendering":true}
+  ],
+  "adaptation_rules_source": "legal-template-adaptation-rules.md",
+  "irrelevant_clauses_removed": true,
+  "placeholder_count": 0,
+  "feature_match": true,
+  "status": "PASS"
+}

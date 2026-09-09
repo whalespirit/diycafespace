@@ -1,0 +1,1852 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill03-20260904-000001",
+  "status": "PASS_SKILL03_LOCAL_UI_APPROVED",
+  "created_at": "2026-09-08T03:59:13.852Z",
+  "capture_timestamp_policy": "Actual UTC capture instant; historical run id is an identifier, not a capture date.",
+  "capture_readiness_policy": "Production build; network idle; document.fonts.ready; every image eager and decode(); scroll top; blur active element; two animation frames; animations disabled.",
+  "comparison_policy": "Home desktop practical 1440px: approved 113px PNG cannot establish a desktop viewport. Revised approved responsive HTML supplements geometry. Mobile required 390 CSS px; source bitmap pixel dimensions are not claimed as source CSS viewport.",
+  "capture_command": "node scripts/capture-skill03-evidence.mjs /",
+  "browser_fallback": "Playwright Chromium; Browser plugin not available",
+  "base_url": "http://127.0.0.1:4322",
+  "view_image_comparison": {
+    "completed": true,
+    "qa_pass_date": "2026-09-08",
+    "ledger": "docs/planning/skill03-fidelity-ledger-v1.md",
+    "scope": "Approved local UI including user-directed Home logo, Featured Stories, title, rule and Latest/Most Read alignment revisions."
+  },
+  "sources": [
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/screen.png",
+      "sha256": "f6342b32993bf0eeb05699b37a4e7f2bbcff7eaad65755ff380d6015471c4f65",
+      "size_bytes": 194467,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "homepage_desktop",
+      "bitmap_dimensions": {
+        "width": 113,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/screen.png",
+      "sha256": "3fb7bee7872c49aa1e22a6dab18c8a42adc6b17be219822f6220ae933f2a0237",
+      "size_bytes": 4841824,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "homepage_mobile",
+      "bitmap_dimensions": {
+        "width": 858,
+        "height": 13956
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+      "sha256": "12ed2f6607d9d3eef8300389d8081773bf7421e77c911688c72566dc9ec6013d",
+      "size_bytes": 704287,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "all_stories",
+      "bitmap_dimensions": {
+        "width": 590,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/screen.png",
+      "sha256": "974077cba8e9b7ed4050043acf379e92d5ebe04284a3776ce91f22c079446ef5",
+      "size_bytes": 615125,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "recipes_module",
+      "bitmap_dimensions": {
+        "width": 619,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/screen.png",
+      "sha256": "3d7fce365c0d17ef704930377c37fe83ab251324773eba92e4244c9467798b30",
+      "size_bytes": 537958,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "spaces_module",
+      "bitmap_dimensions": {
+        "width": 559,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/screen.png",
+      "sha256": "5b629c97fc4a779a612a48683fac3429f68dec5dbb66d1dbef0c85dc231923a2",
+      "size_bytes": 483075,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "equipment_module",
+      "bitmap_dimensions": {
+        "width": 547,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+      "sha256": "f7eaeb136e6254500c780fd4002df3bf252296494e0b1315e7d7a0ad451264db",
+      "size_bytes": 545317,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "lifestyle_module",
+      "bitmap_dimensions": {
+        "width": 610,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+      "sha256": "52ec71f95945a791ffc0394680b4e34032d752c7c8108f4712e1618f55ad926f",
+      "size_bytes": 520116,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "article",
+      "bitmap_dimensions": {
+        "width": 520,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+      "sha256": "45517d42ac1cbfc8cce255cf3340b24b7af17b49d06cd1b421a2ea6c55845b60",
+      "size_bytes": 443363,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "about",
+      "bitmap_dimensions": {
+        "width": 510,
+        "height": 1600
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+      "sha256": "6305a6bdfe5c2a5ae92d7eae4a903079e48622beacae274e105e8de3b21b5111",
+      "size_bytes": 3402164,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "legal_family",
+      "bitmap_dimensions": {
+        "width": 2816,
+        "height": 11061
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-002/icon/screen.png",
+      "sha256": "014a45520691e7258bbfd877fdc16aad4d2281a3961167059faf2b04daf36231",
+      "size_bytes": 6239,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_screenshot",
+      "page_type": "brand_mark",
+      "bitmap_dimensions": {
+        "width": 316,
+        "height": 336
+      },
+      "authority_source": "docs/planning/02-stitch-final-screenshot-manifest-v1.json"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/code.html",
+      "sha256": "328225f8a719c5a8724f693659083930025269dc5284b10f96509046d3e25c7f",
+      "size_bytes": 31812,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/code.html",
+      "sha256": "03587aba36c6564cd819acd5b7c011b8d3d118aa0252f474b95853ef409ae937",
+      "size_bytes": 33165,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/code.html",
+      "sha256": "252648206d8c1cf5ed192bb40f5e00949277568709f1340de11bc489870dcd9d",
+      "size_bytes": 44943,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/code.html",
+      "sha256": "f0074760d27b600bf0a09f950ca60f1260b148246091ffd6a084bb205203d935",
+      "size_bytes": 44129,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/code.html",
+      "sha256": "77d0f5231c800292b0aecc6da933dbbed3f28872d7d1757cf097e83eb5c280fc",
+      "size_bytes": 43272,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/code.html",
+      "sha256": "132d5db3b1a632f8fbf05f3636d13e66000b94dd4c72668319a72bb56fe7bb6c",
+      "size_bytes": 50952,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/code.html",
+      "sha256": "269e1594912dcc3609f987c26280f19e3d54834f05b1d7c4a0fb30b1e639bf8d",
+      "size_bytes": 34237,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/code.html",
+      "sha256": "6dd6ba312be78505e1fdc9be406c4d5f5e8ab0fc305a53beed17d514e68c4579",
+      "size_bytes": 31429,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/code.html",
+      "sha256": "6beeb8f9f056a901282ab8afce69d3f766741be66b1dd01c172e3dfebf8288e3",
+      "size_bytes": 37375,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/code.html",
+      "sha256": "3eecbd3cb36fc5a716f418ea855cedc6fbfc27bad7abd25716bb43852d9eaa83",
+      "size_bytes": 40456,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_html_css"
+    },
+    {
+      "path": "assets/brand/apple-touch-icon-180.png",
+      "sha256": "9fefff9806016b59ba1f40a845402220391adfc7310813b2574b612d64149d22",
+      "size_bytes": 1545,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/brand-preview.png",
+      "sha256": "e9e43f84580b925d06dd62596d3089fa1293eb98848a778f647fc6b915c516bc",
+      "size_bytes": 19046,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/brand-preview.svg",
+      "sha256": "686e0987daef46f759b4afdd6bef7775fc86aa9e8fdd93f4f569b57aad33e74d",
+      "size_bytes": 1470,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/diy-cafe-space-lockup-1120.png",
+      "sha256": "2d0bddb959427396870ae9628a3459fa3cf843f97111cec34ed5fd3a1117781a",
+      "size_bytes": 11872,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/diy-cafe-space-lockup.svg",
+      "sha256": "a6325ec385c6c16fa9b4f7f088e7d0844c05f863be79519ff54812cf75bb9f59",
+      "size_bytes": 820,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/diy-cafe-space-mark-512.png",
+      "sha256": "c7f081bbcdb7a69e57b7d22b58e1ac39f3bfd2f9a18412adc00294245541f544",
+      "size_bytes": 5906,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/diy-cafe-space-mark.svg",
+      "sha256": "2114c51750ae9acdc0414a36a92b2e3ef10c8930bc050fb0a2f6c8447807b619",
+      "size_bytes": 562,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/favicon-32.png",
+      "sha256": "c1d35daa15a46e1f39bc51e8eacdb01ebd6b9b33db0608b58a0b9b3f61895097",
+      "size_bytes": 393,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/favicon-48.png",
+      "sha256": "85b4c6722fe3160c92b157da483840d280e3580daa3bbcaa66e66c5a45cbd505",
+      "size_bytes": 558,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "assets/brand/favicon.svg",
+      "sha256": "105094116123d7942d2d1f19b8b3e72ee941eb69a16346fac4c9359933bb794d",
+      "size_bytes": 549,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_brand_asset"
+    },
+    {
+      "path": "visual-sources/stitch/diy-cafe-space-approved-visual-source-skill02-20260904-000001.zip",
+      "sha256": "a1e5ecc01ebe6d6e208dac40e79165b4c387799464019e44df5a29ead2996bca",
+      "size_bytes": 13146561,
+      "status": "PASS",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "artifact_type": "approved_archive"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "home-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/home-desktop-viewport.png",
+      "sha256": "93a0eaa725a7a94f0d0c50053d6dbab2e642b3b3d1a002a5f690b5b1b522fd6e",
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "homepage_desktop",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/screen.png",
+        "sha256": "F6342B32993BF0EEB05699B37A4E7F2BBCFF7EAAD65755FF380D6015471C4F65"
+      },
+      "captured_at": "2026-09-08T03:41:31.186Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "DIY Cafe Space",
+        "h1": "Better Coffee for the Space You Have.",
+        "image_count": 10,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "DIY Cafe Space",
+          "Better Coffee for the Space You Have.",
+          "Practical editorial guidance for better home coffee in limited apartment space."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "home-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/home-desktop-full.png",
+      "sha256": "c0f75534f86e2049804f492b497b90eebd798080d0b134c0a86ca9c8293bf749",
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "homepage_desktop",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/home-desktop/screen.png",
+        "sha256": "F6342B32993BF0EEB05699B37A4E7F2BBCFF7EAAD65755FF380D6015471C4F65"
+      },
+      "captured_at": "2026-09-08T03:41:32.106Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "DIY Cafe Space",
+        "h1": "Better Coffee for the Space You Have.",
+        "image_count": 10,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "DIY Cafe Space",
+          "Better Coffee for the Space You Have.",
+          "Practical editorial guidance for better home coffee in limited apartment space."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "home-mobile-390-viewport",
+      "path": "docs/evidence/skill03-local-ui/home-mobile-390-viewport.png",
+      "sha256": "74ad5026c2a825c1d46dfd6da6929860a8e02a19b3f13ca0a6b5fd2a171a244c",
+      "route": "/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "homepage_mobile",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/screen.png",
+        "sha256": "3FB7BEE7872C49AA1E22A6DAB18C8A42ADC6B17BE219822F6220AE933F2A0237"
+      },
+      "captured_at": "2026-09-08T03:41:33.154Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "DIY Cafe Space",
+        "h1": "Better Coffee for the Space You Have.",
+        "image_count": 10,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "DIY Cafe Space",
+          "Better Coffee for the Space You Have.",
+          "Practical editorial guidance for better home coffee in limited apartment space.",
+          "Featured Stories"
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "home-mobile-390-full",
+      "path": "docs/evidence/skill03-local-ui/home-mobile-390-full.png",
+      "sha256": "95c3a176787ce1e3e941d98acd874a95cef0021771dc4e68cab0e21b96519a13",
+      "route": "/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "homepage_mobile",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-002/home-mobile/screen.png",
+        "sha256": "3FB7BEE7872C49AA1E22A6DAB18C8A42ADC6B17BE219822F6220AE933F2A0237"
+      },
+      "captured_at": "2026-09-08T03:41:33.482Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "DIY Cafe Space",
+        "h1": "Better Coffee for the Space You Have.",
+        "image_count": 10,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "DIY Cafe Space",
+          "Better Coffee for the Space You Have.",
+          "Practical editorial guidance for better home coffee in limited apartment space.",
+          "Featured Stories"
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "all-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/all-desktop-viewport.png",
+      "sha256": "dd1e467a1af9eba388b8b965df3b0151d9baf2e3338dda8f6f6fbc979a38dc5f",
+      "route": "/all/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "captured_at": "2026-09-07T11:15:33.279Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "All Stories | DIY Cafe Space",
+        "h1": "All Stories",
+        "image_count": 9,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Archive",
+          "All Stories",
+          "lifestyle",
+          "A useful morning coffee ritual should fit the morning you actually have.",
+          "lifestyle",
+          "A useful coffee journal records enough information to repeat a good cup or diagnose a disappointing one."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "all-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/all-desktop-full.png",
+      "sha256": "adf70f3e55a13967678f4a1d33819e8879331fe904835e7d2f6eae372226706e",
+      "route": "/all/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "captured_at": "2026-09-07T11:15:33.935Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "All Stories | DIY Cafe Space",
+        "h1": "All Stories",
+        "image_count": 9,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Archive",
+          "All Stories",
+          "lifestyle",
+          "A useful morning coffee ritual should fit the morning you actually have.",
+          "lifestyle",
+          "A useful coffee journal records enough information to repeat a good cup or diagnose a disappointing one."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "recipes-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/recipes-desktop-viewport.png",
+      "sha256": "d60b63b5266b90e310af47fee29ba1d1a24165afeae9f9f358acfd3bcb89c0be",
+      "route": "/recipes/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "recipes_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/screen.png",
+        "sha256": "974077CBA8E9B7ED4050043ACF379E92D5EBE04284A3776CE91F22C079446EF5"
+      },
+      "captured_at": "2026-09-07T10:43:48.350Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Recipes | DIY Cafe Space",
+        "h1": "Recipes",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "01",
+          "Recipes",
+          "Recipes",
+          "recipes",
+          "Make a smooth matcha latte without a bamboo whisk, temperature-control kettle, or countertop frother."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "recipes-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/recipes-desktop-full.png",
+      "sha256": "d6e7ee155860758cbf6a04cd67476aac02bacdf239227f07a5b532723ff2a7ef",
+      "route": "/recipes/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "recipes_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/recipes-desktop/screen.png",
+        "sha256": "974077CBA8E9B7ED4050043ACF379E92D5EBE04284A3776CE91F22C079446EF5"
+      },
+      "captured_at": "2026-09-07T10:43:48.633Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Recipes | DIY Cafe Space",
+        "h1": "Recipes",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "01",
+          "Recipes",
+          "Recipes",
+          "recipes",
+          "Make a smooth matcha latte without a bamboo whisk, temperature-control kettle, or countertop frother."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "spaces-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/spaces-desktop-viewport.png",
+      "sha256": "b32e3dc123dead2488b2e236a5bd143b505cb7667f830410196d26803faaa125",
+      "route": "/spaces/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "spaces_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/screen.png",
+        "sha256": "3D7FCE365C0D17EF704930377C37FE83AB251324773EBA92E4244C9467798B30"
+      },
+      "captured_at": "2026-09-07T10:43:49.584Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Spaces | DIY Cafe Space",
+        "h1": "Spaces",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "02",
+          "Spaces",
+          "Spaces",
+          "spaces",
+          "The most useful small coffee bar storage follows frequency, not appearance, across daily, refill, and cleaning zones."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "spaces-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/spaces-desktop-full.png",
+      "sha256": "09ae5fe317937beafa138cc8beca2e9b3c14d61ac8ac55da6d875edd3184a839",
+      "route": "/spaces/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "spaces_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/spaces-desktop/screen.png",
+        "sha256": "3D7FCE365C0D17EF704930377C37FE83AB251324773EBA92E4244C9467798B30"
+      },
+      "captured_at": "2026-09-07T10:43:49.873Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Spaces | DIY Cafe Space",
+        "h1": "Spaces",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "02",
+          "Spaces",
+          "Spaces",
+          "spaces",
+          "The most useful small coffee bar storage follows frequency, not appearance, across daily, refill, and cleaning zones."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "equipment-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/equipment-desktop-viewport.png",
+      "sha256": "ff8145d917805084dd59c00b2a9b0fc8718425137985e191f2e582aca9f71def",
+      "route": "/equipment/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "equipment_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/screen.png",
+        "sha256": "5B629C97FC4A779A612A48683FAC3429F68DEC5DBB66D1DBEF0C85DC231923A2"
+      },
+      "captured_at": "2026-09-07T10:43:50.732Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Equipment | DIY Cafe Space",
+        "h1": "Equipment",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "03",
+          "Equipment",
+          "Equipment",
+          "equipment",
+          "Use this checklist before buying or installing an espresso setup in a small kitchen."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "equipment-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/equipment-desktop-full.png",
+      "sha256": "13a21350cf9ce409d33e8b702183c1498b955c8d14b84d3ba9d4094b799ac3f4",
+      "route": "/equipment/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "equipment_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/equipment-desktop/screen.png",
+        "sha256": "5B629C97FC4A779A612A48683FAC3429F68DEC5DBB66D1DBEF0C85DC231923A2"
+      },
+      "captured_at": "2026-09-07T10:43:50.986Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Equipment | DIY Cafe Space",
+        "h1": "Equipment",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "03",
+          "Equipment",
+          "Equipment",
+          "equipment",
+          "Use this checklist before buying or installing an espresso setup in a small kitchen."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "lifestyle-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/lifestyle-desktop-viewport.png",
+      "sha256": "8359b64bdb95e45022921556660ff95c8e04661cac67e2be0bbeb6b7175368a3",
+      "route": "/lifestyle/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "lifestyle_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+        "sha256": "F7EAEB136E6254500C780FD4002DF3BF252296494E0B1315E7D7A0AD451264DB"
+      },
+      "captured_at": "2026-09-07T10:43:51.956Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Lifestyle | DIY Cafe Space",
+        "h1": "Lifestyle",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "04",
+          "Lifestyle",
+          "Lifestyle",
+          "lifestyle",
+          "A useful morning coffee ritual should fit the morning you actually have."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "lifestyle-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/lifestyle-desktop-full.png",
+      "sha256": "323e723ce295b8ee469e9b7d89f1c49af9a672b20bc5d4569b79114ee0151982",
+      "route": "/lifestyle/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "lifestyle_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+        "sha256": "F7EAEB136E6254500C780FD4002DF3BF252296494E0B1315E7D7A0AD451264DB"
+      },
+      "captured_at": "2026-09-07T10:43:52.241Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Lifestyle | DIY Cafe Space",
+        "h1": "Lifestyle",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "04",
+          "Lifestyle",
+          "Lifestyle",
+          "lifestyle",
+          "A useful morning coffee ritual should fit the morning you actually have."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "article-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/article-desktop-viewport.png",
+      "sha256": "f83efc105f265d2a73acf5583d05226ad7466b51d9748c8e5fa0d64b670ac4ea",
+      "route": "/articles/easy-matcha-latte-without-expensive-equipment/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "article",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+        "sha256": "52EC71F95945A791FFC0394680B4E34032D752C7C8108F4712E1618F55AD926F"
+      },
+      "captured_at": "2026-09-07T10:43:53.211Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Easy Matcha Latte Recipe Without Expensive Equipment",
+        "h1": "Easy Matcha Latte Recipe Without Expensive Equipment",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Recipes",
+          "Easy Matcha Latte Recipe Without Expensive Equipment",
+          "Make a smooth matcha latte without a bamboo whisk, temperature-control kettle, or countertop frother.",
+          "Published August 4, 2026"
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "article-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/article-desktop-full.png",
+      "sha256": "251e6139bc0d69eb43ab417dfbd546889901795842357a1698d4eda9837b9a09",
+      "route": "/articles/easy-matcha-latte-without-expensive-equipment/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "article",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+        "sha256": "52EC71F95945A791FFC0394680B4E34032D752C7C8108F4712E1618F55AD926F"
+      },
+      "captured_at": "2026-09-07T10:43:53.878Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Easy Matcha Latte Recipe Without Expensive Equipment",
+        "h1": "Easy Matcha Latte Recipe Without Expensive Equipment",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Recipes",
+          "Easy Matcha Latte Recipe Without Expensive Equipment",
+          "Make a smooth matcha latte without a bamboo whisk, temperature-control kettle, or countertop frother.",
+          "Published August 4, 2026"
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "about-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/about-desktop-viewport.png",
+      "sha256": "78fa7f0347ba7dfb9c0014a29d428af46f92b81947d6e733365d3fdb21e209b9",
+      "route": "/about/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "captured_at": "2026-09-07T10:43:54.849Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "About DIY Cafe Space | Small-Space Home Coffee",
+        "h1": "About DIY Cafe Space",
+        "image_count": 2,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "About",
+          "About DIY Cafe Space",
+          "DIY Cafe Space is an independent guide for apartment residents and renters who want a better home coffee experience without giving up an entire kitchen counter or overspending."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "about-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/about-desktop-full.png",
+      "sha256": "a86324934a0855f2715e73551eacba4d334e16b9120a4317d2bb172ccf60476f",
+      "route": "/about/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "captured_at": "2026-09-07T10:43:55.256Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "About DIY Cafe Space | Small-Space Home Coffee",
+        "h1": "About DIY Cafe Space",
+        "image_count": 2,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "About",
+          "About DIY Cafe Space",
+          "DIY Cafe Space is an independent guide for apartment residents and renters who want a better home coffee experience without giving up an entire kitchen counter or overspending."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "contact-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/contact-desktop-viewport.png",
+      "sha256": "9cf0681c5c57cc244166af9cfc162e7a259db507617a166240f1deb9176437d4",
+      "route": "/contact/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "captured_at": "2026-09-07T10:43:55.968Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Contact DIY Cafe Space",
+        "h1": "Contact DIY Cafe Space",
+        "image_count": 1,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Contact",
+          "Contact DIY Cafe Space",
+          "Official contact information will be published when contact channels are enabled for this site.",
+          "01",
+          "Before sending information",
+          "DIY Cafe Space does not currently offer user accounts, comments, payments, or email subscriptions. Do not send passwords, payment-card information, government identifiers, medical records, or other sensitive personal information."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "contact-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/contact-desktop-full.png",
+      "sha256": "d8676e69c9af651060fc0f22384d676c577129adb00646a3e8bcdb017b27e94d",
+      "route": "/contact/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "captured_at": "2026-09-07T10:43:56.062Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Contact DIY Cafe Space",
+        "h1": "Contact DIY Cafe Space",
+        "image_count": 1,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Contact",
+          "Contact DIY Cafe Space",
+          "Official contact information will be published when contact channels are enabled for this site.",
+          "01",
+          "Before sending information",
+          "DIY Cafe Space does not currently offer user accounts, comments, payments, or email subscriptions. Do not send passwords, payment-card information, government identifiers, medical records, or other sensitive personal information."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "legal-desktop-viewport",
+      "path": "docs/evidence/skill03-local-ui/legal-desktop-viewport.png",
+      "sha256": "7bcc3b9511b506f756a1b4174a7357386a9bada998f350e519ba5cc25e3fa49d",
+      "route": "/privacy-policy/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "legal_family",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+        "sha256": "6305A6BDFE5C2A5AE92D7EAE4A903079E48622BEACAE274E105E8DE3B21B5111"
+      },
+      "captured_at": "2026-09-07T10:43:56.790Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Privacy Policy | DIY Cafe Space",
+        "h1": "Privacy Policy",
+        "image_count": 1,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Documentation",
+          "Privacy Policy",
+          "DIY Cafe Space respects reader privacy. This policy describes information that may be processed when people visit or use the site. The site does not currently offer user accounts, comments, payments, downloads, or email subscriptions.",
+          "Index of clauses",
+          "Introduction",
+          "DIY Cafe Space respects reader privacy. This policy describes information that may be processed when people visit or use the site. The site does not currently offer user accounts, comments, payments, downloads, or email subscriptions.",
+          "Information We May Collect",
+          "Hosting, security, and analytics services may process basic technical information such as browser and device type, pages viewed, referring page, approximate location derived from an IP address, timestamps, and diagnostic events. If a contact form is enabled, we may receive the name, contact details, and message a reader voluntarily submits."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "legal-desktop-full",
+      "path": "docs/evidence/skill03-local-ui/legal-desktop-full.png",
+      "sha256": "95a1cfc75947e4c3d8c0be038ab0a65ad6ffb8aa75ff75bafd258fb10dea07a5",
+      "route": "/privacy-policy/",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "legal_family",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+        "sha256": "6305A6BDFE5C2A5AE92D7EAE4A903079E48622BEACAE274E105E8DE3B21B5111"
+      },
+      "captured_at": "2026-09-07T10:43:57.133Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Privacy Policy | DIY Cafe Space",
+        "h1": "Privacy Policy",
+        "image_count": 1,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Documentation",
+          "Privacy Policy",
+          "DIY Cafe Space respects reader privacy. This policy describes information that may be processed when people visit or use the site. The site does not currently offer user accounts, comments, payments, downloads, or email subscriptions.",
+          "Index of clauses",
+          "Introduction",
+          "DIY Cafe Space respects reader privacy. This policy describes information that may be processed when people visit or use the site. The site does not currently offer user accounts, comments, payments, downloads, or email subscriptions.",
+          "Information We May Collect",
+          "Hosting, security, and analytics services may process basic technical information such as browser and device type, pages viewed, referring page, approximate location derived from an IP address, timestamps, and diagnostic events. If a contact form is enabled, we may receive the name, contact details, and message a reader voluntarily submits."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "all-mobile-390-viewport",
+      "path": "docs/evidence/skill03-local-ui/all-mobile-390-viewport.png",
+      "sha256": "d53f778f20cbca37259b72027ade2db95d44647df009b4435e3f575aeb12f7b8",
+      "route": "/all/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "captured_at": "2026-09-07T11:15:34.892Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "All Stories | DIY Cafe Space",
+        "h1": "All Stories",
+        "image_count": 9,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Archive",
+          "All Stories",
+          "lifestyle",
+          "A useful morning coffee ritual should fit the morning you actually have."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "all-mobile-390-full",
+      "path": "docs/evidence/skill03-local-ui/all-mobile-390-full.png",
+      "sha256": "18a239af012a310fa5264e16326d6b5c17c0f4bba02480cf39ebda69fc15a16b",
+      "route": "/all/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "captured_at": "2026-09-07T11:15:35.317Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "All Stories | DIY Cafe Space",
+        "h1": "All Stories",
+        "image_count": 9,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Archive",
+          "All Stories",
+          "lifestyle",
+          "A useful morning coffee ritual should fit the morning you actually have."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "lifestyle-mobile-390-viewport",
+      "path": "docs/evidence/skill03-local-ui/lifestyle-mobile-390-viewport.png",
+      "sha256": "4c8f8e35b7bd514857610944898e40b1e77ba9061d426cc2d5f2af91e157c433",
+      "route": "/lifestyle/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "lifestyle_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+        "sha256": "F7EAEB136E6254500C780FD4002DF3BF252296494E0B1315E7D7A0AD451264DB"
+      },
+      "captured_at": "2026-09-07T10:43:59.204Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Lifestyle | DIY Cafe Space",
+        "h1": "Lifestyle",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "04",
+          "Lifestyle",
+          "Lifestyle",
+          "lifestyle",
+          "A useful morning coffee ritual should fit the morning you actually have."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "lifestyle-mobile-390-full",
+      "path": "docs/evidence/skill03-local-ui/lifestyle-mobile-390-full.png",
+      "sha256": "cafa653c8050a5853d8067327e701ace7682867b8684ccde9df62999e906a8d4",
+      "route": "/lifestyle/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "lifestyle_module",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/lifestyle-desktop/screen.png",
+        "sha256": "F7EAEB136E6254500C780FD4002DF3BF252296494E0B1315E7D7A0AD451264DB"
+      },
+      "captured_at": "2026-09-07T10:43:59.335Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Lifestyle | DIY Cafe Space",
+        "h1": "Lifestyle",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "04",
+          "Lifestyle",
+          "Lifestyle",
+          "lifestyle",
+          "A useful morning coffee ritual should fit the morning you actually have."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "article-mobile-390-viewport",
+      "path": "docs/evidence/skill03-local-ui/article-mobile-390-viewport.png",
+      "sha256": "f9f37c0bcc8fbe82a24b398a85025fb323cf6e1781de03b99ddb775cb6b7eb60",
+      "route": "/articles/easy-matcha-latte-without-expensive-equipment/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "article",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+        "sha256": "52EC71F95945A791FFC0394680B4E34032D752C7C8108F4712E1618F55AD926F"
+      },
+      "captured_at": "2026-09-07T10:44:00.102Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Easy Matcha Latte Recipe Without Expensive Equipment",
+        "h1": "Easy Matcha Latte Recipe Without Expensive Equipment",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Recipes",
+          "Easy Matcha Latte Recipe Without Expensive Equipment",
+          "Make a smooth matcha latte without a bamboo whisk, temperature-control kettle, or countertop frother.",
+          "Published August 4, 2026",
+          "Field notes"
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "article-mobile-390-full",
+      "path": "docs/evidence/skill03-local-ui/article-mobile-390-full.png",
+      "sha256": "f8154686837cc1e7aaeba932cfa37419a9036ed94af88ec2eab013458c9b5258",
+      "route": "/articles/easy-matcha-latte-without-expensive-equipment/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "article",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/article-desktop/screen.png",
+        "sha256": "52EC71F95945A791FFC0394680B4E34032D752C7C8108F4712E1618F55AD926F"
+      },
+      "captured_at": "2026-09-07T10:44:00.294Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Easy Matcha Latte Recipe Without Expensive Equipment",
+        "h1": "Easy Matcha Latte Recipe Without Expensive Equipment",
+        "image_count": 3,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Recipes",
+          "Easy Matcha Latte Recipe Without Expensive Equipment",
+          "Make a smooth matcha latte without a bamboo whisk, temperature-control kettle, or countertop frother.",
+          "Published August 4, 2026",
+          "Field notes"
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "about-mobile-390-viewport",
+      "path": "docs/evidence/skill03-local-ui/about-mobile-390-viewport.png",
+      "sha256": "62722e5a845cce3202c0676cee16cde3ac445b82bb2510c344e635b4f618ca97",
+      "route": "/about/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "captured_at": "2026-09-07T10:44:00.993Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "About DIY Cafe Space | Small-Space Home Coffee",
+        "h1": "About DIY Cafe Space",
+        "image_count": 2,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "About",
+          "About DIY Cafe Space",
+          "DIY Cafe Space is an independent guide for apartment residents and renters who want a better home coffee experience without giving up an entire kitchen counter or overspending.",
+          "01",
+          "What we cover",
+          "Recipes explains approachable café-style drinks. Spaces covers compact coffee bars and renter-friendly storage. Equipment helps readers evaluate right-sized tools. Lifestyle explores routines, hosting, and the everyday pleasure of making coffee at home."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "about-mobile-390-full",
+      "path": "docs/evidence/skill03-local-ui/about-mobile-390-full.png",
+      "sha256": "f0de4c5e606e50ccca75b9c2c6a3530894acec7fd2a8d2eed8c1f013e4e6e346",
+      "route": "/about/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "captured_at": "2026-09-07T10:44:01.113Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "About DIY Cafe Space | Small-Space Home Coffee",
+        "h1": "About DIY Cafe Space",
+        "image_count": 2,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "About",
+          "About DIY Cafe Space",
+          "DIY Cafe Space is an independent guide for apartment residents and renters who want a better home coffee experience without giving up an entire kitchen counter or overspending.",
+          "01",
+          "What we cover",
+          "Recipes explains approachable café-style drinks. Spaces covers compact coffee bars and renter-friendly storage. Equipment helps readers evaluate right-sized tools. Lifestyle explores routines, hosting, and the everyday pleasure of making coffee at home."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "contact-mobile-390-viewport",
+      "path": "docs/evidence/skill03-local-ui/contact-mobile-390-viewport.png",
+      "sha256": "ea30a23f30d73b275755e1a4d798f3a08078b911900db521eaf78da25be1e8ad",
+      "route": "/contact/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "captured_at": "2026-09-07T10:44:01.785Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Contact DIY Cafe Space",
+        "h1": "Contact DIY Cafe Space",
+        "image_count": 1,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Contact",
+          "Contact DIY Cafe Space",
+          "Official contact information will be published when contact channels are enabled for this site.",
+          "01",
+          "Before sending information",
+          "DIY Cafe Space does not currently offer user accounts, comments, payments, or email subscriptions. Do not send passwords, payment-card information, government identifiers, medical records, or other sensitive personal information."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "contact-mobile-390-full",
+      "path": "docs/evidence/skill03-local-ui/contact-mobile-390-full.png",
+      "sha256": "3395d56e135a44c2ab0cbe02d3aa90c6f940bf2a50d09a39281742023720b36b",
+      "route": "/contact/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "about",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/about-desktop/screen.png",
+        "sha256": "45517D42AC1CBFC8CCE255CF3340B24B7AF17B49D06CD1B421A2EA6C55845B60"
+      },
+      "captured_at": "2026-09-07T10:44:01.861Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Contact DIY Cafe Space",
+        "h1": "Contact DIY Cafe Space",
+        "image_count": 1,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Contact",
+          "Contact DIY Cafe Space",
+          "Official contact information will be published when contact channels are enabled for this site.",
+          "01",
+          "Before sending information",
+          "DIY Cafe Space does not currently offer user accounts, comments, payments, or email subscriptions. Do not send passwords, payment-card information, government identifiers, medical records, or other sensitive personal information."
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "legal-mobile-390-viewport",
+      "path": "docs/evidence/skill03-local-ui/legal-mobile-390-viewport.png",
+      "sha256": "37c8ea193e998ac64c94bdcd2f61c9f2011d8b9f405f888500555903627e7013",
+      "route": "/privacy-policy/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": false,
+      "authority_source": {
+        "page_type": "legal_family",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+        "sha256": "6305A6BDFE5C2A5AE92D7EAE4A903079E48622BEACAE274E105E8DE3B21B5111"
+      },
+      "captured_at": "2026-09-07T10:44:02.536Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Privacy Policy | DIY Cafe Space",
+        "h1": "Privacy Policy",
+        "image_count": 1,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Documentation",
+          "Privacy Policy",
+          "DIY Cafe Space respects reader privacy. This policy describes information that may be processed when people visit or use the site. The site does not currently offer user accounts, comments, payments, downloads, or email subscriptions.",
+          "Index of clauses"
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    },
+    {
+      "id": "legal-mobile-390-full",
+      "path": "docs/evidence/skill03-local-ui/legal-mobile-390-full.png",
+      "sha256": "95ddba7b4e91d48dbdc5ce3b35700e9af1258e50455c68ca010cbb4f2558db83",
+      "route": "/privacy-policy/",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "authority_source": {
+        "page_type": "legal_family",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/legal-desktop/screen.png",
+        "sha256": "6305A6BDFE5C2A5AE92D7EAE4A903079E48622BEACAE274E105E8DE3B21B5111"
+      },
+      "captured_at": "2026-09-07T10:44:02.708Z",
+      "lifecycle_status": "CURRENT",
+      "diagnostics": {
+        "title": "Privacy Policy | DIY Cafe Space",
+        "h1": "Privacy Policy",
+        "image_count": 1,
+        "broken_images": 0,
+        "overflow": false,
+        "overlay_count": 0,
+        "visible_copy": [
+          "Documentation",
+          "Privacy Policy",
+          "DIY Cafe Space respects reader privacy. This policy describes information that may be processed when people visit or use the site. The site does not currently offer user accounts, comments, payments, downloads, or email subscriptions.",
+          "Index of clauses"
+        ],
+        "tokens": {
+          "paper": "#D7D8D2",
+          "coffee-ink": "#211D1A",
+          "mineral-blue": "#356A82",
+          "forest-green": "#234438",
+          "acid-chartreuse": "#C7D63B"
+        },
+        "console_errors": [],
+        "remote_requests": []
+      }
+    }
+  ],
+  "additional_evidence": [
+    {
+      "path": ".superpowers/sdd/2026-09-04-diy-cafe-space-astro-implementation/task-7-screenshots/all-mobile-390.png",
+      "sha256": "ce372e4740f0d1b3fdf261709b17120aed014a88f971a9266ff5d7824559c183",
+      "size_bytes": 955266,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "test_side_effect_screenshot",
+      "route": "/all/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "full_page": true,
+      "captured_at": "2026-09-08T03:58:51.790Z",
+      "timestamp_policy": "Filesystem mtime of latest passing Playwright capture; not the historical Task 7 run date.",
+      "authority_source": {
+        "page_type": "all_stories",
+        "path": "visual-sources/stitch/approved-visual-source/candidate-001/all-desktop/screen.png",
+        "sha256": "12ED2F6607D9D3EEF8300389D8081773BF7421E77C911688C72566DC9EC6013D"
+      },
+      "reason": "Existing site.spec.ts readiness test refreshes this historical-path screenshot. It is current round-2 supplemental evidence, not the original Task 7 pixels."
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/capture-records.json",
+      "sha256": "367a442917d384e71ccf8e499ed422ef4943c5464d348aef086b2efef4adf230",
+      "size_bytes": 53722,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    },
+    {
+      "path": "docs/evidence/skill03-local-ui/final-validation.json",
+      "sha256": "ee4ea594c4cc94394d685a725d1f1f3da6834c379dfa69affd3daa7675bacdbe",
+      "size_bytes": 17197,
+      "status": "PASS",
+      "lifecycle_status": "CURRENT",
+      "artifact_type": "required_evidence"
+    }
+  ],
+  "user_visual_approval_received": true,
+  "approval_evidence": {
+    "text": "确认本地页面视觉正确，允许完成 Skill 03。",
+    "received_at": "2026-09-08T03:59:13.852Z",
+    "source": "Direct user message in the local implementation task"
+  },
+  "downstream_handoff_allowed": true
+}

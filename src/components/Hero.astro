@@ -1,0 +1,24 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  ctaLabel: string;
+  ctaHref: string;
+}
+
+const { title, description, ctaLabel, ctaHref } = Astro.props;
+---
+
+<section class="home-hero" data-home-section="hero">
+  <div class="site-container home-hero__frame">
+    <div class="home-hero__image-wrap">
+      <img src="/assets/site/home-hero-v1.png" alt="Apartment coffee station" width="1600" height="1000" />
+    </div>
+    <div class="home-hero__copy">
+      <p class="home-hero__eyebrow">{title}</p>
+      <h1><span>Better Coffee for the</span>{' '}<span>Space You Have.</span></h1>
+      <p>{description}</p>
+      <a class="home-hero__cta" href={ctaHref}>{ctaLabel}<span aria-hidden="true"> →</span></a>
+    </div>
+  </div>
+</section>

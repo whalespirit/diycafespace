@@ -1,0 +1,34 @@
+[
+  {
+    "key": "recipes",
+    "slug": "recipes",
+    "section": "all",
+    "title": "Recipes",
+    "name": "Recipes",
+    "description": "Practical home coffee recipes for apartment kitchens."
+  },
+  {
+    "key": "spaces",
+    "slug": "spaces",
+    "section": "all",
+    "title": "Spaces",
+    "name": "Spaces",
+    "description": "Compact, renter-friendly coffee spaces and storage."
+  },
+  {
+    "key": "equipment",
+    "slug": "equipment",
+    "section": "all",
+    "title": "Equipment",
+    "name": "Equipment",
+    "description": "Right-sized coffee tools for limited space and budget."
+  },
+  {
+    "key": "lifestyle",
+    "slug": "lifestyle",
+    "section": "all",
+    "title": "Lifestyle",
+    "name": "Lifestyle",
+    "description": "Thoughtful coffee routines for everyday apartment life."
+  }
+]

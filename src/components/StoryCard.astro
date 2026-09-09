@@ -1,0 +1,23 @@
+---
+import type { ArticleInput } from '../lib/validate';
+
+interface Props {
+  article: ArticleInput;
+  variant?: 'featured' | 'secondary';
+}
+
+const { article, variant = 'secondary' } = Astro.props;
+const imageSource = `/${article.featuredImage}`;
+---
+
+<article class:list={['story-card', `story-card--${variant}`]}>
+  <a class="story-card__image" href={`/articles/${article.slug}/`} aria-label={`Read ${article.title}`}>
+    <img src={imageSource} alt={article.title} width="1200" height="750" loading={variant === 'featured' ? 'eager' : 'lazy'} />
+  </a>
+  <div class="story-card__content">
+    <p class="story-card__meta">{article.module}</p>
+    <h3><a href={`/articles/${article.slug}/`}>{article.title}</a></h3>
+    <p class="story-card__excerpt">{article.excerpt}</p>
+    <a class="story-card__link" href={`/articles/${article.slug}/`}>Read story <span aria-hidden="true">→</span></a>
+  </div>
+</article>

@@ -1,0 +1,18 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import { legalNavigation, siteConfig } from '../config/site';
+import { parseLegalInline } from '../lib/legal-inline';
+interface Props { document: string; }
+const { document } = Astro.props;
+const [first, ...lines] = document.trim().split(/\r?\n/);
+const title = first.replace(/^#\s+/, '');
+const sections: Array<{ heading?: string; paragraphs: string[] }> = [];
+let current = { paragraphs: [] as string[] } as { heading?: string; paragraphs: string[] }; let paragraph: string[] = [];
+const flushParagraph = () => { if (paragraph.length) current.paragraphs.push(paragraph.join(' ')); paragraph = []; };
+const flushSection = () => { flushParagraph(); if (current.heading || current.paragraphs.length) sections.push(current); };
+for (const line of lines) { if (line.startsWith('## ')) { flushSection(); current = { heading: line.slice(3), paragraphs: [] }; } else if (line.trim()) paragraph.push(line.trim()); else flushParagraph(); }
+flushSection();
+---
+<BaseLayout title={`${title} | ${siteConfig.name}`}>
+ <section class="legal-layout legal-layout--folio" data-legal-document><div class="site-container legal-layout__container"><header class="legal-layout__header"><p>Documentation</p><h1>{title}</h1><nav class="legal-layout__nav" aria-label="Legal documents">{legalNavigation.map((item) => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : undefined}>{item.label}</a>)}</nav><p class="legal-layout__summary">{sections[0]?.paragraphs[0]}</p></header><div class="legal-layout__reading-grid"><aside class="legal-layout__rail"><p>Index of clauses</p>{sections.filter((section) => section.heading).map((section, index) => <a href={`#legal-section-${index + 1}`}>{String(index + 1).padStart(2, '0')} {section.heading}</a>)}</aside><div class="legal-layout__content">{sections.map((section, index) => <section id={`legal-section-${index + 1}`}>{section.heading && <h2>{section.heading}</h2>}{section.paragraphs.map((paragraph) => <p>{parseLegalInline(paragraph).map((part) => part.kind === 'link' ? <a href={part.href}>{part.value}</a> : part.kind === 'code' ? <code>{part.value}</code> : part.value)}</p>)}</section>)}</div></div></div></section>
+</BaseLayout>

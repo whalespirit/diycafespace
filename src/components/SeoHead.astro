@@ -1,0 +1,55 @@
+---
+import { siteConfig } from '../config/site';
+
+interface ArticleMetadata {
+  title: string;
+  description: string;
+  publishedAt: string;
+  updatedAt?: string;
+  featuredImage: string;
+  module: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  ogType: 'website' | 'article';
+  article?: ArticleMetadata;
+}
+
+const { title, description, canonicalPath, ogType, article } = Astro.props;
+const canonicalUrl = new URL(canonicalPath, siteConfig.origin).toString();
+const websiteJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: siteConfig.name,
+  url: siteConfig.origin,
+  description: siteConfig.description,
+};
+const articleJsonLd = article ? {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: article.title,
+  description: article.description,
+  mainEntityOfPage: canonicalUrl,
+  url: canonicalUrl,
+  datePublished: article.publishedAt,
+  ...(article.updatedAt ? { dateModified: article.updatedAt } : {}),
+  image: new URL(`/${article.featuredImage}`, siteConfig.origin).toString(),
+  articleSection: article.module,
+} : undefined;
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content={description} />
+<link rel="canonical" href={canonicalUrl} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:type" content={ogType} />
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml" />
+<script is:inline type="application/ld+json" set:html={JSON.stringify(websiteJsonLd)}></script>
+{articleJsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(articleJsonLd)}></script>}
+<title>{title}</title>

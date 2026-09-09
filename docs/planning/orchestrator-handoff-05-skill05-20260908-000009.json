@@ -1,0 +1,23 @@
+{
+  "schema_version": "v1",
+  "site_id": "diy-cafe-space",
+  "run_id": "skill05-20260908-000009",
+  "stage_id": "05",
+  "status": "PASS_PACKAGE_READY_FOR_ADMIN_IMPORT",
+  "project_root": "E:\\cafe lifestyle",
+  "next_stage": "06-admin-import",
+  "downstream_handoff_allowed": true,
+  "admin_package_path": "content-prep/packages/diy-cafe-space-content-package-skill05-20260908-000009.zip",
+  "admin_package_sha256": "59AE7B74CD52C0BD7B4A18DE37195CA2DE023F2C705459C8AB3BF09E8C6BAF78",
+  "article_count": 32,
+  "media_count": 64,
+  "output_manifest_path": "docs/planning/05-skill-output-manifest-skill05-20260908-000009.json",
+  "admin_accessed": false,
+  "uploaded": false,
+  "preview_run": false,
+  "apply_run": false,
+  "deployed": false,
+  "published": false,
+  "resume_condition": "Begin Skill 06 and use the verified local ZIP for Admin import validation.",
+  "created_at": "2026-09-08T09:27:27.129Z"
+}
