@@ -1,0 +1,87 @@
+{
+  "schema_version": "v1",
+  "run_id": "skill07-20260909-000001",
+  "site_id": "diy-cafe-space",
+  "verified_at": "2026-09-09T07:06:11.951Z",
+  "production_url": "https://diycafespace.com",
+  "default_url": "https://diycafespace.pages.dev",
+  "user_launch_confirmation": {
+    "recorded": true,
+    "statement": "确认正式网站视觉正确，允许完成 Skill 07。"
+  },
+  "route_qa": {
+    "status": "PASS",
+    "checked_routes": 13,
+    "failures": 0,
+    "http_status": 200
+  },
+  "seo_qa": {
+    "status": "PASS",
+    "canonical_host": "diycafespace.com",
+    "canonical_route_failures": 0,
+    "robots_sitemap_match": true,
+    "sitemap_host_match": true
+  },
+  "legal_qa": {
+    "status": "PASS",
+    "routes": [
+      "/about/",
+      "/privacy-policy/",
+      "/terms/",
+      "/user-agreement/"
+    ]
+  },
+  "resource_qa": {
+    "status": "PASS",
+    "favicon_http_200": true,
+    "hero_http_200": true,
+    "broken_images": 0
+  },
+  "production_ui_qa": {
+    "status": "PASS",
+    "browser_plugin": "ABSENT",
+    "fallback": "regular Playwright",
+    "console_errors": 0,
+    "framework_overlays": 0,
+    "desktop": {
+      "viewport": "1440x900",
+      "interaction": "Primary navigation > All",
+      "passed": true,
+      "screenshot_external_path": "C:/Users/aoemo/.codex/visualizations/2026/09/03/01a06675-e5f2-7fd2-a539-7d932f3e9255/skill07-production-desktop-1440x900.png"
+    },
+    "mobile": {
+      "viewport": "390x844",
+      "interaction": "Open menu > Lifestyle",
+      "passed": true,
+      "screenshot_external_path": "C:/Users/aoemo/.codex/visualizations/2026/09/03/01a06675-e5f2-7fd2-a539-7d932f3e9255/skill07-production-mobile-390x844.png"
+    },
+    "previously_validated_mobile_widths": [
+      360,
+      375,
+      390,
+      414
+    ]
+  },
+  "local_release_qa": {
+    "data_validation": "PASS",
+    "unit_tests": "102/102 PASS",
+    "astro_check_errors": 0,
+    "production_pages_built": 44,
+    "production_dependency_vulnerabilities": 0,
+    "tracked_only_clean_build": "PASS"
+  },
+  "visual_identity_gate": {
+    "approved_candidate_id_match": true,
+    "expected_logo_signature_match": true,
+    "expected_homepage_signature_match": true,
+    "expected_page_architecture_match": true,
+    "rejected_visual_signature_match_count": 0,
+    "user_visual_confirmation_present": true,
+    "result": "PASS"
+  },
+  "limitations": [
+    "Lighthouse was not run; production asset sizes and rendered behavior were checked instead.",
+    "The deployment-specific pages.dev hostname had a transient local TLS handshake issue; the stable pages.dev hostname and formal domain passed HTTPS."
+  ],
+  "final_status": "PASS"
+}

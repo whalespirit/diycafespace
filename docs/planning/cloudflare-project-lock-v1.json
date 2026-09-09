@@ -1,0 +1,22 @@
+{
+  "schema_version": "v1",
+  "run_id": "skill07-20260909-000001",
+  "site_id": "diy-cafe-space",
+  "account_id": "aceb712b6523d079b130ab01a0b3c1cf",
+  "project_name": "diycafespace",
+  "default_domain": "diycafespace.pages.dev",
+  "repository_owner": "whalespirit",
+  "repository_name": "diycafespace",
+  "production_branch": "main",
+  "build_command": "npm run build",
+  "output_directory": "dist",
+  "root_directory": "",
+  "framework_preset": "Astro",
+  "automatic_production_deployments_enabled": true,
+  "custom_domains": [
+    "diycafespace.com"
+  ],
+  "contains_secrets": false,
+  "live_query_revalidated_at": "2026-09-09T07:06:11.951Z",
+  "status": "CURRENT"
+}

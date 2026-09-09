@@ -1,0 +1,49 @@
+{
+  "schema_version": "v1",
+  "contract_version": "v1",
+  "run_id": "skill07-20260909-000001",
+  "skill_id": "07",
+  "site_id": "diy-cafe-space",
+  "generated_at": "2026-09-09T07:06:11.951Z",
+  "inventory_count": 18,
+  "state_counts": {
+    "CURRENT": 9,
+    "REQUIRED_HANDOFF": 1,
+    "TEMPORARY": 0,
+    "SUPERSEDED": 0,
+    "ARCHIVE_OPTIONAL": 0,
+    "DELETE_SAFE": 0
+  },
+  "cleanup_preview": [],
+  "archived_entries": [],
+  "deleted_entries": [
+    { "path": ".tmp/tracked-build-skill07-20260909121100", "status": "DELETED", "reason": "Failed isolated build copy; reproducible and untracked." },
+    { "path": ".tmp/tracked-build-skill07-20260909121632", "status": "DELETED", "reason": "Superseded isolated build copy; reproducible and untracked." },
+    { "path": ".tmp/tracked-build-skill07-20260909122217", "status": "DELETED", "reason": "Successful isolated build copy; evidence persisted and directory was reproducible and untracked." },
+    { "path": ".tmp/prepare-skill07-staging.mjs", "status": "DELETED", "reason": "Run-scoped helper; output persisted." },
+    { "path": ".tmp/stage-skill07-exact.mjs", "status": "DELETED", "reason": "Run-scoped helper; exact staging completed." },
+    { "path": ".tmp/refresh-runtime-audit-skill07.mjs", "status": "DELETED", "reason": "Run-scoped helper; audit evidence persisted." },
+    { "path": ".tmp/finalize-skill07-precommit.mjs", "status": "DELETED", "reason": "Run-scoped helper; release manifest persisted." },
+    { "path": ".tmp/production-ui-qa-skill07.mjs", "status": "DELETED", "reason": "Run-scoped helper; screenshots and QA evidence persisted." },
+    { "path": ".tmp/write-skill07-closeout.mjs", "status": "DELETED", "reason": "Run-scoped helper; closeout artifacts persisted." },
+    { "path": ".tmp/validate-skill07-closeout.mjs", "status": "DELETED", "reason": "Run-scoped validator; validation result recorded." }
+  ],
+  "skipped_entries": [],
+  "manual_review_entries": [],
+  "mixed_directory_findings": [],
+  "reference_check_result": "PASS",
+  "git_protection_result": "PASS",
+  "registry_update": {
+    "path": "docs/planning/artifact-lifecycle-registry-v1.json",
+    "status": "PASS"
+  },
+  "handoff": {
+    "status": "PASS",
+    "paths": [
+      "docs/planning/07-skill-output-manifest-skill07-20260909-000001.json",
+      "docs/planning/orchestrator-handoff-07-skill07-20260909-000001.json",
+      "docs/planning/site-launch-qa-report-skill07-20260909-000001.md"
+    ]
+  },
+  "final_cleanup_status": "PASS"
+}

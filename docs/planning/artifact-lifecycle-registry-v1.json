@@ -3,7 +3,7 @@
   "contract_version": "v1",
   "site_id": "diy-cafe-space",
   "project_root": "E:\\cafe lifestyle",
-  "updated_at": "2026-09-08T09:37:13.561Z",
+  "updated_at": "2026-09-09T07:06:11.951Z",
   "artifacts": [
     {
       "artifact_id": "skill01-blueprint",
@@ -4391,6 +4391,276 @@
       "notes": [
         "Top-level skill_id follows the supplied Skill 06 schema compatibility constant 07."
       ]
+    },
+    {
+      "artifact_id": "skill07-release-staging",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/release-staging-manifest-skill07-20260909-000001.json",
+      "artifact_type": "release_staging_manifest",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 121114,
+      "sha256": "5E8A7516506759107EDC583F40999A1107DA73AC696D1A11F4667E68B77FAE9B",
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": true,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill07-github-lock",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/github-identity-lock-v1.json",
+      "artifact_type": "github_identity_lock",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 471,
+      "sha256": "BA6DBCB6E2929BD473382FF54F7E883D854FA39F07206D33BCB0F538378D7693",
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": true,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill07-cloudflare-lock",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/cloudflare-project-lock-v1.json",
+      "artifact_type": "cloudflare_project_lock",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 670,
+      "sha256": "766441702121FFB63445D77E59C48503FC41E744FD03610D3238CEB0202FA638",
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": false,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill07-deployment-identity",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/production-deployment-identity-skill07-20260909-000001.json",
+      "artifact_type": "production_deployment_identity",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 864,
+      "sha256": "F4020F59AE5E5EFE90111674867289304183FF1311346C73344D26BD4F849931",
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": false,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill07-production-qa",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/production-qa-evidence-skill07-20260909-000001.json",
+      "artifact_type": "production_qa_evidence",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 2653,
+      "sha256": "4885E513A604996ACED83300AC4680537940985895DC4FB6A39C2F7777826C05",
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": false,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill07-launch-report",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/site-launch-qa-report-skill07-20260909-000001.md",
+      "artifact_type": "site_launch_qa_report",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 2404,
+      "sha256": "9F9B3E0307995A49E1E2E640F81F99E62910F3B7B52EEA818DCBD7C506EC3C7E",
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": false,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill07-output-manifest",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/07-skill-output-manifest-skill07-20260909-000001.json",
+      "artifact_type": "skill_output_manifest",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 0,
+      "sha256": null,
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": false,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill07-lifecycle-registry",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/artifact-lifecycle-registry-v1.json",
+      "artifact_type": "artifact_lifecycle_registry",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 225771,
+      "sha256": null,
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": true,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill07-handoff",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/orchestrator-handoff-07-skill07-20260909-000001.json",
+      "artifact_type": "orchestrator_handoff",
+      "lifecycle_status": "REQUIRED_HANDOFF",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 1641,
+      "sha256": "8009F9028F1A5EC2CF10683DB967E5AE5F26E445C6CAAA85C6CC84876221E6A4",
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": false,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
+    },
+    {
+      "artifact_id": "skill07-cleanup",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "relative_path": "docs/planning/skill07-cleanup-report-skill07-20260909-000001.json",
+      "artifact_type": "cleanup_report",
+      "lifecycle_status": "CURRENT",
+      "cleanup_policy": "keep_in_project",
+      "safe_to_delete_after": "Never while this launch remains the current production deployment or is referenced by a downstream handoff.",
+      "current_replacement": null,
+      "referenced_by": [
+        "skill07-output-manifest",
+        "skill07-handoff"
+      ],
+      "size_bytes": 2488,
+      "sha256": "42E699CFED74A91EA41B57370B9D8E41664E612E0B025CEA3F3FA44BC80040AE",
+      "created_at": "2026-09-09T07:06:11.951Z",
+      "last_verified_at": "2026-09-09T07:06:11.951Z",
+      "git_tracked": false,
+      "formal_reference_count": 2,
+      "handoff_target": "skill08",
+      "source_artifact_ids": [
+        "skill06-output-manifest"
+      ],
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence.",
+      "notes": []
     }
   ],
   "transitions": [
@@ -5797,7 +6067,97 @@
       "to_status": "CURRENT",
       "changed_at": "2026-09-08T09:30:45.390Z",
       "reason": "Current Skill 05 output manifest."
+    },
+    {
+      "artifact_id": "skill07-release-staging",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "CURRENT",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
+    },
+    {
+      "artifact_id": "skill07-github-lock",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "CURRENT",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
+    },
+    {
+      "artifact_id": "skill07-cloudflare-lock",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "CURRENT",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
+    },
+    {
+      "artifact_id": "skill07-deployment-identity",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "CURRENT",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
+    },
+    {
+      "artifact_id": "skill07-production-qa",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "CURRENT",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
+    },
+    {
+      "artifact_id": "skill07-launch-report",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "CURRENT",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
+    },
+    {
+      "artifact_id": "skill07-output-manifest",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "CURRENT",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
+    },
+    {
+      "artifact_id": "skill07-lifecycle-registry",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "CURRENT",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
+    },
+    {
+      "artifact_id": "skill07-handoff",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "REQUIRED_HANDOFF",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
+    },
+    {
+      "artifact_id": "skill07-cleanup",
+      "run_id": "skill07-20260909-000001",
+      "skill_id": "07",
+      "from_status": null,
+      "to_status": "CURRENT",
+      "changed_at": "2026-09-09T07:06:11.951Z",
+      "reason": "Current launch identity, production QA, or required downstream handoff evidence."
     }
   ],
-  "last_run_id": "skill06-20260908-000001"
+  "last_run_id": "skill07-20260909-000001"
 }
