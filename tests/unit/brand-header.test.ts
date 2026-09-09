@@ -52,6 +52,24 @@ describe('site header brand lockup', () => {
   });
 });
 
+describe('site footer illustration', () => {
+  it('places a hand-drawn espresso machine beside the footer copy', async () => {
+    const [footer, css, image] = await Promise.all([
+      readFile('src/components/SiteFooter.astro', 'utf8'),
+      readFile('src/styles/global.css', 'utf8'),
+      sharp('public/assets/brand/footer-espresso-machine.png').metadata(),
+    ]);
+
+    expect(footer).toContain('class="site-footer__illustration"');
+    expect(footer).toContain('src="/assets/brand/footer-espresso-machine.png"');
+    expect(footer).toContain('alt=""');
+    expect(css).toMatch(/\.site-footer__identity\s*\{[^}]*grid-template-columns:/s);
+    expect(css).toMatch(/\.site-footer__context\s*\{[^}]*max-width:\s*24rem;/s);
+    expect(image.format).toBe('png');
+    expect(image.width).toBeGreaterThan(image.height ?? 0);
+  });
+});
+
 describe('Home editorial rule system', () => {
   it('uses one heading rule and removes duplicate list-start borders', async () => {
     const css = await readFile('src/styles/global.css', 'utf8');

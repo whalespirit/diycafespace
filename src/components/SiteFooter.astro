@@ -4,9 +4,20 @@ import { footerNavigation, siteConfig } from '../config/site';
 
 <footer class="site-footer">
   <div class="site-container site-footer__inner">
-    <div>
-      <p class="site-footer__brand">{siteConfig.name}</p>
-      <p class="site-footer__context">{siteConfig.description}</p>
+    <div class="site-footer__identity">
+      <div class="site-footer__copy">
+        <p class="site-footer__brand">{siteConfig.name}</p>
+        <p class="site-footer__context">{siteConfig.description}</p>
+      </div>
+      <img
+        class="site-footer__illustration"
+        src="/assets/brand/footer-espresso-machine.png"
+        alt=""
+        width="600"
+        height="300"
+        loading="lazy"
+        decoding="async"
+      />
     </div>
     <nav aria-label="Footer navigation">
       <ul class="footer-links">

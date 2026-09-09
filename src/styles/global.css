@@ -152,8 +152,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .site-footer { padding: clamp(2rem, 6vw, 4rem) 0; color: var(--paper); background: var(--coffee-ink); }
 .site-footer__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 28rem); gap: 2rem; }
+.site-footer__identity { display: grid; grid-template-columns: minmax(0, 24rem) minmax(10rem, 15rem); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: center; }
+.site-footer__copy { min-width: 0; }
 .site-footer__brand { margin: 0; max-width: 20rem; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 400; letter-spacing: -0.035em; line-height: 1; }
-.site-footer__context { max-width: 31rem; margin: 1rem 0 0; color: color-mix(in srgb, var(--paper) 78%, transparent); line-height: 1.5; }
+.site-footer__context { max-width: 24rem; margin: 1rem 0 0; color: color-mix(in srgb, var(--paper) 78%, transparent); line-height: 1.5; }
+.site-footer__illustration { display: block; width: 100%; height: auto; }
 .footer-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 0; border-top: 1px solid currentColor; }
 .footer-links a { display: block; padding: 0.75rem 0; border-bottom: 1px solid color-mix(in srgb, var(--paper) 45%, transparent); font-size: 0.82rem; text-decoration: none; }
 
@@ -306,6 +309,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .menu-toggle { display: inline-grid; }
   .site-brand { width: min(12rem, 58vw); }
   .site-footer__inner { grid-template-columns: 1fr; }
+  .site-footer__identity { grid-template-columns: minmax(0, 24rem) minmax(9rem, 13rem); justify-content: space-between; }
   .home-hero { padding: 1rem 0 2.25rem; }
   .home-hero__image-wrap { aspect-ratio: 16 / 9; }
   .home-hero__copy { padding: 1.5rem; }
@@ -338,6 +342,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 @media (max-width: 32rem) {
   .mobile-drawer { grid-template-columns: 1fr; }
   .mobile-drawer__panel { grid-column: 1; }
+  .site-footer__identity { grid-template-columns: 1fr; }
+  .site-footer__illustration { width: min(13rem, 72vw); justify-self: end; }
   .footer-links { grid-template-columns: 1fr; }
 }
 

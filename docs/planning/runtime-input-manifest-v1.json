@@ -123,6 +123,7 @@
       "public/assets/brand/favicon-32.png",
       "public/assets/brand/favicon-48.png",
       "public/assets/brand/favicon.svg",
+      "public/assets/brand/footer-espresso-machine.png",
       "public/assets/images/best-coffee-setup-for-apartment-living/closing.webp",
       "public/assets/images/best-coffee-setup-for-apartment-living/featured.webp",
       "public/assets/images/best-espresso-machine-for-beginners/closing.webp",
@@ -253,7 +254,7 @@
     "source_reads": 75,
     "rendered_resource_audit": {
       "html_files": 44,
-      "resource_references": 366
+      "resource_references": 410
     },
     "missing_files": [],
     "case_mismatches": [],
