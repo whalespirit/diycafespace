@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import { describe, expect, it } from 'vitest';
 import sharp from 'sharp';
 
@@ -57,16 +57,32 @@ describe('site footer illustration', () => {
     const [footer, css, image] = await Promise.all([
       readFile('src/components/SiteFooter.astro', 'utf8'),
       readFile('src/styles/global.css', 'utf8'),
-      sharp('public/assets/brand/footer-espresso-machine.png').metadata(),
+      sharp('public/assets/brand/footer-espresso-machine.webp').metadata(),
     ]);
 
     expect(footer).toContain('class="site-footer__illustration"');
-    expect(footer).toContain('src="/assets/brand/footer-espresso-machine.png"');
+    expect(footer).toContain('src="/assets/brand/footer-espresso-machine.webp"');
     expect(footer).toContain('alt=""');
     expect(css).toMatch(/\.site-footer__identity\s*\{[^}]*grid-template-columns:/s);
     expect(css).toMatch(/\.site-footer__context\s*\{[^}]*max-width:\s*24rem;/s);
-    expect(image.format).toBe('png');
+    expect(image.format).toBe('webp');
     expect(image.width).toBeGreaterThan(image.height ?? 0);
+  });
+});
+
+describe('site raster delivery', () => {
+  it('serves the shared Hero as WebP and excludes unused legacy article PNG files', async () => {
+    const [hero, about, image, legacyFiles] = await Promise.all([
+      readFile('src/components/Hero.astro', 'utf8'),
+      readFile('src/pages/about.astro', 'utf8'),
+      sharp('public/assets/site/home-hero-v1.webp').metadata(),
+      readdir('public/assets/articles', { recursive: true }),
+    ]);
+
+    expect(hero).toContain('/assets/site/home-hero-v1.webp');
+    expect(about).toContain('/assets/site/home-hero-v1.webp');
+    expect(image.format).toBe('webp');
+    expect(legacyFiles.filter((path) => path.toLowerCase().endsWith('.png'))).toEqual([]);
   });
 });
 

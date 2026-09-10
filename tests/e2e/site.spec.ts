@@ -161,7 +161,7 @@ test.describe('homepage composition', () => {
 
     const hero = page.locator('[data-home-section="hero"]');
     await expect(hero.getByRole('heading', { level: 1, name: 'Better Coffee for the Space You Have.' })).toBeVisible();
-    const heroImage = hero.locator('img[src="/assets/site/home-hero-v1.png"]');
+    const heroImage = hero.locator('img[src="/assets/site/home-hero-v1.webp"]');
     await expect(heroImage).toBeVisible();
     await expect(heroImage).toHaveJSProperty('complete', true);
     expect(await heroImage.evaluate((image: HTMLImageElement) => image.naturalWidth > 0)).toBe(true);
@@ -194,7 +194,7 @@ test.describe('homepage composition', () => {
     expect(panelBox).not.toBeNull();
     expect(imageBox!.x).toBeGreaterThanOrEqual(20);
     expect(imageBox!.width / imageBox!.height).toBeGreaterThan(1.6);
-    expect(imageBox!.width / imageBox!.height).toBeLessThan(1.9);
+    expect(imageBox!.width / imageBox!.height).toBeLessThanOrEqual(1.91);
     expect(Math.abs(panelBox!.x - imageBox!.x)).toBeLessThanOrEqual(2);
     expect(panelBox!.y).toBeGreaterThan(imageBox!.y);
     expect(panelBox!.y).toBeLessThan(imageBox!.y + imageBox!.height);

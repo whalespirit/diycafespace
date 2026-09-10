@@ -21,8 +21,8 @@ const validArticle: ArticleInput = {
   module: 'recipes',
   title: 'A small-kitchen pour-over routine',
   excerpt: 'A practical coffee routine for a compact apartment kitchen.',
-  featuredImage: 'assets/site/home-hero-v1.png',
-  closingImage: 'assets/site/home-hero-v1.png',
+  featuredImage: 'assets/site/home-hero-v1.webp',
+  closingImage: 'assets/site/home-hero-v1.webp',
   tags: ['coffee', 'small space'],
   faq: [{ question: 'What grinder works?', answer: 'Use the grinder you already have.' }],
   relatedPosts: ['countertop-coffee-station'],
@@ -90,10 +90,10 @@ async function runDataValidator(
     const mediaRoot = options.mediaRoot === 'public' ? path.join(fixtureRoot, 'public') : fixtureRoot;
     if (options.media === 'file' || options.media === undefined) {
       await mkdir(path.join(mediaRoot, 'assets', 'site'), { recursive: true });
-      await writeFile(path.join(mediaRoot, 'assets', 'site', 'home-hero-v1.png'), 'fixture');
+      await writeFile(path.join(mediaRoot, 'assets', 'site', 'home-hero-v1.webp'), 'fixture');
     }
     if (options.media === 'directory') {
-      await mkdir(path.join(mediaRoot, 'assets', 'site', 'home-hero-v1.png'), { recursive: true });
+      await mkdir(path.join(mediaRoot, 'assets', 'site', 'home-hero-v1.webp'), { recursive: true });
     }
 
     try {
@@ -305,8 +305,8 @@ describe('executable data validator', () => {
 module: recipes
 title: Canonical article
 excerpt: A fixture for filename-derived identity.
-featuredImage: assets/site/home-hero-v1.png
-closingImage: assets/site/home-hero-v1.png
+featuredImage: assets/site/home-hero-v1.webp
+closingImage: assets/site/home-hero-v1.webp
 tags: []
 faq: []
 relatedPosts: []
@@ -331,8 +331,8 @@ slug: redundant-slug
 module: recipes
 title: Redundant slug
 excerpt: A fixture with redundant identity.
-featuredImage: assets/site/home-hero-v1.png
-closingImage: assets/site/home-hero-v1.png
+featuredImage: assets/site/home-hero-v1.webp
+closingImage: assets/site/home-hero-v1.webp
 tags: []
 faq: []
 relatedPosts: []
@@ -351,8 +351,8 @@ Fixture body.
 module: recipes
 title: Nested article
 excerpt: A fixture outside the top-level route contract.
-featuredImage: assets/site/home-hero-v1.png
-closingImage: assets/site/home-hero-v1.png
+featuredImage: assets/site/home-hero-v1.webp
+closingImage: assets/site/home-hero-v1.webp
 tags: []
 faq: []
 relatedPosts: []

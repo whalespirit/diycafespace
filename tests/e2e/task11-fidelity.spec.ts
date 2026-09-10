@@ -215,7 +215,7 @@ test('renders trust summaries as normal reading copy and restores the approved A
     await expect.soft(page.locator('.trust-page header > p:last-child')).toHaveCSS('font-weight', '400');
   }
   await page.goto('/about/');
-  await expect(page.locator('main img[src="/assets/site/home-hero-v1.png"]')).toHaveCount(1);
+  await expect(page.locator('main img[src="/assets/site/home-hero-v1.webp"]')).toHaveCount(1);
 });
 
 test('uses a readable legal summary band and sans-serif legal headings', async ({ page }) => {

@@ -97,22 +97,6 @@
       "src/data/legal/user-agreement.md"
     ],
     "public_assets": [
-      "public/assets/articles/brown-sugar-cold-foam-iced-latte/hero.png",
-      "public/assets/articles/brown-sugar-cold-foam-iced-latte/process.png",
-      "public/assets/articles/coffee-journal/hero.png",
-      "public/assets/articles/coffee-journal/process.png",
-      "public/assets/articles/compact-espresso-setup-for-beginners/hero.png",
-      "public/assets/articles/compact-espresso-setup-for-beginners/process.png",
-      "public/assets/articles/easy-matcha-latte-without-expensive-equipment/hero.png",
-      "public/assets/articles/easy-matcha-latte-without-expensive-equipment/process.png",
-      "public/assets/articles/espresso-setup-checklist-small-kitchens/hero.png",
-      "public/assets/articles/espresso-setup-checklist-small-kitchens/process.png",
-      "public/assets/articles/minimalist-coffee-corner-setup/hero.png",
-      "public/assets/articles/minimalist-coffee-corner-setup/process.png",
-      "public/assets/articles/morning-coffee-ritual/hero.png",
-      "public/assets/articles/morning-coffee-ritual/process.png",
-      "public/assets/articles/small-coffee-bar-storage-ideas/hero.png",
-      "public/assets/articles/small-coffee-bar-storage-ideas/process.png",
       "public/assets/brand/apple-touch-icon-180.png",
       "public/assets/brand/brand-preview.png",
       "public/assets/brand/brand-preview.svg",
@@ -123,7 +107,7 @@
       "public/assets/brand/favicon-32.png",
       "public/assets/brand/favicon-48.png",
       "public/assets/brand/favicon.svg",
-      "public/assets/brand/footer-espresso-machine.png",
+      "public/assets/brand/footer-espresso-machine.webp",
       "public/assets/images/best-coffee-setup-for-apartment-living/closing.webp",
       "public/assets/images/best-coffee-setup-for-apartment-living/featured.webp",
       "public/assets/images/best-espresso-machine-for-beginners/closing.webp",
@@ -188,7 +172,7 @@
       "public/assets/images/we-tested-10-coffee-grinders/featured.webp",
       "public/assets/images/weekend-cafe-ideas/closing.webp",
       "public/assets/images/weekend-cafe-ideas/featured.webp",
-      "public/assets/site/home-hero-v1.png"
+      "public/assets/site/home-hero-v1.webp"
     ]
   },
   "integrity_references": [
