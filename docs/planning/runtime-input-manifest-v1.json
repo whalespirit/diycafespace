@@ -230,6 +230,9 @@
     ],
     "unresolved_dynamic_paths": "blocking",
     "remote_runtime_assets": "blocking",
+    "allowed_remote_runtime_assets": [
+      "https://www.googletagmanager.com/gtag/js?id=G-YNW939YPMT"
+    ],
     "rejected_source_signatures": "blocking"
   },
   "validation": {
@@ -238,7 +241,7 @@
     "source_reads": 75,
     "rendered_resource_audit": {
       "html_files": 44,
-      "resource_references": 410
+      "resource_references": 454
     },
     "missing_files": [],
     "case_mismatches": [],

@@ -43,6 +43,14 @@ const searchItems = publishedArticles.map(({ slug, title: articleTitle, excerpt,
 <html lang="en">
   <head>
     <SeoHead title={title} description={description} canonicalPath={Astro.url.pathname} ogType={ogType} article={article} />
+    <!-- Google tag (gtag.js) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-YNW939YPMT"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-YNW939YPMT');
+    </script>
   </head>
   <body>
     <a class="visually-hidden" href="#main-content">Skip to main content</a>

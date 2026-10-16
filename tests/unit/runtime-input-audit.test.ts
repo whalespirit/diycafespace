@@ -112,6 +112,24 @@ test('audits the clean runtime manifest with zero blocking findings', async () =
   expect(result.sourceReads).toContain('src/page.astro');
 });
 
+test('allows only an explicitly approved remote runtime asset', async () => {
+  const approvedUrl = 'https://www.googletagmanager.com/gtag/js?id=G-YNW939YPMT';
+  const input = await fixture({
+    rejection_rules: {
+      forbidden_locations: ['imports/'],
+      allowed_remote_runtime_assets: [approvedUrl],
+    },
+  }, `<script src="${approvedUrl}"></script>\n<script src="https://cdn.example/runtime.js"></script>\n`);
+
+  const result = await auditRuntimeInputs(input.root, input.manifestPath);
+
+  expect(result.findings).not.toContainEqual(expect.objectContaining({ message: expect.stringContaining(approvedUrl) }));
+  expect(result.findings).toContainEqual(expect.objectContaining({
+    code: 'remote-runtime-asset',
+    message: expect.stringContaining('https://cdn.example/runtime.js'),
+  }));
+});
+
 test('removes its fresh rendered output after a successful production runtime audit', async () => {
   const before = await runOwnedTempRoots('task9-runtime-render-');
   const fixtureBefore = await runOwnedTempRoots('task9-runtime-input-');

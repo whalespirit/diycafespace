@@ -102,7 +102,7 @@ function sourceReferences(source, extension) {
   return references;
 }
 
-async function auditSourceReference(root, sourcePath, reference, forbiddenLocations, resolvedDynamicReferences, add, resolvedDynamic) {
+async function auditSourceReference(root, sourcePath, reference, forbiddenLocations, allowedRemoteRuntimeAssets, resolvedDynamicReferences, add, resolvedDynamic) {
   if (reference.type === 'dynamic') {
     if (resolvedDynamicReferences.has(reference.expression)) resolvedDynamic.push({ input: sourcePath, expression: reference.expression });
     else add('unresolved-dynamic-path', sourcePath, `Source resource expression ${reference.expression} is not declared as resolvable.`);
@@ -110,7 +110,9 @@ async function auditSourceReference(root, sourcePath, reference, forbiddenLocati
   }
   const { value } = reference;
   if (/^(?:https?:)?\/\//i.test(value)) {
-    add('remote-runtime-asset', sourcePath, `Source references remote runtime asset ${value}.`);
+    if (!allowedRemoteRuntimeAssets.has(value)) {
+      add('remote-runtime-asset', sourcePath, `Source references remote runtime asset ${value}.`);
+    }
     return;
   }
   const normalized = value.replaceAll('\\', '/');
@@ -144,7 +146,7 @@ async function auditSourceReference(root, sourcePath, reference, forbiddenLocati
 // Dynamic declarations identify candidates for rendering; they never prove a
 // variable's value. Build into a new directory on every audit so neither names
 // nor previously generated HTML can authorize the current binding.
-async function auditFreshRenderedResources(root, add) {
+async function auditFreshRenderedResources(root, allowedRemoteRuntimeAssets, add) {
   const outputDirectory = await mkdtemp(path.join(tmpdir(), 'task9-runtime-render-'));
   try {
     try {
@@ -164,7 +166,9 @@ async function auditFreshRenderedResources(root, add) {
     resourceReferences += 1;
     value = value.trim();
     if (/^(?:https?:)?\/\//i.test(value)) {
-      add('remote-runtime-asset', file, `Rendered resource references ${value}.`);
+      if (!allowedRemoteRuntimeAssets.has(value)) {
+        add('remote-runtime-asset', file, `Rendered resource references ${value}.`);
+      }
       return;
     }
     if (/^(?:[A-Za-z]:[\\/]|\\\\)/.test(value)) {
@@ -248,6 +252,10 @@ export async function auditRuntimeInputs(root, manifestPath) {
   const findings = [];
   const add = (code, input, message) => findings.push({ code, input, message });
   const forbiddenLocations = manifest.rejection_rules?.forbidden_locations ?? [];
+  const allowedRemoteRuntimeAssets = new Set(
+    (manifest.rejection_rules?.allowed_remote_runtime_assets ?? [])
+      .filter((value) => typeof value === 'string' && /^https:\/\//i.test(value)),
+  );
   const inputs = flattenInputs(manifest.runtime_inputs);
   const sourceReads = [];
   const resolvedDynamicReferences = await declaredDynamicExpressions(root, manifest.resolved_dynamic_references, inputs, add);
@@ -315,11 +323,11 @@ export async function auditRuntimeInputs(root, manifestPath) {
     sourceReads.push(normalized);
     const extension = path.extname(normalized).toLowerCase();
     for (const reference of sourceReferences(source, extension)) {
-      await auditSourceReference(root, normalized, reference, forbiddenLocations, resolvedDynamicReferences, add, resolvedDynamic);
+      await auditSourceReference(root, normalized, reference, forbiddenLocations, allowedRemoteRuntimeAssets, resolvedDynamicReferences, add, resolvedDynamic);
     }
   }
 
-  const renderedResourceAudit = resolvedDynamic.length > 0 ? await auditFreshRenderedResources(root, add) : undefined;
+  const renderedResourceAudit = resolvedDynamic.length > 0 ? await auditFreshRenderedResources(root, allowedRemoteRuntimeAssets, add) : undefined;
   return {
     blocking_findings: findings.length, findings, sourceReads,
     resolvedDynamicReferences: findings.length === 0 ? resolvedDynamic : [],
