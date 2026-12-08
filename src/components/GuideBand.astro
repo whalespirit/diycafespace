@@ -4,10 +4,9 @@ import type { ArticleInput } from '../lib/validate';
 interface Props {
   article: ArticleInput;
   href: string;
-  moduleLabel: string;
 }
 
-const { article, href, moduleLabel } = Astro.props;
+const { article, href } = Astro.props;
 ---
 
 <section class="guide-band" data-home-section="small-space-guide" aria-labelledby="guide-band-title">
@@ -15,8 +14,8 @@ const { article, href, moduleLabel } = Astro.props;
     <img src={`/${article.featuredImage}`} alt={article.title} width="1200" height="750" loading="lazy" />
     <div class="guide-band__content">
       <h2 id="guide-band-title"><span>The Small-Space</span>{' '}<span>Coffee Guide</span></h2>
-      <p>{article.excerpt}</p>
-      <a href={href}>Browse {moduleLabel}<span aria-hidden="true"> →</span></a>
+      <p>Explore nine renter-friendly coffee bar ideas, then choose a layout that fits your counter, storage, and everyday routine.</p>
+      <a href={href}>Read the renter’s coffee bar guide<span aria-hidden="true"> →</span></a>
     </div>
   </div>
 </section>

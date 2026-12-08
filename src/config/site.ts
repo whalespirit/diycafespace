@@ -7,6 +7,7 @@ export type ModuleSlug = 'recipes' | 'spaces' | 'equipment' | 'lifestyle';
 
 export interface SiteModule extends NavigationItem {
   slug: ModuleSlug;
+  intro: string;
 }
 
 export const siteConfig = {
@@ -53,19 +54,11 @@ export const legalNavigation = [
 ] as const satisfies readonly NavigationItem[];
 
 export const modules = [
-  { slug: 'recipes', label: 'Recipes', href: '/recipes/' },
-  { slug: 'spaces', label: 'Spaces', href: '/spaces/' },
-  { slug: 'equipment', label: 'Equipment', href: '/equipment/' },
-  { slug: 'lifestyle', label: 'Lifestyle', href: '/lifestyle/' },
+  { slug: 'recipes', label: 'Recipes', href: '/recipes/', intro: 'Make café-style drinks at home with clear quantities, practical steps, and options for the equipment you already have.' },
+  { slug: 'spaces', label: 'Spaces', href: '/spaces/', intro: 'Plan a compact coffee station around the counter space, storage, and daily workflow available in your home.' },
+  { slug: 'equipment', label: 'Equipment', href: '/equipment/', intro: 'Compare home coffee tools by footprint, workflow, cleanup, and published product details.' },
+  { slug: 'lifestyle', label: 'Lifestyle', href: '/lifestyle/', intro: 'Find ideas for coffee routines, hosting, and small-space moments that make home coffee easier to enjoy.' },
 ] as const satisfies readonly SiteModule[];
-
-export const displayLimits = {
-  homepage: {
-    featured: 1,
-    latest: 4,
-    mostRead: 5,
-  },
-} as const;
 
 export const footerNavigation = [
   primaryNavigation[6],

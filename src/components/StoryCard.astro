@@ -4,10 +4,12 @@ import type { ArticleInput } from '../lib/validate';
 interface Props {
   article: ArticleInput;
   variant?: 'featured' | 'secondary';
+  headingLevel?: 2 | 3;
 }
 
-const { article, variant = 'secondary' } = Astro.props;
+const { article, variant = 'secondary', headingLevel = 3 } = Astro.props;
 const imageSource = `/${article.featuredImage}`;
+const HeadingTag = `h${headingLevel}` as const;
 ---
 
 <article class:list={['story-card', `story-card--${variant}`]}>
@@ -16,7 +18,7 @@ const imageSource = `/${article.featuredImage}`;
   </a>
   <div class="story-card__content">
     <p class="story-card__meta">{article.module}</p>
-    <h3><a href={`/articles/${article.slug}/`}>{article.title}</a></h3>
+    <HeadingTag class="story-card__title"><a href={`/articles/${article.slug}/`}>{article.title}</a></HeadingTag>
     <p class="story-card__excerpt">{article.excerpt}</p>
     <a class="story-card__link" href={`/articles/${article.slug}/`}>Read story <span aria-hidden="true">→</span></a>
   </div>

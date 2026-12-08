@@ -23,6 +23,7 @@ const secondaryModules = modules.filter((item) => item.slug !== module.slug);
         <div>
           <p class="module-landing__eyebrow">{module.label}</p>
           <h1 id={`${module.slug}-title`}>{module.label}</h1>
+          <p class="module-landing__description">{module.intro}</p>
         </div>
       </header>
 

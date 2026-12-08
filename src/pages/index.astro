@@ -7,9 +7,9 @@ import RankedList from '../components/RankedList.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import StoryCard from '../components/StoryCard.astro';
 import StoryList from '../components/StoryList.astro';
-import { displayLimits, modules, primaryNavigation, siteConfig } from '../config/site';
+import { modules, primaryNavigation, siteConfig } from '../config/site';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getArticlesByModule, getPublishedArticles } from '../lib/content';
+import { getPublishedArticles } from '../lib/content';
 import type { ArticleInput } from '../lib/validate';
 
 const articleEntries = await getCollection('articles');
@@ -18,12 +18,34 @@ const articles = getPublishedArticles(articleEntries.map((entry): ArticleInput =
   ...entry.data,
   body: entry.body ?? '',
 })));
-const featuredArticles = articles.slice(0, displayLimits.homepage.featured);
-const latestArticles = articles.slice(0, displayLimits.homepage.latest);
-const mostReadArticles = articles.slice(0, displayLimits.homepage.mostRead);
+const articleBySlug = new Map(articles.map((article) => [article.slug, article]));
+const selectArticles = (slugs: string[]) => slugs.map((slug) => {
+  const article = articleBySlug.get(slug);
+  if (!article) throw new Error(`Homepage editorial selection is missing article: ${slug}`);
+  return article;
+});
+const featuredArticles = selectArticles([
+  'stable-cold-foam-at-home',
+  'tiny-coffee-bar-ideas-for-renters',
+  'best-espresso-machine-for-beginners',
+  'hosting-coffee-friends',
+]);
+const moreStories = selectArticles([
+  'cafe-drinks-under-2-dollars',
+  'coffee-station-under-200',
+  '10-coffee-grinders-compared-small-apartments',
+  'coffee-journal',
+]);
+const editorsPicks = selectArticles([
+  'strawberry-matcha-latte-at-home',
+  'minimalist-coffee-corner-setup',
+  'best-milk-frother-under-50',
+  'weekend-cafe-ideas',
+  'coffee-table-styling',
+]);
 const allLink = primaryNavigation.find((item) => item.href === '/all/');
 const spacesModule = modules.find((module) => module.slug === 'spaces');
-const guideArticle = getArticlesByModule(articles, 'spaces')[0];
+const guideArticle = articleBySlug.get('tiny-coffee-bar-ideas-for-renters');
 ---
 
 <BaseLayout>
@@ -33,9 +55,9 @@ const guideArticle = getArticlesByModule(articles, 'spaces')[0];
     <div class="site-container">
       <SectionHeading id="featured-stories-title" title="Featured Stories" />
       <div class="featured-stories__grid">
-        {featuredArticles.map((article) => <StoryCard article={article} variant="featured" />)}
+        {featuredArticles.slice(0, 1).map((article) => <StoryCard article={article} variant="featured" />)}
         <div class="featured-stories__secondary">
-          {articles.slice(displayLimits.homepage.featured, displayLimits.homepage.featured + 2).map((article) => <StoryCard article={article} />)}
+          {featuredArticles.slice(1).map((article) => <StoryCard article={article} />)}
         </div>
       </div>
     </div>
@@ -47,17 +69,17 @@ const guideArticle = getArticlesByModule(articles, 'spaces')[0];
     <div class="site-container">
       <div class="home-latest__grid">
         <div>
-          <SectionHeading id="latest-stories-title" title="Latest Stories" />
-          <StoryList articles={latestArticles} />
+          <SectionHeading id="latest-stories-title" title="More Stories" />
+          <StoryList articles={moreStories} />
         </div>
         <aside class="home-most-read" aria-labelledby="most-read-title">
-          <SectionHeading id="most-read-title" title="Most Read" />
-          <RankedList articles={mostReadArticles} />
+          <SectionHeading id="most-read-title" title="Editor’s Picks" />
+          <RankedList articles={editorsPicks} />
         </aside>
         <a class="home-latest__all-link" href={allLink?.href ?? '/all/'}>Browse {allLink?.label ?? 'All'}<span aria-hidden="true"> →</span></a>
       </div>
     </div>
   </section>
 
-  {guideArticle && spacesModule && <GuideBand article={guideArticle} href={spacesModule.href} moduleLabel={spacesModule.label} />}
+  {guideArticle && spacesModule && <GuideBand article={guideArticle} href={`/articles/${guideArticle.slug}/`} />}
 </BaseLayout>

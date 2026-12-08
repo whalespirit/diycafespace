@@ -15,7 +15,7 @@ const { modules, variant = 'home' } = Astro.props;
       {modules.map((module, index) => (
         <a href={module.href}>
           <span>{String(index + 1).padStart(2, '0')}</span>
-          <h3>{module.label}</h3>
+          <span class="module-index__label">{module.label}</span>
         </a>
       ))}
     </div>
