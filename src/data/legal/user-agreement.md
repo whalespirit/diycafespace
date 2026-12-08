@@ -50,7 +50,7 @@ The site may correct, update, reorganize, or remove content, and access may be i
 
 ## Reporting Issues
 
-Official contact information will be published when contact channels are enabled for this site. When enabled, readers may use it to report errors, outdated information, rights concerns, or policy questions.
+Readers may report errors, outdated information, rights concerns, or policy questions at [contact@diycafespace.com](mailto:contact@diycafespace.com).
 
 ## Related Policies
 

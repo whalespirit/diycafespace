@@ -30,7 +30,7 @@ Visitors must not interfere with site security or operation, attempt unauthorize
 
 Original text, organization, design, graphics, branding, and images may be protected by copyright, trademark, or other rights. Readers may view the site and share links for personal, non-commercial purposes unless stated otherwise. Third-party trademarks and materials remain the property of their owners.
 
-Limited quotation or linking may be permitted by law, but these terms do not grant permission to reproduce entire articles, image collections, databases, branding, or distinctive page layouts. Requests concerning attribution, licensed materials, or claimed infringement should use the official contact channel once it is enabled.
+Limited quotation or linking may be permitted by law, but these terms do not grant permission to reproduce entire articles, image collections, databases, branding, or distinctive page layouts. Requests concerning attribution, licensed materials, or claimed infringement may be sent to contact@diycafespace.com.
 
 ## Third-Party Links
 
@@ -62,4 +62,4 @@ DIY Cafe Space may correct, reorganize, update, or remove pages, links, features
 
 ## Contact
 
-Official contact information will be published when contact channels are enabled for this site.
+For questions about these Terms, email [contact@diycafespace.com](mailto:contact@diycafespace.com).

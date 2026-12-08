@@ -11,7 +11,7 @@
   ],
   "faq": [],
   "relatedPosts": [
-    "we-tested-10-coffee-grinders",
+    "10-coffee-grinders-compared-small-apartments",
     "best-coffee-setup-for-apartment-living",
     "best-espresso-machine-for-beginners"
   ],

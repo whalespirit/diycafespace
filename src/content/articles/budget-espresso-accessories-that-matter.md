@@ -13,7 +13,7 @@
   "relatedPosts": [
     "compact-espresso-setup-for-beginners",
     "espresso-setup-checklist-small-kitchens",
-    "we-tested-10-coffee-grinders"
+    "10-coffee-grinders-compared-small-apartments"
   ],
   "publishedAt": "2026-08-14T09:00:00-04:00",
   "updatedAt": "2026-08-14T09:00:00-04:00",

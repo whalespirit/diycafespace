@@ -12,7 +12,7 @@
   "faq": [],
   "relatedPosts": [
     "espresso-setup-checklist-small-kitchens",
-    "we-tested-10-coffee-grinders",
+    "10-coffee-grinders-compared-small-apartments",
     "best-coffee-setup-for-apartment-living"
   ],
   "publishedAt": "2026-08-14T15:00:00-04:00",

@@ -31,13 +31,13 @@ export const aboutPage = {
 export const contactPage = {
   title: 'Contact DIY Cafe Space',
   seoTitle: 'Contact DIY Cafe Space',
-  seoDescription: 'Find the current contact status for DIY Cafe Space.',
+  seoDescription: 'Contact DIY Cafe Space for editorial corrections, privacy requests, rights concerns, or other site questions.',
   eyebrow: 'Contact',
-  introduction: 'Official contact information will be published when contact channels are enabled for this site.',
+  introduction: 'For editorial corrections, privacy requests, rights concerns, or other questions, email contact@diycafespace.com.',
   sections: [
     {
       title: 'Before sending information',
-      body: 'DIY Cafe Space does not currently offer user accounts, comments, payments, or email subscriptions. Do not send passwords, payment-card information, government identifiers, medical records, or other sensitive personal information.',
+      body: 'DIY Cafe Space does not currently offer user accounts, comments, payments, or email subscriptions. Email contact@diycafespace.com for site-related questions. Do not send passwords, payment-card information, government identifiers, medical records, or other sensitive personal information.',
     },
   ],
 } as const satisfies TrustPageData;

@@ -8,4 +8,4 @@ Where content is sponsored, supplied, or affected by another material relationsh
 
 DIY Cafe Space distinguishes documented hands-on testing from research. A page must not say that a product was tested unless supporting evidence exists. Readers should verify specifications, safety information, warranty terms, and purchase conditions with the manufacturer or retailer.
 
-Official contact information will be published when contact channels are enabled for this site.
+For questions about affiliate relationships or this disclosure, contact [contact@diycafespace.com](mailto:contact@diycafespace.com).

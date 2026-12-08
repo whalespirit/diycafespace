@@ -20,9 +20,15 @@ Aggregated or de-identified usage patterns may help us decide which recipes, equ
 
 ## Cookies and Analytics
 
-Analytics, hosting, security, and preference tools may use cookies or similar technologies. Readers can limit cookies through browser settings, although some site functions may work differently. DIY Cafe Space does not currently offer an email subscription and does not collect email addresses for marketing newsletters.
+Google Analytics 4 (GA4) is used to measure site visits and interactions. Google may process information such as pages viewed, device and browser details, approximate location, referral information, and online identifiers, including IP address and cookie identifiers, to provide analytics and related services. Google may use cookies, web beacons, IP addresses, or similar technologies in connection with Google services. See [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 
-Cookies can be session-based or remain for a defined period. Necessary technologies may support security, traffic routing, and basic site operation. Analytics technologies may help count visits, understand navigation paths, measure page performance, and identify broad device or regional patterns. The exact vendors, retention periods, and available consent controls should be identified in the published policy when the production analytics configuration is locked.
+Cloudflare provides website delivery and security, and Cloudflare Web Analytics measures site traffic and performance. Cloudflare may process request and device information, IP addresses, and diagnostic events for delivery and security; Web Analytics is designed to provide aggregated usage measurements. Cloudflare's services and analytics are governed by its own privacy and service terms.
+
+If Google AdSense or another advertising service is enabled, Google and its third-party vendors may use cookies, web beacons, IP addresses, or other identifiers to collect information resulting from ad serving, measure ad performance, limit repeated ads, detect invalid activity, and, where permitted, personalize ads. Third parties may place and read cookies in a visitor's browser or use web beacons and IP addresses when serving ads on this site. Users can review or manage Google advertising personalization in [Google Ads Settings](https://adssettings.google.com/) and review Google's [partners data use disclosure](https://policies.google.com/technologies/partner-sites).
+
+Readers can limit cookies through browser settings, although some site functions may work differently. DIY Cafe Space does not currently offer an email subscription and does not collect email addresses for marketing newsletters.
+
+Cookies can be session-based or remain for a defined period. Necessary technologies may support security, traffic routing, and basic site operation. Analytics technologies may help count visits, understand navigation paths, measure page performance, and identify broad device or regional patterns. Retention periods and available consent controls depend on the relevant provider settings and the visitor's region.
 
 ## Affiliate Links
 
@@ -44,9 +50,9 @@ Service providers should receive only the information reasonably required for th
 
 ## Reader Choices
 
-Readers may adjust browser cookie controls, avoid submitting optional contact information, and review third-party privacy settings before following external links. Official contact information will be published when contact channels are enabled for this site.
+Readers may adjust browser cookie controls, manage Google ad personalization in [Google Ads Settings](https://adssettings.google.com/), avoid submitting optional contact information, and review third-party privacy settings before following external links. For access, correction, deletion, or other privacy requests, email [contact@diycafespace.com](mailto:contact@diycafespace.com).
 
-Depending on location and applicable law, a reader may have rights concerning access, correction, deletion, restriction, or objection. The availability and scope of a request depend on the information held, the service providers involved, and applicable law. A verified request channel should be added when official contact operations are enabled.
+Depending on location and applicable law, a reader may have rights concerning access, correction, deletion, restriction, or objection. The availability and scope of a request depend on the information held, the service providers involved, and applicable law. Send requests to [contact@diycafespace.com](mailto:contact@diycafespace.com); we may need to verify the request before acting.
 
 ## Children’s Privacy
 
