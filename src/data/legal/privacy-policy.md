@@ -2,15 +2,15 @@
 
 ## Introduction
 
-DIY Cafe Space respects reader privacy. This policy describes information that may be processed when people visit or use the site. The site does not currently offer user accounts, comments, payments, downloads, or email subscriptions.
+DIY Cafe Space respects reader privacy. This policy describes information that may be processed when people visit or use the site. The site does not currently offer user accounts, comments, payments, downloads, contact forms, or email subscriptions. Readers can contact us by email; we receive the email address and message content they choose to send.
 
 ## Information We May Collect
 
-Hosting, security, and analytics services may process basic technical information such as browser and device type, pages viewed, referring page, approximate location derived from an IP address, timestamps, and diagnostic events. If a contact form is enabled, we may receive the name, contact details, and message a reader voluntarily submits.
+Hosting, security, and analytics services may process basic technical information such as browser and device type, pages viewed, referring page, approximate location derived from an IP address, timestamps, and diagnostic events. When a reader emails us, we receive the sender's email address and the information included in that message.
 
 Technical logs may also include request URLs, response status, language preference, screen or viewport information, network identifiers, and events used to detect errors or abusive traffic. We do not currently invite readers to create profiles, post comments, store payment details, download account-linked materials, or provide information through an email newsletter signup.
 
-Contact messages may include any information a sender chooses to place in the form. Readers should not send passwords, payment-card information, government identifiers, medical records, or other sensitive personal information through the contact channel.
+Contact messages may include any information a sender chooses to include. Readers should not send passwords, payment-card information, government identifiers, medical records, or other sensitive personal information by email.
 
 ## How We Use Information
 
@@ -24,7 +24,7 @@ Google Analytics 4 (GA4) is used to measure site visits and interactions. Google
 
 Cloudflare provides website delivery and security, and Cloudflare Web Analytics measures site traffic and performance. Cloudflare may process request and device information, IP addresses, and diagnostic events for delivery and security; Web Analytics is designed to provide aggregated usage measurements. Cloudflare's services and analytics are governed by its own privacy and service terms.
 
-If Google AdSense or another advertising service is enabled, Google and its third-party vendors may use cookies, web beacons, IP addresses, or other identifiers to collect information resulting from ad serving, measure ad performance, limit repeated ads, detect invalid activity, and, where permitted, personalize ads. Third parties may place and read cookies in a visitor's browser or use web beacons and IP addresses when serving ads on this site. Users can review or manage Google advertising personalization in [Google Ads Settings](https://adssettings.google.com/) and review Google's [partners data use disclosure](https://policies.google.com/technologies/partner-sites).
+Google AdSense is not currently enabled on this site. If Google AdSense or another advertising service is enabled, Google and other third-party vendors may use cookies or similar technologies to serve ads based on a visitor's prior visits to this site or other websites. Google's use of advertising cookies enables Google and its partners to serve ads based on those visits. Vendors may also use cookies, web beacons, IP addresses, or similar identifiers to measure ad performance, limit repeated ads, detect invalid activity, and, where permitted, personalize ads. Users may opt out of personalized advertising through [Google Ads Settings](https://adssettings.google.com/) or, for some third-party vendors, [aboutads.info](https://www.aboutads.info/). Google's [partners data use disclosure](https://policies.google.com/technologies/partner-sites) explains how Google uses information from partner sites. Before an advertising service is activated, this policy will be updated to identify the vendors and ad networks actually used and link to their privacy and opt-out information where available.
 
 Readers can limit cookies through browser settings, although some site functions may work differently. DIY Cafe Space does not currently offer an email subscription and does not collect email addresses for marketing newsletters.
 
@@ -50,7 +50,7 @@ Service providers should receive only the information reasonably required for th
 
 ## Reader Choices
 
-Readers may adjust browser cookie controls, manage Google ad personalization in [Google Ads Settings](https://adssettings.google.com/), avoid submitting optional contact information, and review third-party privacy settings before following external links. For access, correction, deletion, or other privacy requests, email [contact@diycafespace.com](mailto:contact@diycafespace.com).
+Readers may adjust browser cookie controls, opt out of personalized Google advertising in [Google Ads Settings](https://adssettings.google.com/) or use [aboutads.info](https://www.aboutads.info/) to opt out of some third-party vendors' personalized advertising, and review third-party privacy settings before following external links. For access, correction, deletion, or other privacy requests, email [contact@diycafespace.com](mailto:contact@diycafespace.com).
 
 Depending on location and applicable law, a reader may have rights concerning access, correction, deletion, restriction, or objection. The availability and scope of a request depend on the information held, the service providers involved, and applicable law. Send requests to [contact@diycafespace.com](mailto:contact@diycafespace.com); we may need to verify the request before acting.
 
@@ -66,7 +66,7 @@ Different records may have different retention periods. Short-lived logs may be 
 
 ## Do Not Track and Automated Privacy Signals
 
-Browser privacy signals are not interpreted uniformly across services. Where applicable law or a production consent platform requires recognition of a supported signal, the published implementation and policy should describe how it is handled. Browser settings can still be used to limit cookies and other storage.
+Browser privacy signals are not interpreted uniformly across the services used on this site. A signal such as Do Not Track may not change how a third-party provider processes information. Readers can use browser cookie settings and the privacy controls offered by the relevant provider.
 
 ## International Visitors
 
@@ -74,4 +74,10 @@ Readers may visit from different regions, and service providers may process info
 
 ## Policy Changes
 
-This policy may be updated when features, vendors, practices, or legal requirements change. The effective date displayed on the published page should reflect the latest material revision.
+This policy may be updated when features, vendors, practices, or legal requirements change. Material changes will be reflected in the effective date below.
+
+## Contact
+
+For questions or privacy requests, contact DIY Cafe Space at [contact@diycafespace.com](mailto:contact@diycafespace.com).
+
+**Effective date: December 8, 2026.**
