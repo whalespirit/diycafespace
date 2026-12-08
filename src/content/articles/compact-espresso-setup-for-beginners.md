@@ -16,21 +16,21 @@
     "best-coffee-setup-for-apartment-living"
   ],
   "publishedAt": "2026-08-14T15:00:00-04:00",
-  "updatedAt": "2026-08-14T15:00:00-04:00",
+  "updatedAt": "2026-12-08T09:00:00-05:00",
   "seoTitle": "Compact Espresso Setup for Beginners: Practical Guide",
   "seoDescription": "A complete compact beginner setup needs four functions, not a counter full of accessories: an espresso-capable grinder, a machine, a small scale, and a…"
 }
 ---
 
-A complete compact beginner setup needs four functions, not a counter full of accessories: an espresso-capable grinder, a machine, a small scale, and a cleanup route. One concrete US-market combination is the **Breville Bambino plus Baratza Encore ESP**. Their published bodies use about 11.2 inches of combined counter width when placed side by side, while the deeper Bambino sets the minimum depth at 11.9 inches. Leave additional operating clearance for the portafilter, steam wand, hopper, water tank, plugs, and the manufacturers' ventilation instructions.
+A complete compact beginner setup needs four functions, not a counter full of accessories: an espresso-capable grinder, a machine, a small scale, and a cleanup route. One concrete US-market combination is the **Breville Bambino plus Baratza Encore ESP**. Their published bodies use about 17.0 inches of combined counter width when placed side by side (11.9 inches for the Bambino plus 5.1 inches for the Encore ESP); the pair needs at least 6.1 inches of body depth before operating clearance (Bambino 6.1; grinder 5.9 inches). Leave additional operating clearance for the portafilter, steam wand, hopper, water tank, plugs, and the manufacturers' ventilation instructions.
 
-Prices checked September 3, 2026 were $299.95 for the Bambino and $199.95 for the Encore ESP. The grinder page showed the item out of stock, so treat $499.90 as a reference total for the two major appliances, not a guaranteed purchasable bundle.
+On December 8, 2026, Breville US showed the Bambino at $249.95 on promotion ($299.95 list), and Baratza showed the Encore ESP at $199.95 with an Add to Cart option. The reference total for the two major appliances was therefore $449.90 before tax and shipping at this check; the temporary promotion and availability can change.
 
 ## The measured core
 
 | Component | Published size | Why it earns space |
 |---|---|---|
-| Breville Bambino | 6.1 W × 11.9 D × 13.5 H in | espresso, hot water and manual steam wand in one narrow machine |
+| Breville Bambino | 11.9 W × 6.1 D × 13.5 H in | espresso, hot water and manual steam wand in one compact machine |
 | Baratza Encore ESP | 13 × 15 × 34 cm, about 5.1 W × 5.9 D × 13.4 H in | espresso range 1–20; included dosing cup fits 54 mm and includes a 58 mm adapter |
 | pocket-size scale | measure your exact model | repeat the coffee dose and beverage yield |
 | cloth plus small brush | drawer or hook storage | clear milk and grounds immediately |
@@ -39,7 +39,7 @@ The Bambino includes a 54 mm portafilter, one- and two-cup single- and dual-wall
 
 ## Tape out the operating zone
 
-Mark a rectangle at least 11.2 inches wide and 11.9 inches deep for the appliance bodies, then test the movements outside it:
+Mark a rectangle at least 17.0 inches wide and 6.1 inches deep for the appliance bodies, then test the movements outside it:
 
 1. Swing the Bambino portafilter into place without hitting a wall or the grinder.
 2. Remove and refill the water tank as the manual directs.
@@ -86,4 +86,4 @@ The US Encore ESP page specifies 100–120 VAC, 70 W, and UL/CSA/CE/EK safety li
 
 - [Breville US: the Bambino](https://www.breville.com/en-us/product/bes450)
 - [Breville US: Bambino instruction manual](https://www.breville.com/content/dam/breville/us/en/assets/miscellaneous/instruction-manual/espresso/BES450-instruction-manual.pdf)
-- [Baratza US: Encore ESP](https://www.baratza.com/en-us/product/zcg495)
+- [Baratza US: Encore ESP](https://www.baratza.com/en-us/product/encoretm-esp-zcg495)

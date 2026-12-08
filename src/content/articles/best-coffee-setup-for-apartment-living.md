@@ -16,7 +16,7 @@
     "budget-espresso-accessories-that-matter"
   ],
   "publishedAt": "2026-08-12T15:00:00-04:00",
-  "updatedAt": "2026-08-12T15:00:00-04:00",
+  "updatedAt": "2026-12-08T09:00:00-05:00",
   "seoTitle": "Apartment Coffee Setup Guide: Practical Guide",
   "seoDescription": "The right apartment coffee setup starts with the drink you make most often—not with a long equipment wish list."
 }
@@ -99,11 +99,11 @@ Choose this route only if espresso, cappuccinos or lattes are frequent enough to
 
 A current compact example is the **Breville Bambino** paired with the **Baratza Encore ESP**. This is an illustrative configuration based on official specifications, not a tested ranking.
 
-Breville lists the Bambino at **$299.95**, with dimensions of 6.25 × 13.5 × 12 inches, 110–120 V and 1560 W. The package includes a 54 mm portafilter, single- and dual-wall baskets, milk jug, tamper and cleaning items, which means you do not need to buy duplicate basics on day one. See the [Breville Bambino U.S. product page](https://www.breville.com/en-us/product/bes450).
+Breville lists the Bambino at **$299.95 list price** and displayed a temporary **$249.95 sale price on December 8, 2026**. Its current dimensions are 11.9 × 6.1 × 13.5 inches (width × depth × height); the U.S. listing specifies 110–120 V and 1560 W. The package includes a 54 mm portafilter, single- and dual-wall baskets, milk jug, tamper and cleaning items, which means you do not need to buy duplicate basics on day one. See the [Breville Bambino U.S. product page](https://www.breville.com/en-us/product/bes450).
 
 Baratza lists the Encore ESP at **$199.95**, 70 W and 13 × 15 × 34 cm. Its adjustment system assigns settings 1–20 to the espresso range and 21–40 to filter, French press or cold brew; the included dosing cup is designed for 54 mm portafilters and includes a 58 mm adapter. See the [Encore ESP specifications](https://www.baratza.com/en-us/product/encoretm-esp-zcg495).
 
-The listed machine and grinder total **$499.90 before tax and shipping as of September 2, 2026**. Prices and promotions can change. More importantly, the pair needs roughly two appliance footprints plus working room for tamping, steaming and removing the water tank. Measure the actual counter and overhead space before ordering.
+At the September 2, 2026 list-price snapshot, the machine and grinder totaled **$499.90 before tax and shipping**. Breville displayed a temporary $50 Bambino discount on December 8, 2026. Because the Encore ESP live price was not rechecked for this update, do not treat the old combined total as a current checkout estimate; check both product listings before buying. Promotions can change. More importantly, the pair needs roughly two appliance footprints plus working room for tamping, steaming and removing the water tank. Measure the actual counter and overhead space before ordering.
 
 ### What to postpone
 

@@ -16,26 +16,26 @@
     "compact-espresso-setup-for-beginners"
   ],
   "publishedAt": "2026-08-13T09:00:00-04:00",
-  "updatedAt": "2026-08-13T09:00:00-04:00",
+  "updatedAt": "2026-12-08T09:00:00-05:00",
   "seoTitle": "Best Espresso Machine for Beginners: Practical Guide",
   "seoDescription": "For a beginner who wants to learn manual espresso and milk steaming in a small US apartment, the **Breville Bambino is the best overall starting point in this…"
 }
 ---
 
-For a beginner who wants to learn manual espresso and milk steaming in a small US apartment, the **Breville Bambino is the best overall starting point in this comparison**. It has a narrow 6.25-inch width, includes both single-wall and dual-wall filter baskets, and uses simple one- and two-shot controls. Breville listed it at $299.95 when checked September 3, 2026.
+For a beginner who wants to learn manual espresso and milk steaming in a small US apartment, the **Breville Bambino is the best overall starting point in this comparison**. It has a compact 11.9-by-6.1-inch footprint, includes both single-wall and dual-wall filter baskets, and uses simple one- and two-shot controls. On December 8, 2026, Breville US showed a temporary $249.95 price against a $299.95 list price.
 
-If the machine budget must stay near $150, the **De'Longhi Stilosa is the budget choice**. De'Longhi listed it at $149.95. It is wider, slower in workflow, and more manual, but it includes two filter baskets and a steam wand.
+If the machine budget must stay near $150, the **De'Longhi Stilosa is the budget choice**. De'Longhi US listed it at $149.95 but marked the product out of stock on December 8, 2026. Availability may differ at other retailers. It is wider, slower in workflow, and more manual, but it includes two filter baskets and a steam wand.
 
 These recommendations are based on published specifications, included accessories, beginner workflow, footprint, and price—not hands-on testing.
 
 ## Quick comparison
 
-| Machine | Best for | US price checked | Width | Water tank | Portafilter/baskets | Milk system |
+| Machine | Best for | US price/status checked Dec. 8, 2026 | Width | Water tank | Portafilter/baskets | Milk system |
 |---|---|---:|---:|---:|---|---|
-| Breville Bambino BES450 | Most beginners who want a compact learning machine | $299.95 | 6.25 in | 47 fl oz | 54 mm; single- and dual-wall baskets included | Manual steam wand |
-| De'Longhi Stilosa EC260BK | Lowest machine cost in this shortlist | $149.95 | 8.07 in | 33.8 oz | Two baskets; ESE pod compatibility listed | Manual milk frother |
+| Breville Bambino BES450 | Most beginners who want a compact learning machine | $249.95 sale ($299.95 list) | 11.9 in | 47 fl oz | 54 mm; single- and dual-wall baskets included | Manual steam wand |
+| De'Longhi Stilosa EC260BK | Lowest machine cost in this shortlist | $149.95; De'Longhi US out of stock | 8.07 in | 33.8 oz | Two baskets; ESE pod compatibility listed | Manual milk frother |
 
-Prices exclude tax, shipping, grinder, beans, and maintenance supplies. Recheck the official pages before buying.
+The Bambino discount is a temporary manufacturer promotion; prices exclude tax, shipping, grinder, beans, and maintenance supplies. The De'Longhi US listing showed no stock at this check. Recheck retailer price and local availability before buying.
 
 ## Why the Bambino is the better beginner fit
 
@@ -45,9 +45,9 @@ Dual-wall baskets are forgiving when coffee is pre-ground or the grinder is not 
 
 The button interface separates one shot, two shots, hot water, and steam. Breville states that its ThermoJet system reaches operating temperature in three seconds. Treat that as manufacturer performance information, not independent timing from this article.
 
-### It is narrow without being a capsule system
+### A compact body still needs workflow clearance
 
-At 6.25 inches wide and 13.5 inches deep, the Bambino uses less counter width than the 8.07-inch Stilosa. Depth is the same on the published spec sheets. You still need extra working room in front for the portafilter and above or behind for water access; measure the full routine before ordering.
+At 11.9 inches wide and 6.1 inches deep, the Bambino uses more counter width but less depth than the 8.07-by-13.5-inch Stilosa. You still need extra working room in front for the portafilter and above or behind for water access; measure the full routine before ordering.
 
 ### The included kit is more complete
 
@@ -120,7 +120,7 @@ Neither choice makes espresso automatic. The best beginner machine is the one wh
 
 ## Sources and price date
 
-Specifications and prices checked September 3, 2026.
+Current Bambino price and both manufacturers' product dimensions/specifications checked December 8, 2026; Stilosa US-store availability checked the same date.
 
 - [Breville US: the Bambino BES450](https://www.breville.com/en-us/product/bes450)
 - [De'Longhi US: Stilosa EC260BK](https://www.delonghi.com/en-us/stilosa-espresso-machine/p/EC260BK)
