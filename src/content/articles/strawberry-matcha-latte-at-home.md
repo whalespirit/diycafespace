@@ -15,8 +15,7 @@
     "cafe-drinks-under-2-dollars",
     "cold-foam-matcha-latte"
   ],
-  "publishedAt": "2026-08-07T15:00:00-04:00",
-  "updatedAt": "2026-08-07T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Strawberry Matcha Latte at Home: At-Home Recipe",
   "seoDescription": "This strawberry matcha latte is built in three parts: lightly crushed strawberries, cold milk, and a concentrated matcha layer."
 }

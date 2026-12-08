@@ -15,8 +15,7 @@
     "weekend-cafe-ideas",
     "coffee-journal"
   ],
-  "publishedAt": "2026-08-17T15:00:00-04:00",
-  "updatedAt": "2026-08-17T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Morning Coffee Ritual: Apartment Coffee Guide",
   "seoDescription": "A useful morning coffee ritual should fit the morning you actually have."
 }

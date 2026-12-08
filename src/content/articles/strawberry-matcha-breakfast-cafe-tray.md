@@ -15,8 +15,7 @@
     "coffee-journal",
     "coffee-table-styling"
   ],
-  "publishedAt": "2026-08-18T09:00:00-04:00",
-  "updatedAt": "2026-08-18T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Strawberry Matcha Breakfast Cafe Tray: Apartment Coffee Guide",
   "seoDescription": "A strawberry matcha breakfast cafe tray works best as a small meal, not a photo prop."
 }

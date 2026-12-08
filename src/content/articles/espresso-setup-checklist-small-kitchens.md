@@ -15,8 +15,7 @@
     "best-coffee-setup-for-apartment-living",
     "best-espresso-machine-for-beginners"
   ],
-  "publishedAt": "2026-08-15T09:00:00-04:00",
-  "updatedAt": "2026-08-15T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Espresso Setup Checklist for Small Kitchens: Practical Guide",
   "seoDescription": "Use this checklist before buying or installing an espresso setup in a small kitchen."
 }

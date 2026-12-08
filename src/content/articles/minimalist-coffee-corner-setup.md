@@ -15,8 +15,7 @@
     "tiny-coffee-bar-ideas-for-renters",
     "coffee-bar-cart-ideas"
   ],
-  "publishedAt": "2026-08-11T09:00:00-04:00",
-  "updatedAt": "2026-08-11T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Minimalist Coffee Corner Setup Guide: Small Apartment Guide",
   "seoDescription": "A minimalist coffee corner is the smallest setup that completes your real brewing sequence without borrowing space from unrelated kitchen work."
 }

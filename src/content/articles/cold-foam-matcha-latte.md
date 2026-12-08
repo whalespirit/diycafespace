@@ -15,8 +15,7 @@
     "salted-caramel-cold-foam-coffee",
     "stable-cold-foam-at-home"
   ],
-  "publishedAt": "2026-08-04T09:00:00-04:00",
-  "updatedAt": "2026-08-04T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Cold Foam Matcha Latte: At-Home Recipe",
   "seoDescription": "This cold foam matcha latte uses a concentrated **3-gram matcha base**, 6 ounces of milk, and a separate 2-ounce vanilla cold foam."
 }

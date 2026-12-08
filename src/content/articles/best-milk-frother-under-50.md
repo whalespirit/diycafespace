@@ -15,8 +15,8 @@
     "compact-espresso-setup-for-beginners",
     "espresso-setup-checklist-small-kitchens"
   ],
-  "publishedAt": "2026-08-13T15:00:00-04:00",
-  "updatedAt": "2026-12-08T09:00:00-05:00",
+  "publishedAt": "2026-09-09",
+  "updatedAt": "2026-12-08",
   "seoTitle": "Best Milk Frother Under $50: Practical Guide",
   "seoDescription": "For a US apartment coffee setup, the **Zulay Milk Boss with batteries included** is the best all-around milk frother under $50 in this document-based…"
 }

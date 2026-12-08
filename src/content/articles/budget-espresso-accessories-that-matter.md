@@ -15,8 +15,7 @@
     "espresso-setup-checklist-small-kitchens",
     "10-coffee-grinders-compared-small-apartments"
   ],
-  "publishedAt": "2026-08-14T09:00:00-04:00",
-  "updatedAt": "2026-08-14T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Budget Espresso Accessories That Matter: Practical Guide",
   "seoDescription": "Start with three things: a gram scale, a way to protect the counter while tamping, and the cleaning supplies required by your machine."
 }

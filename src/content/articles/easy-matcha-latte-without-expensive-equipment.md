@@ -15,8 +15,7 @@
     "stable-cold-foam-at-home",
     "starbucks-vanilla-sweet-cream-cold-foam-at-home"
   ],
-  "publishedAt": "2026-08-04T15:00:00-04:00",
-  "updatedAt": "2026-08-04T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Easy Matcha Latte Recipe Without Expensive Equipment",
   "seoDescription": "You do not need a bamboo whisk, temperature-control kettle, or countertop frother to make a smooth matcha latte."
 }

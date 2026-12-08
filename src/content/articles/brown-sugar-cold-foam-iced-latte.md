@@ -15,8 +15,7 @@
     "cold-foam-matcha-latte",
     "easy-matcha-latte-without-expensive-equipment"
   ],
-  "publishedAt": "2026-08-03T09:00:00-04:00",
-  "updatedAt": "2026-08-03T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Brown Sugar Cold Foam Iced Latte: At-Home Recipe",
   "seoDescription": "This recipe makes one 14-ounce iced latte with a coffee-forward base and a lightly sweet brown sugar cold foam."
 }

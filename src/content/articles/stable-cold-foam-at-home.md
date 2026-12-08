@@ -15,8 +15,7 @@
     "strawberry-matcha-cloud-drink",
     "strawberry-matcha-iced-coffee"
   ],
-  "publishedAt": "2026-08-05T15:00:00-04:00",
-  "updatedAt": "2026-08-05T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "How to Make Stable Cold Foam at Home: At-Home Recipe",
   "seoDescription": "For one drink, start with **1/4 cup (60 ml) very cold 2% milk**, **1 teaspoon powdered sugar** and **1/8 teaspoon vanilla extract**."
 }

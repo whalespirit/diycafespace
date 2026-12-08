@@ -15,8 +15,7 @@
     "coffee-table-styling",
     "hosting-coffee-friends"
   ],
-  "publishedAt": "2026-08-18T15:00:00-04:00",
-  "updatedAt": "2026-08-18T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Weekend Cafe Ideas: Apartment Coffee Guide",
   "seoDescription": "A weekend home café does not need a new machine or a themed shopping trip."
 }

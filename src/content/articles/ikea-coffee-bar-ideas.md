@@ -15,8 +15,7 @@
     "small-coffee-bar-storage-ideas",
     "tiny-coffee-bar-ideas-for-renters"
   ],
-  "publishedAt": "2026-08-10T15:00:00-04:00",
-  "updatedAt": "2026-08-10T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "IKEA Coffee Bar Ideas: Small Apartment Guide",
   "seoDescription": "An IKEA coffee bar works best when the furniture matches the job: brewing surface, mobile storage, or pantry overflow."
 }

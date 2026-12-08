@@ -15,8 +15,7 @@
     "morning-coffee-ritual",
     "strawberry-matcha-breakfast-cafe-tray"
   ],
-  "publishedAt": "2026-08-16T15:00:00-04:00",
-  "updatedAt": "2026-08-16T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Coffee Table Styling: Apartment Coffee Guide",
   "seoDescription": "A well-styled coffee table is still a working surface. The simplest apartment formula is **one anchored tray, one low object, one personal object, and at…"
 }

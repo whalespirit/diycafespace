@@ -15,8 +15,7 @@
     "strawberry-matcha-iced-coffee",
     "strawberry-matcha-latte-at-home"
   ],
-  "publishedAt": "2026-08-06T09:00:00-04:00",
-  "updatedAt": "2026-08-06T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "How to Make Starbucks Vanilla Sweet Cream Cold Foam at Home",
   "seoDescription": "Starbucks publishes a one-serving at-home vanilla sweet cream cold foam made with **1/4 cup 2% milk, 1 tablespoon powdered sugar, and 1/4 teaspoon vanilla…"
 }

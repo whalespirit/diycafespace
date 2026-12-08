@@ -15,8 +15,8 @@
     "best-milk-frother-under-50",
     "budget-espresso-accessories-that-matter"
   ],
-  "publishedAt": "2026-08-12T15:00:00-04:00",
-  "updatedAt": "2026-12-08T09:00:00-05:00",
+  "publishedAt": "2026-09-09",
+  "updatedAt": "2026-12-08",
   "seoTitle": "Apartment Coffee Setup Guide: Practical Guide",
   "seoDescription": "The right apartment coffee setup starts with the drink you make most often—not with a long equipment wish list."
 }

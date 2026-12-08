@@ -15,8 +15,7 @@
     "strawberry-matcha-breakfast-cafe-tray",
     "weekend-cafe-ideas"
   ],
-  "publishedAt": "2026-08-17T09:00:00-04:00",
-  "updatedAt": "2026-08-17T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Hosting Coffee Friends: Apartment Coffee Guide",
   "seoDescription": "For four guests, serve one batch coffee, one decaf or caffeine-free option, cold milk and oat milk, water, and two easy foods."
 }

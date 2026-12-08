@@ -15,8 +15,7 @@
     "ikea-coffee-bar-ideas",
     "minimalist-coffee-corner-setup"
   ],
-  "publishedAt": "2026-08-09T15:00:00-04:00",
-  "updatedAt": "2026-08-09T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Hidden Coffee Station Ideas: Small Apartment Guide",
   "seoDescription": "The safest hidden coffee station is usually a **storage station that opens for brewing**, not a powered appliance running behind closed doors."
 }

@@ -15,8 +15,7 @@
     "starbucks-vanilla-sweet-cream-cold-foam-at-home",
     "strawberry-matcha-cloud-drink"
   ],
-  "publishedAt": "2026-08-05T09:00:00-04:00",
-  "updatedAt": "2026-08-05T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Salted Caramel Cold Foam Coffee: At-Home Recipe",
   "seoDescription": "This recipe makes one 14-ounce iced coffee topped with a pourable salted caramel cold foam."
 }

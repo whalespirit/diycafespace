@@ -15,8 +15,7 @@
     "coffee-bar-ideas-small-apartments",
     "coffee-station-under-200"
   ],
-  "publishedAt": "2026-08-12T09:00:00-04:00",
-  "updatedAt": "2026-08-12T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Tiny Coffee Bar Ideas for Renters: Small Apartment Guide",
   "seoDescription": "A renter-friendly coffee bar should be removable, measurable, and useful on an ordinary morning."
 }

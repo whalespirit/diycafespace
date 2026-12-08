@@ -15,8 +15,8 @@
     "10-coffee-grinders-compared-small-apartments",
     "best-coffee-setup-for-apartment-living"
   ],
-  "publishedAt": "2026-08-14T15:00:00-04:00",
-  "updatedAt": "2026-12-08T09:00:00-05:00",
+  "publishedAt": "2026-09-09",
+  "updatedAt": "2026-12-08",
   "seoTitle": "Compact Espresso Setup for Beginners: Practical Guide",
   "seoDescription": "A complete compact beginner setup needs four functions, not a counter full of accessories: an espresso-capable grinder, a machine, a small scale, and a…"
 }

@@ -15,8 +15,7 @@
     "hosting-coffee-friends",
     "morning-coffee-ritual"
   ],
-  "publishedAt": "2026-08-16T09:00:00-04:00",
-  "updatedAt": "2026-08-16T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Coffee Journal: Apartment Coffee Guide",
   "seoDescription": "A useful coffee journal records enough information to repeat a good cup or diagnose a disappointing one."
 }

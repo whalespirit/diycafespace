@@ -15,8 +15,7 @@
     "brown-sugar-cold-foam-iced-latte",
     "cafe-drinks-under-2-dollars"
   ],
-  "publishedAt": "2026-08-07T09:00:00-04:00",
-  "updatedAt": "2026-08-07T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Strawberry Matcha Iced Coffee: At-Home Recipe",
   "seoDescription": "Strawberry matcha iced coffee combines three assertive flavors, so the easiest version is small and measured: strawberry at the bottom, milk in the middle…"
 }

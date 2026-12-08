@@ -15,8 +15,7 @@
     "coffee-station-under-200",
     "hidden-coffee-station-ideas"
   ],
-  "publishedAt": "2026-08-08T09:00:00-04:00",
-  "updatedAt": "2026-08-08T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Coffee Bar Cart Ideas: Small Apartment Guide",
   "seoDescription": "A useful coffee bar cart is not just a counter on wheels. It needs a stable parking place, a top that fits your brewer in its working position, and shelves…"
 }

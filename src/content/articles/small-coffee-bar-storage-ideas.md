@@ -15,8 +15,7 @@
     "coffee-bar-cart-ideas",
     "coffee-bar-ideas-small-apartments"
   ],
-  "publishedAt": "2026-08-11T15:00:00-04:00",
-  "updatedAt": "2026-08-11T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Small Coffee Bar Storage Ideas: Small Apartment Guide",
   "seoDescription": "The most useful small coffee bar storage follows frequency, not appearance: keep the current brew within one reach, refills behind a door or in a drawer, and…"
 }

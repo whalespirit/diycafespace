@@ -15,8 +15,7 @@
     "how-to-style-an-espresso-setup",
     "ikea-coffee-bar-ideas"
   ],
-  "publishedAt": "2026-08-09T09:00:00-04:00",
-  "updatedAt": "2026-08-09T09:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "How to Build a Coffee Station Under $200: Small Apartment Guide",
   "seoDescription": "A complete apartment coffee station can fit under $200 without relying on sale prices or pretending you already own the brewer."
 }

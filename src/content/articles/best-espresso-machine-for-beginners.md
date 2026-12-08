@@ -15,8 +15,8 @@
     "budget-espresso-accessories-that-matter",
     "compact-espresso-setup-for-beginners"
   ],
-  "publishedAt": "2026-08-13T09:00:00-04:00",
-  "updatedAt": "2026-12-08T09:00:00-05:00",
+  "publishedAt": "2026-09-09",
+  "updatedAt": "2026-12-08",
   "seoTitle": "Best Espresso Machine for Beginners: Practical Guide",
   "seoDescription": "For a beginner who wants to learn manual espresso and milk steaming in a small US apartment, the **Breville Bambino is the best overall starting point in this…"
 }

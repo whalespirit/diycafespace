@@ -15,8 +15,7 @@
     "hidden-coffee-station-ideas",
     "how-to-style-an-espresso-setup"
   ],
-  "publishedAt": "2026-08-08T15:00:00-04:00",
-  "updatedAt": "2026-08-08T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "15 Coffee Bar Ideas for Small Apartments: Small Apartment Guide",
   "seoDescription": "A small-apartment coffee bar does not need its own room—or even its own cabinet."
 }

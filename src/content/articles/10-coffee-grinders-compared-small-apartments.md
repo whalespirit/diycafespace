@@ -15,8 +15,7 @@
     "best-espresso-machine-for-beginners",
     "best-milk-frother-under-50"
   ],
-  "publishedAt": "2026-08-15T15:00:00-04:00",
-  "updatedAt": "2026-08-15T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "10 Coffee Grinders Compared for Small Apartments",
   "seoDescription": "For a small apartment, the grinder decision starts with workflow: choose a manual grinder if drawer storage and quiet-by-design operation matter most; choose…"
 }

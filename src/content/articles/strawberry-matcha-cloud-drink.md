@@ -15,8 +15,7 @@
     "strawberry-matcha-latte-at-home",
     "brown-sugar-cold-foam-iced-latte"
   ],
-  "publishedAt": "2026-08-06T15:00:00-04:00",
-  "updatedAt": "2026-08-06T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "Strawberry Matcha Cloud Drink: At-Home Recipe",
   "seoDescription": "This strawberry matcha cloud drink layers a quick strawberry mash, an iced milk center and a soft matcha foam cap."
 }

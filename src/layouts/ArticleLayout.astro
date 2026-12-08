@@ -7,13 +7,22 @@ const { article, related } = Astro.props;
 const module = modules.find(({ slug }) => slug === article.module);
 const published = new Date(article.publishedAt);
 const updated = article.updatedAt ? new Date(article.updatedAt) : undefined;
-const date = (value: Date) => new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }).format(value);
+const date = (value: string) => {
+  const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(value);
+  const parsed = new Date(value);
+  return new Intl.DateTimeFormat('en-US', {
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: dateOnly ? 'UTC' : 'America/New_York',
+  }).format(parsed);
+};
 ---
 <BaseLayout title={article.seoTitle} description={article.seoDescription} ogType="article" article={{ title: article.title, description: article.seoDescription, publishedAt: article.publishedAt, updatedAt: article.updatedAt, featuredImage: article.featuredImage, module: module?.label ?? article.module }}>
   <article class="article-detail article-detail--folio" data-article-detail>
     <div class="site-container article-detail__container">
       <nav class="article-detail__breadcrumbs" aria-label="Breadcrumb"><a href="/all/">All</a><span>/</span><a href={module?.href}>{module?.label}</a><span>/</span><span>{article.title}</span></nav>
-      <header class="article-detail__header"><p class="article-detail__module">{module?.label ?? article.module}</p><h1>{article.title}</h1><p class="article-detail__excerpt">{article.excerpt}</p><p class="article-detail__metadata" data-article-metadata><span>Published {date(published)}</span>{updated && updated > published && <span>Updated {date(updated)}</span>}</p></header>
+      <header class="article-detail__header"><p class="article-detail__module">{module?.label ?? article.module}</p><h1>{article.title}</h1><p class="article-detail__excerpt">{article.excerpt}</p><p class="article-detail__metadata" data-article-metadata><span>Published {date(article.publishedAt)}</span>{updated && updated > published && <span>Updated {date(article.updatedAt!)}</span>}</p></header>
       <figure class="article-detail__figure" data-article-featured-image><img src={`/${article.featuredImage}`} alt={article.title} width="1200" height="750" /></figure>
       <div class="article-detail__reading-grid"><aside class="article-detail__rail" aria-label="Article details"><p>Field notes</p><p>{module?.label}</p><a href={module?.href}>Browse {module?.label}</a></aside><div class="article-detail__body" data-article-body><slot /></div></div>
       <figure class="article-detail__figure article-detail__figure--closing" data-article-closing-image><img src={`/${article.closingImage}`} alt="" width="1200" height="750" /></figure>

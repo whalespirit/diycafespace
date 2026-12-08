@@ -15,8 +15,7 @@
     "easy-matcha-latte-without-expensive-equipment",
     "salted-caramel-cold-foam-coffee"
   ],
-  "publishedAt": "2026-08-03T15:00:00-04:00",
-  "updatedAt": "2026-08-03T15:00:00-04:00",
+  "publishedAt": "2026-09-09",
   "seoTitle": "5 Cafe Drinks You Can Make Under $2: At-Home Recipe",
   "seoDescription": "Five café-style drinks can come in well below $2 per serving when the cost is calculated from ordinary US grocery packages: an iced vanilla latte, a quick…"
 }
