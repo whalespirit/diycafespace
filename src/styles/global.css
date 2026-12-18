@@ -182,6 +182,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .story-grid--archive .story-card--featured .story-card__image { aspect-ratio: 16 / 10; min-height: 15rem; }
 .story-grid--archive .story-card--featured .story-card__content { min-height: 15rem; }
 .story-grid--archive .story-card--featured .story-card__meta, .story-grid--archive .story-card--featured .story-card__link { color: var(--accent-coffee-gold); }
+.archive-pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: clamp(2rem, 4vw, 3rem); }
+.archive-pagination__page { display: inline-grid; min-width: 2.75rem; min-height: 2.75rem; place-items: center; padding: 0.5rem; border: 1px solid color-mix(in srgb, var(--coffee-ink) 35%, transparent); color: var(--coffee-ink); font-size: 0.9rem; text-decoration: none; }
+.archive-pagination__page:hover { background: color-mix(in srgb, var(--paper) 60%, white); }
+.archive-pagination__page.is-current { color: var(--paper); background: var(--forest-green); border-color: var(--forest-green); font-weight: 700; }
 
 .module-landing__recipe-flow, .module-landing__spatial-flow, .module-landing__comparison-flow, .module-landing__chronicle-flow { margin-top: clamp(2rem, 4vw, 4rem); }
 .module-landing .story-grid { margin-top: 0; }

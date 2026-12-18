@@ -5,10 +5,13 @@ import type { ArticleInput } from '../lib/validate';
 interface Props {
   articles: readonly ArticleInput[];
   variant: 'archive' | 'recipes' | 'spaces' | 'equipment' | 'lifestyle';
+  leadCount?: number;
 }
 
 const { articles, variant } = Astro.props;
-const leadArticles = variant === 'lifestyle' ? [] : variant === 'archive' ? articles.slice(0, 2) : articles.slice(0, 1);
+const defaultLeadCount = variant === 'lifestyle' ? 0 : variant === 'archive' ? 2 : 1;
+const leadCount = Astro.props.leadCount ?? defaultLeadCount;
+const leadArticles = articles.slice(0, leadCount);
 const remainingArticles = articles.slice(leadArticles.length);
 ---
 

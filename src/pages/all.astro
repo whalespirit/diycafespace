@@ -2,13 +2,17 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StoryGrid from '../components/StoryGrid.astro';
+import ArchivePagination from '../components/ArchivePagination.astro';
 import ModuleIndex from '../components/ModuleIndex.astro';
 import { modules, siteConfig } from '../config/site';
 import { getPublishedArticles } from '../lib/content';
+import { ARCHIVE_LEAD_COUNT, ARCHIVE_PAGE_SIZE, getArchivePageCount } from '../lib/archive-pagination';
 import type { ArticleInput } from '../lib/validate';
 
 const entries = await getCollection('articles');
 const articles = getPublishedArticles(entries.map((entry): ArticleInput => ({ slug: entry.id, ...entry.data, body: entry.body ?? '' })));
+const totalPages = getArchivePageCount(articles.length);
+const firstPageArticles = articles.slice(0, ARCHIVE_LEAD_COUNT + ARCHIVE_PAGE_SIZE);
 ---
 
 <BaseLayout title={`All Stories | ${siteConfig.name}`} activePath="/all/">
@@ -23,6 +27,9 @@ const articles = getPublishedArticles(entries.map((entry): ArticleInput => ({ sl
         <div data-all-index><ModuleIndex modules={modules} variant="compact" /></div>
       </header>
     </div>
-    <div class="site-container"><StoryGrid articles={articles} variant="archive" /></div>
+    <div class="site-container">
+      <StoryGrid articles={firstPageArticles} variant="archive" />
+      <ArchivePagination currentPage={1} totalPages={totalPages} />
+    </div>
   </section>
 </BaseLayout>

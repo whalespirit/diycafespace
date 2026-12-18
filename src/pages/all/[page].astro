@@ -1,0 +1,52 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import StoryGrid from '../../components/StoryGrid.astro';
+import ArchivePagination from '../../components/ArchivePagination.astro';
+import ModuleIndex from '../../components/ModuleIndex.astro';
+import { modules, siteConfig } from '../../config/site';
+import { getPublishedArticles } from '../../lib/content';
+import { getArchiveCardsForPage, getArchivePageCount } from '../../lib/archive-pagination';
+import type { ArticleInput } from '../../lib/validate';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('articles');
+  const articles = getPublishedArticles(entries.map((entry): ArticleInput => ({ slug: entry.id, ...entry.data, body: entry.body ?? '' })));
+  const totalPages = getArchivePageCount(articles.length);
+
+  return Array.from({ length: Math.max(0, totalPages - 1) }, (_, index) => {
+    const page = index + 2;
+    return {
+      params: { page: String(page) },
+      props: { articles: getArchiveCardsForPage(articles, page), totalPages },
+    };
+  });
+}
+
+interface Props {
+  articles: readonly ArticleInput[];
+  totalPages: number;
+}
+
+const { articles, totalPages } = Astro.props;
+const currentPage = Number(Astro.params.page);
+---
+
+<BaseLayout title={`All Stories — Page ${currentPage} | ${siteConfig.name}`} activePath="/all/">
+  <section class="archive-landing" aria-labelledby="all-stories-title">
+    <div class="site-container">
+      <header class="archive-landing__masthead">
+        <div>
+          <p class="archive-landing__eyebrow">Archive · Page {currentPage} of {totalPages}</p>
+          <h1 id="all-stories-title">All Stories</h1>
+          <p class="archive-landing__description">Browse the full collection across home coffee recipes, compact spaces, equipment, and everyday routines.</p>
+        </div>
+        <div data-all-index><ModuleIndex modules={modules} variant="compact" /></div>
+      </header>
+    </div>
+    <div class="site-container">
+      <StoryGrid articles={articles} variant="archive" leadCount={0} />
+      <ArchivePagination currentPage={currentPage} totalPages={totalPages} />
+    </div>
+  </section>
+</BaseLayout>
