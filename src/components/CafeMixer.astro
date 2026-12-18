@@ -1,0 +1,332 @@
+---
+import { cafeMenu, ingredients, type CafeDrink, type Ingredient } from '../lib/cafe-menu';
+import type { ArticleInput } from '../lib/validate';
+
+interface Props {
+  articles: readonly Pick<ArticleInput, 'slug' | 'featuredImage'>[];
+}
+
+const bySlug = new Map(Astro.props.articles.map((article) => [article.slug, article]));
+const drinks: CafeDrink[] = cafeMenu.flatMap(({ slug, fragment, photo, ...drink }) => {
+  const article = bySlug.get(slug);
+  return article ? [{
+    ...drink,
+    href: `/articles/${slug}/${fragment ? `#${fragment}` : ''}`,
+    photo: `/${photo ?? article.featuredImage}`,
+    closeUp: Boolean(photo),
+  }] : [];
+});
+const groups: { label: string; items: Ingredient[] }[] = [
+  { label: 'Base', items: ['coffee', 'milk', 'matcha'] },
+  { label: 'Flavor', items: ['strawberry', 'brown-sugar', 'vanilla', 'cocoa', 'caramel'] },
+  { label: 'Topping', items: ['foam'] },
+];
+---
+
+{drinks.length > 0 && (
+  <section class="site-container cafe-mixer" data-home-section="cafe-mixer" data-menu={JSON.stringify(drinks)} aria-labelledby="cafe-mixer-title">
+    <div class="cafe-mixer__layout" data-mix-picker>
+      <header class="cafe-mixer__intro">
+        <p class="cafe-mixer__eyebrow">YOUR LITTLE HOME CAFÉ</p>
+        <h2 id="cafe-mixer-title">Mix up<br />something<br /><em>lovely.</em></h2>
+        <p>Pick a base. Add your favorite flavor. See what lands in your glass.</p>
+        <button class="cafe-mixer__start" data-mix-start type="button" hidden>Start mixing <span aria-hidden="true">↓</span></button>
+        <a class="cafe-mixer__fallback" data-mix-fallback href="/recipes/">Browse drink recipes <span aria-hidden="true">→</span></a>
+        <svg class="cafe-mixer__art" viewBox="0 0 220 210" fill="none" aria-hidden="true">
+          <path d="M77 24h88l-9 142a13 13 0 0 1-13 12h-42a13 13 0 0 1-13-12L77 24Z" fill="#F7F0E4" stroke="#89984A" stroke-width="3"/>
+          <path d="M80 121h81l-3 44a12 12 0 0 1-12 11h-48a12 12 0 0 1-12-11l-6-44Z" fill="#D76670"/>
+          <path d="M80 101h82l-2 27H81l-1-27Z" fill="#FFF8E9"/>
+          <path d="m78 89 85 4-1 14H80l-2-18Z" fill="#89984A"/>
+          <path d="m101 24 37-18" stroke="#89984A" stroke-width="4" stroke-linecap="round"/>
+          <path d="M59 58c-10-12-7-25 3-31 12 9 13 20 3 32" fill="#89984A"/><path d="M166 67c12-15 25-14 32-4-7 12-18 16-32 8" fill="#D76670"/>
+          <circle cx="47" cy="153" r="8" fill="#D76670"/><circle cx="184" cy="139" r="5" fill="#89984A"/>
+          <path d="m48 175 7 5m124-45 8-5" stroke="#F7F0E4" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </header>
+
+      <div class="cafe-mixer__controls" data-mix-controls hidden>
+        {groups.map(({ label, items }) => (
+          <fieldset class="cafe-mixer__group">
+            <legend>{label}</legend>
+            <div class="cafe-mixer__options" data-group={label === 'Flavor' ? 'flavor' : undefined}>
+              {items.map((id) => (
+                <button type="button" data-ingredient={id} aria-pressed="false">
+                  <span class="cafe-mixer__swatch" aria-hidden="true"></span>{ingredients[id]}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+        ))}
+
+        <div class="cafe-mixer__actions">
+          <button class="cafe-mixer__make" type="button" data-mix-make disabled>Make my drink <span aria-hidden="true">→</span></button>
+          <button class="cafe-mixer__text-action" type="button" data-mix-clear>Clear choices</button>
+        </div>
+        <div class="cafe-mixer__suggestion" data-mix-suggestion hidden>
+          <p role="status" data-mix-hint></p>
+          <button class="cafe-mixer__text-action" type="button" data-mix-use>Try this recipe <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </div>
+
+    <article class="cafe-mixer__result" aria-labelledby="cafe-mixer-drink" data-mix-result hidden>
+      <div class="cafe-mixer__photo">
+        <img data-mix-photo alt="" width="720" height="600" />
+      </div>
+      <div class="cafe-mixer__details">
+        <h3 id="cafe-mixer-drink" data-mix-name tabindex="-1"></h3>
+        <p class="cafe-mixer__selection" data-mix-selection></p>
+        <p class="cafe-mixer__tip" data-mix-tip></p>
+        <div class="cafe-mixer__links">
+          <a data-mix-recipe>Get the recipe <span aria-hidden="true">→</span></a>
+          <button class="cafe-mixer__text-action" type="button" data-mix-edit>Edit ingredients</button>
+        </div>
+      </div>
+    </article>
+  </section>
+)}
+
+<script>
+  import { ingredients, type CafeDrink, type Ingredient } from '../lib/cafe-menu';
+
+  const mixer = document.querySelector<HTMLElement>('[data-home-section="cafe-mixer"]');
+
+  function enableMixer(root: HTMLElement) {
+    const menu: CafeDrink[] = JSON.parse(root.dataset.menu ?? '[]');
+    const picker = root.querySelector<HTMLElement>('[data-mix-picker]');
+    const controls = root.querySelector<HTMLElement>('[data-mix-controls]');
+    const fallback = root.querySelector<HTMLElement>('[data-mix-fallback]');
+    const start = root.querySelector<HTMLButtonElement>('[data-mix-start]');
+    const make = root.querySelector<HTMLButtonElement>('[data-mix-make]');
+    const clear = root.querySelector<HTMLButtonElement>('[data-mix-clear]');
+    const suggestion = root.querySelector<HTMLElement>('[data-mix-suggestion]');
+    const hint = root.querySelector('[data-mix-hint]');
+    const useMix = root.querySelector<HTMLButtonElement>('[data-mix-use]');
+    const result = root.querySelector<HTMLElement>('[data-mix-result]');
+    const photo = root.querySelector<HTMLImageElement>('[data-mix-photo]');
+    const name = root.querySelector<HTMLElement>('[data-mix-name]');
+    const selection = root.querySelector('[data-mix-selection]');
+    const tip = root.querySelector('[data-mix-tip]');
+    const recipe = root.querySelector<HTMLAnchorElement>('[data-mix-recipe]');
+    const edit = root.querySelector<HTMLButtonElement>('[data-mix-edit]');
+    const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-ingredient]')];
+    const flavorButtons = [...root.querySelectorAll<HTMLButtonElement>('[data-group="flavor"] [data-ingredient]')];
+
+    if (!picker || !controls || !fallback || !start || !make || !clear || !suggestion || !hint || !useMix || !result || !photo || !name || !selection || !tip || !recipe || !edit || !menu.length) return;
+
+    const selected = new Set<Ingredient>();
+    const format = new Intl.ListFormat('en');
+    const ingredientList = (ids: readonly Ingredient[]) => format.format(ids.map((id) => ingredients[id].toLowerCase()));
+    let suggested: CafeDrink | undefined;
+
+    const updateChoices = () => {
+      for (const button of buttons) {
+        button.setAttribute('aria-pressed', String(selected.has(button.dataset.ingredient as Ingredient)));
+      }
+      make.disabled = selected.size === 0;
+      clear.hidden = selected.size === 0;
+      suggestion.hidden = true;
+      suggested = undefined;
+    };
+
+    const serve = (drink: CafeDrink) => {
+      name.textContent = drink.name;
+      const extras = drink.optional?.filter((id) => selected.has(id)) ?? [];
+      selection.textContent = [...drink.required, ...extras]
+        .map((id) => ingredients[id]).join(' · ');
+      tip.textContent = drink.tip;
+      recipe.href = drink.href;
+      recipe.setAttribute('aria-label', `Get the recipe for ${drink.name}`);
+      photo.hidden = false;
+      photo.alt = drink.name;
+      photo.toggleAttribute('data-close-up', drink.closeUp);
+      photo.src = drink.photo;
+      picker.hidden = true;
+      result.hidden = false;
+      name.focus({ preventScroll: true });
+      root.scrollIntoView({ block: 'start' });
+    };
+
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const ingredient = button.dataset.ingredient as Ingredient;
+        if (flavorButtons.includes(button)) {
+          for (const other of flavorButtons) {
+            if (other !== button) selected.delete(other.dataset.ingredient as Ingredient);
+          }
+        }
+        if (!selected.delete(ingredient)) selected.add(ingredient);
+        updateChoices();
+      });
+    }
+
+    make.addEventListener('click', () => {
+      const options = menu.map((drink) => {
+        const add = drink.required.filter((id) => !selected.has(id));
+        const remove = [...selected].filter((id) => !drink.required.includes(id) && !drink.optional?.includes(id));
+        return { drink, add, remove, distance: add.length + remove.length };
+      });
+      const { drink, add, remove, distance } = options.sort((a, b) => a.distance - b.distance || a.remove.length - b.remove.length)[0];
+      if (distance === 0) {
+        serve(drink);
+        return;
+      }
+      const steps = [];
+      if (remove.length) steps.push(`remove ${ingredientList(remove)}`);
+      if (add.length) steps.push(`add ${ingredientList(add)}`);
+      suggested = drink;
+      suggestion.hidden = false;
+      hint.textContent = `For ${drink.name}, ${steps.join(' and ')}.`;
+    });
+
+    useMix.addEventListener('click', () => {
+      if (!suggested) return;
+      const drink = suggested;
+      const extras = drink.optional?.filter((id) => selected.has(id)) ?? [];
+      selected.clear();
+      for (const ingredient of [...drink.required, ...extras]) selected.add(ingredient);
+      updateChoices();
+      serve(drink);
+    });
+
+    clear.addEventListener('click', () => {
+      selected.clear();
+      updateChoices();
+      buttons[0]?.focus();
+    });
+    start.addEventListener('click', () => {
+      buttons[0]?.focus();
+      buttons[0]?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    });
+    edit.addEventListener('click', () => {
+      result.hidden = true;
+      picker.hidden = false;
+      buttons.find((button) => button.getAttribute('aria-pressed') === 'true')?.focus({ preventScroll: true });
+      root.scrollIntoView({ block: 'start' });
+    });
+    photo.addEventListener('error', () => { photo.hidden = true; });
+
+    updateChoices();
+    fallback.hidden = true;
+    start.hidden = false;
+    controls.hidden = false;
+  }
+
+  if (mixer) enableMixer(mixer);
+</script>
+
+<style>
+  .cafe-mixer {
+    --cream: #f7f0e4;
+    --edge: #b9b9b1;
+    background: var(--paper);
+    color: var(--coffee-ink);
+    border: 1px solid var(--edge);
+    scroll-margin-top: 0.5rem;
+  }
+
+  .cafe-mixer [hidden] { display: none; }
+  .cafe-mixer__intro [hidden] { display: none; }
+  .cafe-mixer :focus-visible { outline-color: var(--forest-green); }
+  h2, h3, p { margin: 0; }
+  h2, h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -0.05em; }
+  h2 { font-size: clamp(2.35rem, 5vw, 4.75rem); line-height: 0.97; }
+  h3 { font-size: clamp(2rem, 4.2vw, 4rem); line-height: 0.98; }
+
+  .cafe-mixer__layout { display: grid; grid-template-columns: minmax(0, 0.98fr) minmax(0, 1.02fr); }
+  .cafe-mixer__intro { position: relative; display: flex; flex-direction: column; align-items: flex-start; min-height: 25rem; overflow: hidden; padding: clamp(2rem, 4.2vw, 4rem); background: transparent; color: var(--coffee-ink); }
+  .cafe-mixer__intro::after { position: absolute; right: -4rem; bottom: -5rem; width: 17rem; aspect-ratio: 1; border: 1px solid #89984a45; border-radius: 50%; content: ''; }
+  .cafe-mixer__intro .cafe-mixer__eyebrow { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 1.6rem; color: #8a671e; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; }
+  .cafe-mixer__eyebrow::before { width: 1.4rem; height: 1px; background: currentColor; content: ''; }
+  .cafe-mixer__intro h2 { max-width: 8ch; font-size: clamp(3.4rem, 6.1vw, 6.25rem); line-height: 0.86; }
+  .cafe-mixer__intro h2 em { color: #a78336; font-weight: 400; }
+  .cafe-mixer__intro > p:not(.cafe-mixer__eyebrow) { position: relative; z-index: 1; max-width: 29ch; margin-top: 1.15rem; font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.5; }
+  .cafe-mixer__intro .cafe-mixer__fallback { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 0.55rem; min-height: 2.5rem; margin-top: 1rem; padding: 0.35rem 0; border-bottom: 1px solid #a78336; color: var(--coffee-ink); font-weight: 700; text-decoration: none; }
+  .cafe-mixer__start[hidden] { display: none; }
+  .cafe-mixer__start { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 1rem; min-height: 3rem; margin-top: 1.4rem; padding: 0.65rem 1rem; border: 1px solid var(--coffee-ink); background: var(--coffee-ink); color: var(--cream); font-size: 0.9rem; font-weight: 700; cursor: pointer; }
+  .cafe-mixer__start span { color: var(--accent-coffee-gold); }
+  .cafe-mixer__start:hover { background: var(--forest-green); border-color: var(--forest-green); }
+  .cafe-mixer__art { position: absolute; z-index: 1; right: 0.25rem; bottom: 0.15rem; width: clamp(8.5rem, 19vw, 14rem); height: auto; transform: rotate(-7deg); filter: drop-shadow(0 0.75rem 0.6rem #101a132e); }
+
+  .cafe-mixer__controls { min-width: 0; padding: clamp(1.25rem, 3.5vw, 3.25rem); border-left: 1px solid var(--edge); }
+  .cafe-mixer__group { min-width: 0; padding: 0; border: 0; margin: 0 0 0.95rem; }
+  .cafe-mixer__group legend { padding: 0; margin-bottom: 0.4rem; font: 1.15rem/1 Georgia, 'Times New Roman', serif; }
+  .cafe-mixer__options, .cafe-mixer__actions, .cafe-mixer__links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem; }
+  .cafe-mixer__options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cafe-mixer__options[data-group="flavor"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cafe-mixer__group:last-of-type .cafe-mixer__options { display: flex; }
+  .cafe-mixer button, .cafe-mixer__links a { min-height: 2.75rem; }
+  .cafe-mixer button { cursor: pointer; }
+
+  [data-ingredient] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.45rem;
+    min-width: 0;
+    width: 100%;
+    padding: 0.42rem 0.78rem;
+    border: 1px solid var(--edge);
+    border-radius: 1.5rem;
+    background: #fffaf3;
+    color: var(--coffee-ink);
+    font-size: 0.875rem;
+    line-height: 1.2;
+  }
+
+  [data-ingredient]:hover { border-color: #a78336; }
+  [data-ingredient][aria-pressed="true"] { background: #c8b574; color: var(--coffee-ink); border-color: #a78336; }
+  .cafe-mixer__swatch { width: 0.72rem; height: 0.72rem; border-radius: 50%; background: var(--swatch); border: 1px solid #857568; }
+  [data-ingredient="coffee"] { --swatch: #704328; }
+  [data-ingredient="milk"] { --swatch: #fff4df; }
+  [data-ingredient="matcha"] { --swatch: #829341; }
+  [data-ingredient="strawberry"] { --swatch: #d9656e; }
+  [data-ingredient="brown-sugar"] { --swatch: #a87240; }
+  [data-ingredient="vanilla"] { --swatch: #ead199; }
+  [data-ingredient="cocoa"] { --swatch: #60372a; }
+  [data-ingredient="caramel"] { --swatch: #cd8849; }
+  [data-ingredient="foam"] { --swatch: #efdfc3; }
+
+  .cafe-mixer__actions { margin-top: 1.1rem; }
+  .cafe-mixer__make, .cafe-mixer__links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid var(--coffee-ink);
+    background: var(--coffee-ink);
+    color: var(--cream);
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  .cafe-mixer__make:disabled { cursor: default; background: #ded6c9; color: #59534b; border-color: #ded6c9; }
+  .cafe-mixer__make:not(:disabled):hover, .cafe-mixer__links a:hover { background: var(--coffee-ink); }
+  .cafe-mixer__options[data-group="flavor"] > [data-ingredient] { min-height: 3rem; }
+  .cafe-mixer__text-action { border: 0; background: transparent; color: var(--coffee-ink); text-decoration: underline; text-underline-offset: 0.2em; padding: 0.3rem 0.55rem; }
+  .cafe-mixer__suggestion { border-top: 1px solid var(--edge); margin-top: 0.85rem; padding-top: 0.75rem; }
+  .cafe-mixer__suggestion p { line-height: 1.45; font-size: 0.9rem; }
+  .cafe-mixer__suggestion .cafe-mixer__text-action { padding-left: 0; }
+
+  .cafe-mixer__result { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); align-items: center; }
+  .cafe-mixer__photo img { display: block; width: 100%; height: auto; aspect-ratio: 6 / 5; object-fit: cover; object-position: 50% 66%; background: #e1d4c1; }
+  .cafe-mixer__photo img[data-close-up] { object-position: center; }
+  .cafe-mixer__photo:has(img[hidden]) { display: none; }
+  .cafe-mixer__details { padding: clamp(1rem, 3vw, 2.5rem); }
+  .cafe-mixer__selection { margin-top: 0.65rem; color: var(--forest-green); font-size: 0.78rem; font-weight: 700; line-height: 1.35; }
+  .cafe-mixer__tip { margin: 0.9rem 0; font-size: 0.95rem; line-height: 1.5; }
+
+  @media (max-width: 42rem) {
+    .cafe-mixer__layout, .cafe-mixer__result { grid-template-columns: minmax(0, 1fr); }
+    .cafe-mixer__intro { min-height: 20rem; padding: 1.5rem; }
+    .cafe-mixer__intro .cafe-mixer__eyebrow { margin-bottom: 1rem; }
+    .cafe-mixer__intro h2 { max-width: 7.5ch; font-size: clamp(3rem, 13vw, 4.2rem); }
+    .cafe-mixer__intro > p:not(.cafe-mixer__eyebrow) { max-width: 24ch; font-size: 0.95rem; }
+    .cafe-mixer__art { right: -0.35rem; bottom: 0; width: 9.5rem; }
+    .cafe-mixer__controls { padding: 1.25rem; }
+    .cafe-mixer__controls { border-top: 1px solid var(--edge); border-left: 0; }
+    .cafe-mixer__options, .cafe-mixer__options[data-group="flavor"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cafe-mixer__group:last-of-type .cafe-mixer__options > [data-ingredient] { width: auto; }
+  }
+</style>

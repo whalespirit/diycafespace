@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import CafeMixer from '../components/CafeMixer.astro';
 import GuideBand from '../components/GuideBand.astro';
 import Hero from '../components/Hero.astro';
 import ModuleIndex from '../components/ModuleIndex.astro';
@@ -61,6 +62,8 @@ const guideArticle = articleBySlug.get('tiny-coffee-bar-ideas-for-renters');
       </div>
     </div>
   </section>
+
+  <CafeMixer articles={articles} />
 
   <ModuleIndex modules={modules} />
 
