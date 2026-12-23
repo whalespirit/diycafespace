@@ -13,7 +13,7 @@ relatedPosts:
   - strawberry-matcha-iced-coffee
   - cafe-drinks-under-2-dollars
   - stable-cold-foam-at-home
-publishedAt: "2026-12-22"
+publishedAt: "2026-12-23"
 seoTitle: "Coffee Ice Cubes for Iced Coffee: Easy Recipe"
 seoDescription: "Make coffee ice cubes from leftover brewed coffee, then use the simple ratios in this guide to build and adjust a balanced iced coffee."
 primaryKeyword: "coffee ice cubes"
